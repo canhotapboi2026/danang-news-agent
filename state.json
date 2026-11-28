@@ -5531,7 +5531,7 @@
    "priority": "khan",
    "site": "Dân trí",
    "source": "Dân trí - Trang chủ",
-   "status": "pending",
+   "status": "expired",
    "tg_msg_id": 959,
    "title": "Miền Trung mưa rất to, miền Bắc rét về đêm và sáng",
    "urgent": true,
@@ -8694,7 +8694,7 @@
    "priority": "khan",
    "site": "Báo điện tử VTC News",
    "source": "Google News - Đà Nẵng",
-   "status": "pending",
+   "status": "expired",
    "tg_msg_id": 947,
    "title": "5 học sinh bị bỏng nặng sau vụ nổ ở Đà Nẵng",
    "urgent": true,
@@ -9121,26 +9121,6 @@
    "title": "Đà Nẵng tái khởi động tổ hợp đô thị, du lịch biển gần 39ha tại Non Nước",
    "urgent": false,
    "url": "https://www.vietnam.vn/da-nang-tai-khoi-dong-to-hop-do-thi-du-lich-bien-gan-39ha-tai-non-nuoc"
-  },
-  "ebadb62a": {
-   "caption": "💼 CỔ PHIẾU CẤP NƯỚC ĐÀ NẴNG TĂNG PHI MÃ GẤP NHIỀU LẦN TỪ ĐẦU NĂM\n\nTính đến phiên giao dịch ngày 13/11/2026, mã DNN của Công ty Cổ phần Cấp nước Đà Nẵng ghi nhận mức tăng trưởng mạnh nhất toàn thị trường với tỷ lệ 1.434%, tương đương gấp hơn 15 lần so với thời điểm đầu năm và đóng cửa tại mức giá 45.400 đồng mỗi cổ phiếu. Đợt tăng giá này diễn ra trong điều kiện thanh khoản khá mỏng do cơ cấu cổ đông cô đặc khi Ủy ban nhân dân thành phố Đà Nẵng cùng một đơn vị khác nắm giữ hơn 95% vốn điều lệ. Doanh nghiệp này hoạt động trong lĩnh vực cung cấp nước sạch, duy trì kết quả kinh doanh ổn định với lợi nhuận sau thuế lũy kế 9 tháng đầu năm đạt khoảng 221 tỷ đồng và thường xuyên trả cổ tức bằng tiền mặt cho cổ đông.\n\n#DaNang #CophieuDNN #CapnuocDanang #Chungkhoan\nCre: cafef",
-   "card_title": "Cổ phiếu cấp nước Đà Nẵng tăng phi mã gấp nhiều lần từ đầu năm",
-   "category": "kinh_te",
-   "created": 1794683939,
-   "error": "Graph API lỗi 400: Cannot call API for app 1682792859865258 on behalf of user 1610369147769723",
-   "flags": [],
-   "id": "ebadb62a",
-   "images": [],
-   "media": {
-    "kind": "card"
-   },
-   "priority": "thuong",
-   "site": "cafef",
-   "source": "Google News - Đà Nẵng",
-   "status": "failed",
-   "title": "Bất ngờ cổ phiếu tăng vọt gấp 15 lần từ đầu năm",
-   "urgent": false,
-   "url": "https://cafef.vn/bat-ngo-co-phieu-tang-vot-gap-15-lan-tu-dau-nam-188261113160041791.chn"
   },
   "ec0bfa35": {
    "caption": "🖼️ TRIỂN LÃM 80 TÁC PHẨM NHIẾP ẢNH NGHỆ THUẬT TẠI PHỐ ĐI BỘ BẠCH ĐẰNG\n\nBà con có dịp dạo chơi phố đi bộ Bạch Đằng những ngày này nhớ ghé thưởng lãm 80 tác phẩm nhiếp ảnh tuyệt đẹp về thành phố nhé. Triển lãm do Trung tâm Văn hóa - Điện ảnh thành phố tổ chức từ ngày 22-11 đến ngày 26-11 tại phường Hải Châu, với 4 nhóm chủ đề khắc họa nét đẹp thiên nhiên, kiến trúc di sản, lễ hội cùng nhịp sống con người Đà Nẵng. Sự kiện diễn ra nhân dịp Ngày Văn hóa Việt Nam 24-11, vừa tạo không gian thư giãn cho người dân và du khách, vừa tôn vinh văn hóa địa phương. Cuối tuần này cả nhà mình có kế hoạch ra đây thưởng thức nghệ thuật chưa 🖼️\n\n#Danang #BantinDaNang #DaNangNews #TinTucDaNang #KhamphaDaNang #DaNangDangSong #DuLichDaNang #PhoDiBoBachDang\nCre: Vietnam",
@@ -10128,7 +10108,7 @@
    "priority": "thuong",
    "site": "Dân trí",
    "source": "Dân trí - Trang chủ",
-   "status": "queued",
+   "status": "expired",
    "title": "Để thùng rác rỉ nước ra vỉa hè, chủ nhà hàng bị phạt",
    "urgent": false,
    "url": "https://dantri.com.vn/thoi-su/de-thung-rac-ri-nuoc-ra-via-he-chu-nha-hang-bi-phat-20261128174357945.htm"
@@ -25305,74 +25285,6 @@
     "toa"
    ],
    "url": "https://cafef.vn/4-may-bay-khong-lo-cua-nga-cat-canh-roi-da-nang-co-chiec-cao-gan-bang-toa-nha-5-tang-sai-canh-hon-50-m-dong-co-60000-ma-luc-188261119214101295.chn"
-  },
-  "cafef.vn/bat-ngo-co-phieu-tang-vot-gap-15-lan-tu-dau-nam-188261113160041791.chn": {
-   "lead": [
-    "00",
-    "01",
-    "10",
-    "11",
-    "13",
-    "15",
-    "2",
-    "2026",
-    "8",
-    "bang",
-    "bien",
-    "boi",
-    "canh",
-    "chi",
-    "chu",
-    "chung",
-    "cuc",
-    "dau",
-    "dien",
-    "dieu",
-    "dnn",
-    "dong",
-    "dung",
-    "gay",
-    "ghi",
-    "gia",
-    "giam",
-    "het",
-    "hnx",
-    "hon",
-    "hose",
-    "index",
-    "kha",
-    "khiem",
-    "khoan",
-    "lai",
-    "lan",
-    "manh",
-    "muc",
-    "ngoc",
-    "nhan",
-    "phien",
-    "phieu",
-    "tang",
-    "tham",
-    "thanh",
-    "thi",
-    "tinh",
-    "ton",
-    "truong",
-    "upcom"
-   ],
-   "t": 1794683939,
-   "title": [
-    "15",
-    "bat",
-    "dau",
-    "gap",
-    "lan",
-    "ngo",
-    "phieu",
-    "tang",
-    "vot"
-   ],
-   "url": "https://cafef.vn/bat-ngo-co-phieu-tang-vot-gap-15-lan-tu-dau-nam-188261113160041791.chn"
   },
   "cafef.vn/bat-ngo-muc-phi-bai-do-xe-thong-minh-o-da-nang-18826112814233436.chn": {
    "lead": [
@@ -71421,6 +71333,27 @@
    ],
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVm9OODFtcVpWSy10NVBOT2hpeGJRb20wRENJc295bl9lQ1RRZ2JYbTUxU0ZMTEZ3V0ZzZHZpNjlOamNtRnVndEtlM1JCUy1ZYnY5c0tqOTQ0MDRjOE1FY1dQX0M1NWZLX1FaMy1KT25nOTNCTFV6bTJsUUpJM1BDRmZleks4dG15QlVjY0dkSC1VaVNaMDJGa0o2ck1PQ3hJOU81VmFsWXZIbEtnV3g5WTFqdWsyaFRPWWl3QWdaV2xkbjdZN1BHLWsyQlp3V2M4V3V6aG9pVnE?oc=5"
   },
+  "news.google.com/rss/articles/CBMi2AFBVV95cUxOaDM0TUZCUzZXdVFMWER0bkZLTnJyOUJ2SWFiZHRsNTdSX1FsbzZUbXdFX1BZWTE2R1pDWDdyZUtZQjZGME1pQThXWVloRFRxRGYzWElHMERmVzhreDFmdnNMRmVtU1ZjeUE1cmliMHZ6TzRRUEctMFJxSXJlR2tWQTRjWGM1RTFnVzRmSkNmamlfalNQYk1XalVVLWJRd0pOOHhndC1md1F6R1ZvM3F3aGI1MHd0ZDBNMVFyWEQzTnRGbTB4QURmdnpCLTNfLWp6RjJ5NGF4YXo?oc=5": {
+   "lead": [],
+   "t": 1795895459,
+   "title": [
+    "2026",
+    "ban",
+    "cham",
+    "dia",
+    "diem",
+    "hoa",
+    "luu",
+    "nang",
+    "nghiem",
+    "thuc",
+    "tinh",
+    "trai",
+    "tru",
+    "van"
+   ],
+   "url": "https://vietnam.vnanet.vn/vietnamese/tin-van/tinh-hoa-ban-dia-2026-diem-cham-van-hoa-trong-trai-nghiem-am-thuc-va-luu-tru-da-nang-479566.html"
+  },
   "news.google.com/rss/articles/CBMi2AFBVV95cUxPWmlrc3NZakhHbm4tMUVQMHNPVTZNVkpQdFpiZTRscGlZSWlidUZtSEFuYnJreDNxV3Rpdjd2MDBDNDdETm81OWRFRmR1SXNHVE1SVGJNaDlfa25VNzZtZnVDcnpvNTdNYWVCYWpZMlNUSEFGVmYtWm4xZFp5Qk9tdWc1Xzk3ckhWWUFSWUszQ1BSTkhoa2M1ZEdYOVNzMGNPanFONWpvSlhGQTJpQThfZ19BZE1XV3Q1Z0UybkVURERTb1Q2R0xSWFp2TFpTb1U1X1lmNksza24?oc=5": {
    "lead": [],
    "t": 1794715749,
@@ -74144,22 +74077,6 @@
    ],
    "url": "https://www.vietnam.vn/nhan-dinh-kyrgyzstan-vs-viet-nam-ban-linh-san-khach-duoc-thu-lua"
   },
-  "news.google.com/rss/articles/CBMikAFBVV95cUxQQXE5ZjFreFB0SHRkTTg3Zm8xaE5GWU96THZjczhOamtvODNWcS1BR2Z6Ny13ZXRfS3E1SWcyVlh4Tk1VVWVuUXFieDk3Q1FrSzdRc3FtU0MzOHZyaVJwTFRkT0dpb2g5VHhkSldpTV8xam11b0tlNjR0NTIwSmhINHRFMTFtTVc0SkJFd2Q1aDM?oc=5": {
-   "lead": [],
-   "t": 1794683939,
-   "title": [
-    "15",
-    "bat",
-    "dau",
-    "gap",
-    "lan",
-    "ngo",
-    "phieu",
-    "tang",
-    "vot"
-   ],
-   "url": "https://cafef.vn/bat-ngo-co-phieu-tang-vot-gap-15-lan-tu-dau-nam-188261113160041791.chn"
-  },
   "news.google.com/rss/articles/CBMikgFBVV95cUxNUDNPV1BsdDJTMUotMFJ2WGdlRDBEOWJHT2szaXduT2c1ZmR6MURlZ0JTTkhZa1RXRTVqS3RVUkhOWEM5R3VyVXVDYkNUVnVPSkZZNkVkUkxiRFU4azg3NFI5TW8zbWtpTzljMVplTHVINEVHVmpMT1JFQ0xOM0g2dnVLbFBvWlZZcWdzYnJvQ3hpUQ?oc=5": {
    "lead": [],
    "t": 1795863000,
@@ -75481,6 +75398,25 @@
     "video"
    ],
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaFozM0dzLWhtOHN2bV83ek5lb3M5SkJCWHB0NkJJMGM2cXM3emlLaHV1OF9DVFRQZnAyV1UzVkZweFRYNWptLVNkM3pLVzBkS1VtQmFtX0JYZ0xHZ0szZHFwVjItX3lqb0puSFJZZ0lzREtQMFFXUVIxZS1IMlhkQ2dXc0pMa0dNWE5COWJHa0ZiUC1ValllYjRn?oc=5"
+  },
+  "news.google.com/rss/articles/CBMimgFBVV95cUxONG9MSjlXRld4ZXFnVmV2b0k5OXhuSUZEcFlNM1FQTzRQNzlJNXF0S3NSUWhCcVJnUVZlRFU0TVk1aEdpS2dldFlNWkk0NmpfTlRmUjE3SkRwMTgwSGJqZFAzQzNZbnJYTlpfWk5JdkhCQmNobHcyRUp1NlNoVXhfWnJSdlRna0ppa3BnZGQ4VGY5NWx3WTU0VG13?oc=5": {
+   "lead": [],
+   "t": 1795895459,
+   "title": [
+    "cong",
+    "day",
+    "hoa",
+    "hop",
+    "istanbul",
+    "nang",
+    "nghiep",
+    "nhi",
+    "tac",
+    "tho",
+    "thuc",
+    "van"
+   ],
+   "url": "https://www.vietnam.vn/da-nang-thuc-day-hop-tac-voi-istanbul-tho-nhi-ky-ve-cong-nghiep-van-hoa"
   },
   "news.google.com/rss/articles/CBMimgFBVV95cUxOTzJLXy1ic1NVSWJ6UW1GeXdFQW9DbS1jZFJBQmFKUmpvQzN2ZFdxNWRoM3FZeXdzUGU3aUk0b1VGQkNFTWR4R0VuRXNwYXFqdnlzN0hNR0ZRUDN4UDlpTk5qbFlQemZFNm5KRzlMM0l6TG5vSWtpRFluNzVDQTk5U0NNX2k4RWZFS1JYd0JmdDRZejl1M0tmMnRB?oc=5": {
    "lead": [],
@@ -81386,6 +81322,31 @@
     "tro"
    ],
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQc3loZlh2bEp3Q2JpekJ6Vllrb0hKVEFGTUJYWUFuTWYtOGVVTzhwekpQc0dOTjZGekt3eER2Mzd3SnR2UzNpRlBWcnAtLXFEOVQ0LVZvUmVaY2JPdVBUaHZoNmFlV1RTOElHa3pFcng1NmNVbkV4cjdLa3ZRUlRqeWFOOFM0SzU2U01mNVNSaVNRcVZDYi03TnJVRnRCVW4tSk1DNUR1TWIxMUhXM3k0YjNJUUxmdVg3bVVZ?oc=5"
+  },
+  "news.google.com/rss/articles/CBMivAFBVV95cUxNSjIxbDIxMXZIU0Q5dDFhS0VBN1p6LXBGN3FMRU80V0plWHBELWZVeTRRSVBYekh2NzBYZGFCVDF3MVhTV2ljZWxSS04zbHBOV2MyZFR5NzFoWG9BRERYZGZtbkNFbDV6aVpVYnp5bHpXbUcxSXl3dmllZ2tydW94Y1lnVk1DNno1SDVrcVkyUXNhaE8zakVYRUpQWnFyWENUM1ZtRmppTTlzazhENzdWcDZoRHpLZkJ3RVd6SQ?oc=5": {
+   "lead": [],
+   "t": 1795895459,
+   "title": [
+    "3",
+    "75m2",
+    "ban",
+    "dep",
+    "full",
+    "hanh",
+    "khu",
+    "kiet",
+    "nang",
+    "ngu",
+    "nguyen",
+    "nha",
+    "phong",
+    "quanh",
+    "rieng",
+    "tri",
+    "vuc",
+    "xung"
+   ],
+   "url": "https://cafeland.vn/map/tin-rao/ban-nha-rieng-nha-dep-kiet-nguyen-nhu-hanh-da-nang-75m2-3-phong-ngu-full-no-3185443.html"
   },
   "news.google.com/rss/articles/CBMivAFBVV95cUxNaVFsYzZRY3BpZ2FobzQ0UHN0Nk5hLV9ONVZLZXBmWFRhWW5yTkdkZXRzQWJMandYdk16VkVHcHN1Q0lvanNlS1dqeXJjWm9iMWVoamxGNFNIOFhZZl85SUkwcmk4dG1YdXBYWm5TUmw3c1RsenVLUGdUZWdSWXhFNVVRc0VIVzZXZWNvQU4wdVJEaTNPc2Z5SC1CaHROLW01M0J3eHNObFVhRV8xbkQ5YTZzMkZubk8zS3o4ag?oc=5": {
    "lead": [],
