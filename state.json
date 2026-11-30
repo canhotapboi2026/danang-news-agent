@@ -1271,7 +1271,7 @@
    "priority": "thuong",
    "site": "Vietnam",
    "source": "Google News - Đà Nẵng",
-   "status": "queued",
+   "status": "expired",
    "title": "Khai trương văn phòng Trung tâm Đổi mới sáng tạo BSR tại thành phố Đà Nẵng",
    "urgent": false,
    "url": "https://www.vietnam.vn/khai-truong-van-phong-trung-tam-doi-moi-sang-tao-bsr-tai-thanh-pho-da-nang"
@@ -5508,6 +5508,27 @@
    "urgent": false,
    "url": "https://tienphong.vn/da-nang-san-sang-phuong-an-so-tan-dan-post1898095.tpo"
   },
+  "8c6bebd7": {
+   "caption": "🎉 VÕ SĨ ĐÀ NẴNG LẬP CÔNG TẠI ĐẠI HỘI THỂ THAO TOÀN QUỐC\n\nĐội tuyển Wushu Đà Nẵng vừa gặt hái thành tích đáng tự hào với ba tấm huy chương tại Đại hội Thể thao toàn quốc lần thứ X năm 2026 tổ chức ở Đồng Nai. Cụ thể, võ sĩ Huỳnh Đỗ Đạt xuất sắc giành huy chương vàng hạng dưới bảy mươi lăm kg nam, vận động viên Bùi Phạm Thảo Nguyên đem về huy chương bạc hạng dưới năm mươi sáu kg nữ, cùng một huy chương đồng thuộc về võ sĩ Nguyễn Văn Quyn ở hạng dưới sáu mươi kg nam. Thành tích này giúp đội tuyển xếp thứ tư toàn đoàn ở nội dung đối kháng. Mọi người thấy màn thể hiện của các vận động viên nhà mình năm nay thế nào?\n\n#Danang #BantinDaNang #DaNangNews #TinTucDaNang #KhamphaDaNang #DaNangDangSong #SuKienDaNang #WushuDaNang\nCre: Vietnam",
+   "card_title": "Võ sĩ Đà Nẵng lập công tại Đại hội Thể thao toàn quốc",
+   "category": "su_kien",
+   "created": 1796066675,
+   "flags": [],
+   "id": "8c6bebd7",
+   "images": [
+    "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/11/30/1796045615038_30-11-tin-tt1.jpeg"
+   ],
+   "media": {
+    "kind": "photo"
+   },
+   "priority": "thuong",
+   "site": "Vietnam",
+   "source": "Google News - Đà Nẵng",
+   "status": "queued",
+   "title": "Võ sĩ Wushu Đà Nẵng giành Huy chương Vàng tại Đại hội Thể thao toàn quốc",
+   "urgent": false,
+   "url": "https://www.vietnam.vn/vo-si-wushu-da-nang-gianh-huy-chuong-vang-tai-dai-hoi-the-thao-toan-quoc"
+  },
   "8c7e4d62": {
    "caption": "🎄 ĐÀ NẴNG RỘN RÀNG CHUẨN BỊ CHUỖI SỰ KIỆN ĐÓN GIÁNG SINH VÀ NĂM MỚI\n\nThành phố Đà Nẵng đang tất bật chuẩn bị hàng loạt hoạt động đặc sắc để phục vụ người dân và du khách trong mùa Giáng sinh cùng dịp chào đón năm mới 2027. Điểm nhấn đáng chú ý là phiên chợ Giáng sinh tại Cung Hội nghị quốc tế Ariyana trên đường Võ Nguyên Giáp diễn ra miễn phí từ ngày 4 đến 6-12 với hơn 70 gian hàng phong phú. Bên cạnh đó, các khu du lịch và nghỉ dưỡng lớn cũng đồng loạt tổ chức nghi thức thắp sáng cây thông, chương trình ẩm thực cùng nhiều không gian trải nghiệm độc đáo. Đặc biệt, Lễ hội Chào năm mới Đà Nẵng 2027 sẽ diễn ra từ ngày 30-12-2026 đến 3-1-2027 tập trung tại phố đi bộ Bạch Đằng và khu vực hai bên sông Hàn. Bà con đã sẵn sàng lên lịch vi vu trải nghiệm không khí lễ hội rực rỡ dịp cuối năm chưa?\n\n#Danang #BantinDaNang #DaNangNews #TinTucDaNang #KhamphaDaNang #DaNangDangSong #SuKienDaNang #GiangSinhDaNang\nCre: Tuổi Trẻ",
    "card_title": "Đà Nẵng rộn ràng chuẩn bị chuỗi sự kiện đón Giáng sinh và năm mới",
@@ -6981,7 +7002,7 @@
    "priority": "thuong",
    "site": "Tuổi Trẻ",
    "source": "Tuổi Trẻ - Tin mới nhất",
-   "status": "queued",
+   "status": "expired",
    "title": "Bà Nguyễn Thị Thanh Nhàn AIC đang bị xử lý trong bao nhiêu vụ án hình sự?",
    "urgent": false,
    "url": "https://tuoitre.vn/ba-nguyen-thi-thanh-nhan-aic-dang-bi-xu-ly-trong-bao-nhieu-vu-an-hinh-su-100261130152737263.htm"
@@ -9027,6 +9048,28 @@
    "title": "Siêu dự án lấn biển gần 55.000 tỷ đồng tại Đà Nẵng có diễn biến mới",
    "urgent": false,
    "url": "https://soha.vn/sieu-du-an-lan-bien-gan-55000-ty-dong-tai-da-nang-co-dien-bien-moi-198261120150129562.htm"
+  },
+  "dc23e72e": {
+   "caption": "⚖️ ĐÀ NẴNG DẪN ĐẦU CẢ NƯỚC VỀ KẾT QUẢ THI HÀNH ÁN DÂN SỰ TRONG NĂM 2026\n\nCông tác thi hành án dân sự tại Đà Nẵng vừa ghi nhận những kết quả ấn tượng khi vươn lên dẫn đầu cả nước ở cả chỉ tiêu số vụ việc và số tiền giải quyết. Theo báo cáo tại buổi làm việc với Ban Pháp chế HĐND thành phố vào chiều 30/11, tính từ đầu năm đến ngày 22/11/2026, đơn vị đã giải quyết xong 21.051 vụ việc (đạt 85,95%) và thu hồi hơn 5.595 tỷ đồng (đạt 67,16%). Đáng chú ý, công tác thu hồi tài sản trong các vụ án tham nhũng, kinh tế cũng đạt kết quả cao với gần 599,5 tỷ đồng được thu hồi, đạt 87,94% số có điều kiện thi hành. Dù vận hành theo mô hình chính quyền địa phương hai cấp với nhiều thách thức, nỗ lực này đã góp phần nâng cao hiệu quả xử lý các vụ việc tồn đọng và giữ vững kỷ cương pháp luật. Bà con thấy sao về những con số ấn tượng này của thành phố mình? ⚖️\n\n#Danang #BantinDaNang #DaNangNews #TinTucDaNang #KhamphaDaNang #DaNangDangSong #PhapLuatDaNang #ThiHanhAnDaNang\nCre: Báo Đại Đoàn Kết",
+   "card_title": "Đà Nẵng dẫn đầu cả nước về kết quả thi hành án dân sự trong năm 2026",
+   "category": "phap_luat",
+   "created": 1796066675,
+   "flags": [],
+   "id": "dc23e72e",
+   "images": [
+    "https://cdn.daidoanket.vn/w1200/uploaded/images/2026/11/30/d1620664-b528-49f9-a4c4-78211b0b835b.jpg",
+    "https://cdn.daidoanket.vn/w1200/uploaded/images/2026/11/30/21362489-443d-4fe7-ab4a-21fce26c37d7.jpg"
+   ],
+   "media": {
+    "kind": "photo"
+   },
+   "priority": "thuong",
+   "site": "Báo Đại Đoàn Kết",
+   "source": "Google News - Đà Nẵng",
+   "status": "queued",
+   "title": "Thi hành án dân sự Đà Nẵng dẫn đầu cả nước về kết quả thi hành án",
+   "urgent": false,
+   "url": "https://daidoanket.vn/thi-hanh-an-dan-su-da-nang-dan-dau-ca-nuoc-ve-ket-qua-thi-hanh-an.html"
   },
   "dc78cb9d": {
    "caption": "🏗️ ĐÀ NẴNG ĐẨY MẠNH NGUỒN VỐN ĐẦU TƯ CÔNG LÀM ĐÒN BẨY PHÁT TRIỂN KINH TẾ\n\nĐà Nẵng đang tập trung sử dụng nguồn vốn đầu tư công làm lực đẩy để thu hút mạnh mẽ các nguồn vốn tư nhân và thúc đẩy kinh tế phát triển. 🏗️ Theo cơ quan chức năng, tính đến giữa tháng 11/2026, thành phố đã giải ngân hơn 14,41 nghìn tỷ đồng, đạt tỷ lệ 86,7% kế hoạch và đứng thứ 7 cả nước. Địa phương ưu tiên nguồn vốn cho các dự án giao thông trọng điểm như nâng cấp Quốc lộ 14D, xây dựng hạ tầng dùng chung bến cảng Liên Chiểu và chuẩn bị tuyến kết nối với khu vực Chu Lai. Việc chú trọng hoàn thiện hạ tầng đồng bộ không chỉ giúp người dân di chuyển thuận tiện hơn mà còn tạo không gian phát triển kinh tế rộng lớn cho toàn thành phố. Bà con thấy hạ tầng giao thông thành phố dạo này thay đổi ra sao?\n\n#Danang #BantinDaNang #DaNangNews #TinTucDaNang #KhamphaDaNang #DaNangDangSong #KinhTeDaNang #CangLienChieu\nCre: Vietnam",
@@ -27748,6 +27791,58 @@
    ],
    "url": "https://daidoanket.vn/da-nang-tham-hoi-dong-vien-nguoi-co-uy-tin-va-ho-kho-khan-tai-tra-leng.html"
   },
+  "daidoanket.vn/thi-hanh-an-dan-su-da-nang-dan-dau-ca-nuoc-ve-ket-qua-thi-hanh-an.html": {
+   "lead": [
+    "1",
+    "11",
+    "2026",
+    "22",
+    "30",
+    "38",
+    "836",
+    "ban",
+    "bao",
+    "cao",
+    "che",
+    "chieu",
+    "cong",
+    "cuc",
+    "cuoi",
+    "dan",
+    "dat",
+    "dung",
+    "hanh",
+    "hdnd",
+    "hop",
+    "ket",
+    "khoa",
+    "lam",
+    "nang",
+    "noi",
+    "phai",
+    "phap",
+    "pho",
+    "phuc",
+    "qua",
+    "tac",
+    "thanh",
+    "thi",
+    "tich",
+    "tong"
+   ],
+   "t": 1796066675,
+   "title": [
+    "dan",
+    "dau",
+    "hanh",
+    "ket",
+    "nang",
+    "nuoc",
+    "qua",
+    "thi"
+   ],
+   "url": "https://daidoanket.vn/thi-hanh-an-dan-su-da-nang-dan-dau-ca-nuoc-ve-ket-qua-thi-hanh-an.html"
+  },
   "danang.gov.vn/vi/w/thong-tin-bao-chi-sang-21-11-2026": {
    "lead": [
     "11",
@@ -38654,6 +38749,22 @@
     "tet"
    ],
    "url": "https://dantri.com.vn/giao-duc/hoc-sinh-ca-nuoc-co-duoc-nghi-3-ngay-dip-tet-duong-lich-2027-20261125234004534.htm"
+  },
+  "dantri.com.vn/giao-duc/hoc-sinh-ha-noi-hoc-cach-tu-bao-ve-truoc-bay-bat-coc-online-20261130233747657.htm": {
+   "lead": [],
+   "t": 1796066675,
+   "title": [
+    "bao",
+    "bat",
+    "bay",
+    "cach",
+    "coc",
+    "hoc",
+    "noi",
+    "online",
+    "sinh"
+   ],
+   "url": "https://dantri.com.vn/giao-duc/hoc-sinh-ha-noi-hoc-cach-tu-bao-ve-truoc-bay-bat-coc-online-20261130233747657.htm"
   },
   "dantri.com.vn/giao-duc/hoc-sinh-ha-noi-ung-pho-voi-bat-coc-online-de-xuat-sang-kien-an-toan-giao-thong-20261125144721394.htm": {
    "lead": [],
@@ -75822,6 +75933,21 @@
    ],
    "url": "https://www.vietnam.vn/tra-tan-dinh-hinh-khong-gian-phat-trien-moi-voi-tam-nhin-den-nam-2050"
   },
+  "news.google.com/rss/articles/CBMilwFBVV95cUxQT25iOEYtbGVMRm1VZ05YX2hmZjBKdHY1aXpEMzdkSlVRUmZKVnpLZDYxemdaeUNKdzgtd0JRaV9uV0Uyd3VRY3E5QjJuTWI5NjFIQy1WMURDeTl4cjNfMlZfZUI0emdpX3lEOS1CVGlUTENscnJELWIwR2VGQW5EX0taWi11WDFIYUl6Z0dEelB1czNoNzBJ?oc=5": {
+   "lead": [],
+   "t": 1796066675,
+   "title": [
+    "dan",
+    "dau",
+    "hanh",
+    "ket",
+    "nang",
+    "nuoc",
+    "qua",
+    "thi"
+   ],
+   "url": "https://daidoanket.vn/thi-hanh-an-dan-su-da-nang-dan-dau-ca-nuoc-ve-ket-qua-thi-hanh-an.html"
+  },
   "news.google.com/rss/articles/CBMilwFBVV95cUxQTURTUDJQNi0yanRKZ0xoenBHUThJTFg5aHNPaFNTdW4wRm94bmtNR1hmVWV2RjZQa3IyeHVoYmVPQTNhdXFYRjZwdWFpOW8yU0tlSW5JUDJPT3RKbUtLSUJtSllOZk5ldUlyWEliSWEtRFlqb3NyWG94UHJTZThSaWJRc3dzb2JmSXFyYmpHMDlja3RCTHJB?oc=5": {
    "lead": [],
    "t": 1795521372,
@@ -76538,6 +76664,25 @@
    ],
    "url": "https://www.vietnam.vn/video-da-nang-canh-bao-mua-lon-thuy-dien-dau-nguon-dieu-tiet-nuoc-don-lu"
   },
+  "news.google.com/rss/articles/CBMimwFBVV95cUxQMjhHQUIwX1YtaXlqbkFiYmVrMUVMTVc2M0VCN3d1aDM4b0o5cVV5ZmdJOVJTSDMxU3ZTRzBESkZmdXNzcEVhRkZscmlnRW9XMXFKcTF5WFc0blVYeTBoTFVzdFRqN0ZfMXlsMnFfemVNbzRTb2p3aU5rTHpGc0lDLS1DUjljQ213bnY0cEJQVE1aVTBZNnhaQjZ2OA?oc=5": {
+   "lead": [],
+   "t": 1796066675,
+   "title": [
+    "chuong",
+    "dai",
+    "gianh",
+    "hoi",
+    "huy",
+    "nang",
+    "quoc",
+    "thao",
+    "the",
+    "toan",
+    "vang",
+    "wushu"
+   ],
+   "url": "https://www.vietnam.vn/vo-si-wushu-da-nang-gianh-huy-chuong-vang-tai-dai-hoi-the-thao-toan-quoc"
+  },
   "news.google.com/rss/articles/CBMimwFBVV95cUxQRFIxaEozdkFCTVd1SXYyb3dhTER4dDNDZi1ESmhGMUpTT01pOUF5U0lYd2xRTGJqYzhMQVVhVHhqS0hWWnk5cVVjUXdjMS1LeWNXallWY1FVb1FfSjk5cTRxYWFQMnVfM0R1a2QwVnB2RmFhSjNpcHRNX1JmWGxnVldaQzFFZ2FSVzJibnFuNUFTTWgzMzl3WnhOWQ?oc=5": {
    "lead": [],
    "t": 1795888691,
@@ -76755,6 +76900,23 @@
     "vien"
    ],
    "url": "https://www.vietnam.vn/gan-100-van-dong-vien-tham-du-giai-cau-long-phuong-dien-ban-dong-nam-2026"
+  },
+  "news.google.com/rss/articles/CBMinAFBVV95cUxPc3NvSlk0cTZkSFR1YzZ0X25ZbHFucGZHVnNwMTlZZ2Vnc2dlYnlZUWpfa3RDVnJBNUxXUUJlYWk5ODNIMjJBOUF6WXo5bWdHcTFJZnJYLVozRzBRbUxRbTl0eEJ6N1dMY0pYR29aSzdoWnN3Y3ZrclBPZEJ0VFliQ1BUemJnMThISXZuMVZYZE9Ta25KTFNyMHl5emM?oc=5": {
+   "lead": [],
+   "t": 1796066675,
+   "title": [
+    "dong",
+    "hoi",
+    "khan",
+    "kho",
+    "leng",
+    "nang",
+    "tham",
+    "tin",
+    "tra",
+    "vien"
+   ],
+   "url": "https://www.vietnam.vn/fr/da-nang-tham-hoi-dong-vien-nguoi-co-uy-tin-va-ho-kho-khan-tai-tra-leng"
   },
   "news.google.com/rss/articles/CBMinAFBVV95cUxQU2VQOFRVNUs2ZjBicG8wQ3hfMjl3aW9fd3VidUdYZmdFU0V3VG41bEFZMU43eERDeGN2SnN1NG8xVTRFZTJtU2ZtODJTeVAzd1k0SEdFN3lFM294SVp5LWNDd05INWlEa0VPOEExTDZPSUthVnROWlVsR2Utd2RLaXJRTXpLaksyRTktNnBCNnYxY3U2dmJoVjRhbks?oc=5": {
    "lead": [],
@@ -77608,21 +77770,6 @@
     "thieu"
    ],
    "url": "https://doisongphapluat.com.vn/giai-cuu-2-thieu-nu-o-da-nang-sap-bay-viec-nhe-luong-cao-a738999.html"
-  },
-  "news.google.com/rss/articles/CBMiogFBVV95cUxNZFR5TkhTMklWdTVGNkpqMzVHd21HcS05Z0I2LUt4Nl95clEwTGt4dHRLbWJmeElhX2h0aVFIUXVoU2VDX0lyNUxKQ0dkRmlPUjl3N3pPMFJGbnhqSzRVSDQ0eXQ4ckVNN1NqeHRPMGxGZzJuWWxnZnVwZ2hWVjU4OEQ2bTBtODV5WlNTSmhSVUVfd1BQZHBSMVhyMmhpT29Ua0E?oc=5": {
-   "lead": [],
-   "t": 1794854162,
-   "title": [
-    "2026",
-    "23",
-    "cuoc",
-    "hoach",
-    "huy",
-    "nang",
-    "thanh",
-    "tra"
-   ],
-   "url": "https://taichinhdoanhnghiep.net.vn/da-nang-huy-23-cuoc-thanh-tra-trong-ke-hoach-nam-2026-d71371.html"
   },
   "news.google.com/rss/articles/CBMiogFBVV95cUxNZWlyYnIwMjhWdk80ZmlGUTdrX0RzT2FMQ0RCbGZfckctLXBvSjVici1TQzlPNExVejZ1RjgyOWMyZElfNGZTZE1fRUd5NlN5MnZZXzJCYVJDTWNhVExKM0RsVHpXQ3hpdTVQM2N0YlQ3enJQZ1AzaUU5MVpQZnlqUmZzWF9nUmFfZTdoVDFTM1V2NVVGcVg0dWYyN3BzN0VITHc?oc=5": {
    "lead": [],
@@ -79430,26 +79577,6 @@
     "vuon"
    ],
    "url": "https://tin.skydoor.net/news/trung-quoc/dua-da-nang-thanh-thuong-hieu-toan-cau-bai-2-hanh-trinh-da-8450807"
-  },
-  "news.google.com/rss/articles/CBMiqgFBVV95cUxNZXRIZTllT2ZSdDZpUU0xMU5wVlBnWFI1RGdrMENJZGVVYUZ2MmZPXzNiS3FDeXRBNWQ5NG1aeFVHaEkzaGMwbU9SdWtVU3NnTWl0S0N1UFZYcnc2bmh5NUUzbTF2RGk4aUxNQ2xJeXNLMkU1NG8yMmN4YkUzX2syaWQzTjc3S1RIX2lvUm9BU1VGdlFyQkVyWUZxZVQyREtIWXBURl9CY2MzZw?oc=5": {
-   "lead": [],
-   "t": 1794854162,
-   "title": [
-    "cao",
-    "chat",
-    "dang",
-    "dao",
-    "doi",
-    "luong",
-    "moi",
-    "nang",
-    "pho",
-    "tam",
-    "tao",
-    "thanh",
-    "truong"
-   ],
-   "url": "https://tin.skydoor.net/news/suc-khoe-truong-cao-dang-y-te-thanh-pho-da-nang-doi-moi-nang-tam-chat-8437049"
   },
   "news.google.com/rss/articles/CBMiqgFBVV95cUxNcUZnc2d6d0JFQTBUTURjNDZ5emZWSDJ1a18xNGxYN1VTZXBtRWdoeXhTWEtpWnRBU3NRd0x2M21EOFQtZFdaYmNfTkh6bHFQSEZFRnF3VldZNEMtUVZybU9yQWM4ckhqMVNMOEUtRXZQNDZNVkpmVmJ1cmxwNTBBNWNkZ3EzNUZTTXg4NHg3cXU3c0pCV29aU3loRXdNRXI5WXd1Rkt4MjQ5QQ?oc=5": {
    "lead": [],
@@ -193987,6 +194114,75 @@
     "vinwonders"
    ],
    "url": "https://www.vietnam.vn/vinwonders-cua-hoi-va-tau-di-san-hue-da-nang-hai-goi-y-cho-ky-nghi-mien-trung"
+  },
+  "vietnam.vn/vo-si-wushu-da-nang-gianh-huy-chuong-vang-tai-dai-hoi-the-thao-toan-quoc": {
+   "lead": [
+    "11",
+    "195",
+    "20",
+    "2026",
+    "3",
+    "30",
+    "4",
+    "chuong",
+    "dai",
+    "dau",
+    "dien",
+    "dno",
+    "doan",
+    "doi",
+    "dong",
+    "dung",
+    "gan",
+    "hoi",
+    "huan",
+    "huy",
+    "khang",
+    "kho",
+    "khuon",
+    "lan",
+    "long",
+    "luyen",
+    "mang",
+    "mon",
+    "nai",
+    "nang",
+    "noi",
+    "pho",
+    "quoc",
+    "quy",
+    "tam",
+    "thanh",
+    "thao",
+    "the",
+    "thi",
+    "thu",
+    "thuoc",
+    "tinh",
+    "toan",
+    "trung",
+    "tuyen",
+    "van",
+    "vien",
+    "wushu",
+    "xep"
+   ],
+   "t": 1796066675,
+   "title": [
+    "chuong",
+    "dai",
+    "gianh",
+    "hoi",
+    "huy",
+    "nang",
+    "quoc",
+    "thao",
+    "the",
+    "toan",
+    "vang",
+    "wushu"
+   ],
+   "url": "https://www.vietnam.vn/vo-si-wushu-da-nang-gianh-huy-chuong-vang-tai-dai-hoi-the-thao-toan-quoc"
   },
   "vietnam.vn/vong-8-v-league-2026-27-hoang-duc-toa-sang-ninh-binh-vuot-ai-chi-lang": {
    "lead": [
