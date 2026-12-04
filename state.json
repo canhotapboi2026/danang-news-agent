@@ -5225,6 +5225,29 @@
    "urgent": false,
    "url": "https://baovanhoa.vn/giai-chay-dem-thap-sang-song-han-2027-chao-nam-moi-tai-da-nang.html"
   },
+  "8b4ab774": {
+   "caption": "💼 KINH TẾ ĐÀ NẴNG 11 THÁNG GHI NHẬN ĐÀ PHỤC HỒI VÀ TĂNG TRƯỞNG MẠNH MẼ\n\nBức tranh kinh tế của thành phố Đà Nẵng trong 11 tháng qua ghi nhận đà phục hồi tích cực và tăng trưởng toàn diện. Thành phố đạt được kết quả này nhờ động lực bứt phá từ lĩnh vực thương mại - dịch vụ, cùng với sự đi lên vững chắc của ngành công nghiệp chế biến, chế tạo. Những tín hiệu khả quan này đang tạo nền tảng vững vàng để địa phương bứt tốc hoàn thành các chỉ tiêu kinh tế trong cả năm. Bà con thấy tình hình kinh doanh, buôn bán dạo này thế nào?\n\n#Danang #BantinDaNang #DaNangNews #TinTucDaNang #KhamphaDaNang #DaNangDangSong #KinhTeDaNang\nCre: Báo Đà Nẵng",
+   "card_title": "Kinh tế Đà Nẵng 11 tháng ghi nhận đà phục hồi và tăng trưởng mạnh mẽ",
+   "category": "kinh_te",
+   "created": 1796387758,
+   "fb_link": "https://www.facebook.com/904711256069968_122126695023267109",
+   "fb_post_id": "904711256069968_122126695023267109",
+   "flags": [],
+   "id": "8b4ab774",
+   "images": [
+    "https://bqn.1cdn.vn/thumbs/1200x630/2026/12/04/bia.png"
+   ],
+   "media": {
+    "kind": "photo"
+   },
+   "priority": "thuong",
+   "site": "Báo Đà Nẵng",
+   "source": "Google News - Đà Nẵng",
+   "status": "posted",
+   "title": "[Infographic] - Kinh tế Đà Nẵng 11 tháng: bứt phá tăng trưởng",
+   "urgent": false,
+   "url": "https://baodanang.vn/infographic-kinh-te-da-nang-11-thang-but-pha-tang-truong-3360499.html"
+  },
   "8b4b1ee6": {
    "caption": "📰 ĐÀ NẴNG CÔNG BỐ CÁC QUYẾT ĐỊNH CỦA BAN BÍ THƯ VỀ CÔNG TÁC CÁN BỘ\n\nVào ngày 27/11, Ban Thường vụ Thành ủy Đà Nẵng đã tổ chức hội nghị để công bố các quyết định của Ban Bí thư liên quan đến công tác cán bộ tại địa phương. Bên cạnh đó, khu vực miền Trung cũng được nhận định sắp hứng chịu đợt mưa lớn trên diện rộng từ tối 27/11 đến sáng 30/11, kèm nguy cơ xảy ra lũ quét, ngập lụt và sạt lở đất.\n\n#Danang #BantinDaNang #DaNangNews #TinTucDaNang #KhamphaDaNang #DaNangDangSong #SuKienDaNang\nCre: Tiền Phong",
    "card_title": "Đà Nẵng công bố các quyết định của Ban Bí thư về công tác cán bộ",
@@ -9402,7 +9425,7 @@
    "priority": "thuong",
    "site": "Báo Đà Nẵng",
    "source": "Google News - Đà Nẵng",
-   "status": "queued",
+   "status": "expired",
    "title": "Đà Nẵng tăng cường hợp tác toàn diện với tỉnh Champasak (Lào)",
    "urgent": false,
    "url": "https://baodanang.vn/da-nang-tang-cuong-hop-tac-toan-dien-voi-tinh-champasak-lao-3360486.html"
@@ -20810,6 +20833,81 @@
     "vov",
     "yeu"
    ]
+  },
+  {
+   "t": 1796387758,
+   "tok": [
+    "11",
+    "ban",
+    "bantindanang",
+    "bao",
+    "bien",
+    "buc",
+    "buon",
+    "but",
+    "chac",
+    "che",
+    "chi",
+    "cong",
+    "cre",
+    "cuc",
+    "danang",
+    "danangdangsong",
+    "danangnews",
+    "dang",
+    "dao",
+    "dat",
+    "dia",
+    "dich",
+    "dien",
+    "doanh",
+    "dong",
+    "ghi",
+    "hieu",
+    "hinh",
+    "hoan",
+    "hoi",
+    "ket",
+    "kha",
+    "khamphadanang",
+    "kinh",
+    "kinhtedanang",
+    "len",
+    "linh",
+    "luc",
+    "mai",
+    "manh",
+    "nang",
+    "nao",
+    "nganh",
+    "nghiep",
+    "nhan",
+    "nho",
+    "pha",
+    "pho",
+    "phuc",
+    "phuong",
+    "qua",
+    "quan",
+    "tang",
+    "tao",
+    "thanh",
+    "thay",
+    "the",
+    "thuong",
+    "tich",
+    "tieu",
+    "tin",
+    "tinh",
+    "tintucdanang",
+    "toan",
+    "toc",
+    "tranh",
+    "truong",
+    "vang",
+    "vuc",
+    "vung"
+   ]
   }
  ],
  "posted_times": [
@@ -20925,7 +21023,8 @@
   1796354449,
   1796363979,
   1796374221,
-  1796378894
+  1796378894,
+  1796387758
  ],
  "seen": {
   "afamily.vn/bua-com-trong-can-bep-ngap-nuoc-loi-di-bang-ghe-nhua-trong-ngay-thu-3-ngap-lut-o-da-nang-236261130231350083.chn": {
@@ -22161,6 +22260,66 @@
     "tranh"
    ],
    "url": "https://baodanang.vn/gan-400-ca-koi-toan-quoc-tranh-giai-hoa-hau-tai-da-nang-3359963.html"
+  },
+  "baodanang.vn/infographic-kinh-te-da-nang-11-thang-but-pha-tang-truong-3360499.html": {
+   "lead": [
+    "11",
+    "ban",
+    "bien",
+    "binh",
+    "boi",
+    "buc",
+    "but",
+    "chac",
+    "che",
+    "cong",
+    "dang",
+    "dich",
+    "dien",
+    "dno",
+    "dong",
+    "duyet",
+    "ghi",
+    "gui",
+    "hien",
+    "hoi",
+    "kinh",
+    "len",
+    "luan",
+    "luc",
+    "mai",
+    "manh",
+    "nang",
+    "nghiep",
+    "nhan",
+    "pha",
+    "pho",
+    "phuc",
+    "tang",
+    "tao",
+    "tap",
+    "thanh",
+    "thi",
+    "thuong",
+    "toan",
+    "toc",
+    "tranh",
+    "truong",
+    "vang",
+    "vung"
+   ],
+   "t": 1796387758,
+   "title": [
+    "11",
+    "but",
+    "infographic",
+    "kinh",
+    "nang",
+    "pha",
+    "tang",
+    "truong"
+   ],
+   "url": "https://baodanang.vn/infographic-kinh-te-da-nang-11-thang-but-pha-tang-truong-3360499.html"
   },
   "baodanang.vn/ket-noi-mien-di-san-hue-da-nang-3359193.html": {
    "lead": [
@@ -68734,6 +68893,21 @@
     "van"
    ],
    "url": "https://vtv.vn/dac-sac-khong-gian-van-hoa-xo-dang-giua-long-da-nang-100261126174102007.htm"
+  },
+  "news.google.com/rss/articles/CBMilAFBVV95cUxNWlQ3X2QyTC1qaHo1SWthWFFJckFrcHFxd1pOazNfelF4c1drVkdCZW9BOXUzQmlVZE9WSXUweXl3TlFuZUlXTEp2SWZOMWFBQURQSTloU2lsbEtRemlZLWxjUm5wZUd0Y19ZNHViYU81VmY3cy1RcEJUaGUtWjdxUFdwMENpUUZDZGRXZF9BUVlEM2Jz?oc=5": {
+   "lead": [],
+   "t": 1796387758,
+   "title": [
+    "11",
+    "but",
+    "infographic",
+    "kinh",
+    "nang",
+    "pha",
+    "tang",
+    "truong"
+   ],
+   "url": "https://baodanang.vn/infographic-kinh-te-da-nang-11-thang-but-pha-tang-truong-3360499.html"
   },
   "news.google.com/rss/articles/CBMilAFBVV95cUxONjNuUEphSVJzMkpuSVZDUHlUdElJZ2Mzb19QZjBtWmhjRXZOSVY0WjNVcVRIcE9zVVJadFU3UUtyTGpSMC1Pd2w2UW9MV1h3Nm12bHU5ZXJCaTZnNTROMGJhcDdDSDQtYXFKNGxFU01OSW9WS1VDeS0yc01wVnh3TmZXcnpVLXdON2IwM0JOQnlEcWlz?oc=5": {
    "lead": [],
