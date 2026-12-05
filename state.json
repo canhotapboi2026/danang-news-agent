@@ -3429,28 +3429,6 @@
    "urgent": false,
    "url": "https://thanhnien.vn/san-ui-mot-phan-qua-doi-lam-bai-tap-ket-khoang-san-trai-phep-o-da-nang-185261122152333405.htm"
   },
-  "61ebfd08": {
-   "caption": "🚨 CẢNH BÁO NGUY CƠ LŨ QUÉT VÀ SẠT LỞ ĐẤT TẠI ĐÀ NẴNG CÙNG CÁC TỈNH KHU VỰC\n\nCơ quan chức năng vừa đưa ra cảnh báo khẩn về nguy cơ cao xảy ra lũ quét, sạt lở đất và sụt lún trên các sườn dốc cũng như khu vực suối nhỏ trong vòng 6 giờ tới tính từ ngày 22/11/2026. Cảnh báo này áp dụng đối với các địa phương gồm TP. Đà Nẵng, TP. Huế, Quảng Ngãi và Gia Lai do chịu ảnh hưởng từ mưa lũ hoặc dòng chảy xiết. Người dân sống ở vùng núi, khu vực ven sông suối và địa hình dốc cần hết sức chú ý theo dõi diễn biến thời tiết, chủ động triển khai các phương án an toàn để bảo vệ bản thân và gia đình.\n\n#Danang #BantinDaNang #DaNangNews #TinTucDaNang #KhamphaDaNang #DaNangDangSong #ThoiTietDaNang #LuQuet\nCre: Báo Lâm Đồng",
-   "card_title": "Cảnh báo nguy cơ lũ quét và sạt lở đất tại Đà Nẵng cùng các tỉnh khu vực",
-   "category": "thoi_tiet",
-   "created": 1795296300,
-   "flags": [],
-   "id": "61ebfd08",
-   "images": [
-    "https://daknong.1cdn.vn/thumbs/1200x630/2026/11/22/img_031d3bfb.jpg"
-   ],
-   "media": {
-    "kind": "photo"
-   },
-   "priority": "khan",
-   "site": "Báo Lâm Đồng",
-   "source": "Google News - Đà Nẵng",
-   "status": "expired",
-   "tg_msg_id": 675,
-   "title": "Cảnh báo lũ quét, sạt lở đất ngày 22/11/2026 tại TP. Huế,...",
-   "urgent": true,
-   "url": "https://baolamdong.vn/canh-bao-lu-quet-sat-lo-dat-ngay-22112026-tai-tp-hue-tp-da-nang-quang-ngai-va-gia-lai-475239.html"
-  },
   "61ec3e38": {
    "caption": "💼 GIÁ MĂNG CỤT TIÊN PHƯỚC TRÁI VỤ TĂNG VỌT LÊN MỨC KỶ LỤC\n\nBà con mê măng cụt chắc hẳn sẽ bất ngờ khi giá măng cụt Tiên Phước trái vụ đang tăng vọt lên mức cao kỷ lục. Ghi nhận vào sáng 27/11, giá thu mua măng cụt tận vườn đã vọt lên 180.000 đồng/kg, thậm chí hàng đẹp loại 11-12 trái/kg được thương lái sẵn sàng mua với giá 190.000 đồng/kg, cao gấp nhiều lần so với mức 60.000 - 70.000 đồng/kg hồi giữa năm. Giá bán lẻ đến tay người tiêu dùng hiện chạm mốc 220.000 - 250.000 đồng/kg nhưng vẫn rơi vào tình trạng khan hiếm hàng. Theo đại diện địa phương, nắng nóng kéo dài khiến măng cụt chín sớm hơn 20 ngày, sản lượng hạn chế cùng việc nông dân tích cực bán qua các kênh thương mại điện tử đã đẩy giá nông sản tăng cao. Dự kiến các vườn măng cụt sẽ còn một đợt thu hoạch nữa để phục vụ thị trường vào dịp Tết Nguyên đán sắp tới. Mọi người đã tranh thủ thưởng thức loại trái cây trái mùa này chưa?\n\n#Danang #BantinDaNang #DaNangNews #TinTucDaNang #KhamphaDaNang #DaNangDangSong #KinhTeDaNang #MangCutTienPhuoc\nCre: Dân trí",
    "card_title": "Giá măng cụt Tiên Phước trái vụ tăng vọt lên mức kỷ lục",
@@ -5800,7 +5778,7 @@
    "priority": "thuong",
    "site": "Báo Pháp luật Việt Nam",
    "source": "Google News - Đà Nẵng",
-   "status": "queued",
+   "status": "expired",
    "title": "“Người hùng” cứu hàng xóm trước mũi tàu hỏa ở Đà Nẵng xin không nhận hỗ trợ",
    "urgent": false,
    "url": "https://baophapluat.vn/nguoi-hung-cuu-hang-xom-truoc-mui-tau-hoa-o-da-nang-xin-khong-nhan-ho-tro.html"
@@ -6108,7 +6086,7 @@
    "priority": "thuong",
    "site": "Dân trí",
    "source": "Dân trí - Trang chủ",
-   "status": "pending",
+   "status": "expired",
    "tg_msg_id": 1190,
    "title": "Vụ cứu người sát mũi tàu hỏa: 12 toa tàu đồng loạt ghìm bánh hãm phi thường",
    "urgent": false,
@@ -23104,52 +23082,6 @@
     "xay"
    ],
    "url": "https://baodautu.vn/nha-dau-tu-hoa-ky-rot-117-trieu-usd-xay-nha-may-pin-nang-luong-tai-da-nang-d747292.html"
-  },
-  "baolamdong.vn/canh-bao-lu-quet-sat-lo-dat-ngay-22112026-tai-tp-hue-tp-da-nang-quang-ngai-va-gia-lai-475239.html": {
-   "lead": [
-    "6",
-    "ban",
-    "cap",
-    "dat",
-    "doc",
-    "dong",
-    "gia",
-    "gio",
-    "hoac",
-    "hue",
-    "khu",
-    "lai",
-    "lun",
-    "mua",
-    "nang",
-    "ngai",
-    "nguy",
-    "nhat",
-    "nho",
-    "quang",
-    "quet",
-    "sat",
-    "suoi",
-    "suon",
-    "sut",
-    "toi",
-    "vuc",
-    "xay",
-    "xem"
-   ],
-   "t": 1795296300,
-   "title": [
-    "11",
-    "2026",
-    "22",
-    "bao",
-    "canh",
-    "dat",
-    "hue",
-    "quet",
-    "sat"
-   ],
-   "url": "https://baolamdong.vn/canh-bao-lu-quet-sat-lo-dat-ngay-22112026-tai-tp-hue-tp-da-nang-quang-ngai-va-gia-lai-475239.html"
   },
   "baophapluat.vn/da-nang-khen-thuong-tai-xe-kip-thoi-ngan-nguoi-dan-ong-nhay-cau.html": {
    "lead": [
@@ -74224,22 +74156,6 @@
    ],
    "url": "https://doanhnhan.congly.vn/thoi-tiet-hom-nay-29-11-ha-noi-ngay-nang-da-nang-den-dak-lak-tiep-tuc-mua-lon-e31d157e.html"
   },
-  "news.google.com/rss/articles/CBMiuwFBVV95cUxQVktlODlaV09pNFZ6U25ob3hQOHVxQ1dwRmtlY0RFdmt5UG9XbnhnU09wWEdCaFBFT1dQZHhsdTAtbC1nWjJNV0l4cU5jcXN1d2lVVVFOWkNCOXYzU2kyX2s0U3hYOE5tSllxR2JxZUFTT1EzaHNJaVgzcElVdTUxRFZRTmk1SE9NMFJ4cG9iZ0VIVGRBeG4wXzZtaXA5N0pNUW5DU1pra0JCMy1CdVJWWlZkcUhIM3dRaVRV?oc=5": {
-   "lead": [],
-   "t": 1795296300,
-   "title": [
-    "11",
-    "2026",
-    "22",
-    "bao",
-    "canh",
-    "dat",
-    "hue",
-    "quet",
-    "sat"
-   ],
-   "url": "https://baolamdong.vn/canh-bao-lu-quet-sat-lo-dat-ngay-22112026-tai-tp-hue-tp-da-nang-quang-ngai-va-gia-lai-475239.html"
-  },
   "news.google.com/rss/articles/CBMivAFBVV95cUxNMWhRSjlFa21IX1V0M19GOG40OVMwREhfU2t3ZXJkWjRTTk5JeHB1cVI2allIYjcxNkh1THdKTm9mOEx2QVViblN3TU1sYlY1c1I0LUJYNEZNUW1lckpieGRCU24tVGFvLUNjTTUtNTNseHdFazdCcDBuMGotcTJWWGk0cG50cGY5blF2bGs0VWRqbmE3bmEya21Gdk4wc0YxdlhvbXY5TGQ5Qmg1Z2JUd0RKZWV0ZEoxR1FMOQ?oc=5": {
    "lead": [],
    "t": 1795945120,
@@ -80648,6 +80564,27 @@
     "tuoi"
    ],
    "url": "https://thanhnien.vn/billiards-than-dong-han-quoc-gay-sot-voi-5-chuc-vo-dich-pba-o-tuoi-19-18526112923365975.htm"
+  },
+  "thanhnien.vn/billiards-tran-quyet-chien-bao-phuong-vinh-san-chuc-vo-dich-world-cup-tai-chau-phi-185261206013620304.htm": {
+   "lead": [],
+   "t": 1796506216,
+   "title": [
+    "bao",
+    "billiards",
+    "chau",
+    "chien",
+    "chuc",
+    "cup",
+    "dich",
+    "phi",
+    "phuong",
+    "quyet",
+    "san",
+    "tran",
+    "vinh",
+    "world"
+   ],
+   "url": "https://thanhnien.vn/billiards-tran-quyet-chien-bao-phuong-vinh-san-chuc-vo-dich-world-cup-tai-chau-phi-185261206013620304.htm"
   },
   "thanhnien.vn/billiards-tran-thanh-luc-thang-thuyet-phuc-thang-tien-vong-tu-ket-dai-hoi-185261128172149827.htm": {
    "lead": [],
@@ -94161,6 +94098,27 @@
     "viet"
    ],
    "url": "https://thanhnien.vn/hlv-mali-chung-toi-phai-het-suc-de-chung-u17-viet-nam-va-se-tan-cong-du-doi-de-quyet-thang-185261125213723862.htm"
+  },
+  "thanhnien.vn/hlv-pochettino-chua-het-bang-hoang-vu-bi-cdv-chan-xe-khen-ngoi-mu-da-vuot-qua-tam-bao-185261206024226699.htm": {
+   "lead": [],
+   "t": 1796506216,
+   "title": [
+    "bang",
+    "bao",
+    "cdv",
+    "chan",
+    "chua",
+    "het",
+    "hlv",
+    "hoang",
+    "khen",
+    "ngoi",
+    "pochettino",
+    "qua",
+    "tam",
+    "vuot"
+   ],
+   "url": "https://thanhnien.vn/hlv-pochettino-chua-het-bang-hoang-vu-bi-cdv-chan-xe-khen-ngoi-mu-da-vuot-qua-tam-bao-185261206024226699.htm"
   },
   "thanhnien.vn/hlv-polking-clb-cahn-se-canh-tranh-song-phang-va-quyet-thang-a-quan-nhat-ban-kashiwa-reysol-185261130121545409.htm": {
    "lead": [],
@@ -116905,21 +116863,6 @@
     "world"
    ],
    "url": "https://thanhnien.vn/tran-cuoi-gap-mali-u17-viet-nam-can-dieu-kien-gi-de-gianh-ve-vao-vong-32-doi-world-cup-185261124021108572.htm"
-  },
-  "thanhnien.vn/tran-dau-then-chot-cua-u17-viet-nam-tai-world-cup-185261121192258309.htm": {
-   "lead": [],
-   "t": 1795296300,
-   "title": [
-    "17",
-    "chot",
-    "cup",
-    "dau",
-    "then",
-    "tran",
-    "viet",
-    "world"
-   ],
-   "url": "https://thanhnien.vn/tran-dau-then-chot-cua-u17-viet-nam-tai-world-cup-185261121192258309.htm"
   },
   "thanhnien.vn/tran-hung-dao-tren-san-khau-idecaf-chuyen-doi-phia-sau-hao-khi-dong-a-185261123181311952.htm": {
    "lead": [],
@@ -165979,6 +165922,26 @@
     "tiet"
    ],
    "url": "https://tuoitre.vn/thoi-tiet-hom-nay-5-12-ca-nuoc-nang-nam-bo-nang-nong-100261204161247142.htm"
+  },
+  "tuoitre.vn/thoi-tiet-hom-nay-6-12-ngay-cuoi-tuan-ca-nuoc-nang-rao-mot-so-noi-mua-chieu-100261205155411648.htm": {
+   "lead": [],
+   "t": 1796506216,
+   "title": [
+    "12",
+    "6",
+    "chieu",
+    "cuoi",
+    "hom",
+    "mua",
+    "nang",
+    "noi",
+    "nuoc",
+    "rao",
+    "thoi",
+    "tiet",
+    "tuan"
+   ],
+   "url": "https://tuoitre.vn/thoi-tiet-hom-nay-6-12-ngay-cuoi-tuan-ca-nuoc-nang-rao-mot-so-noi-mua-chieu-100261205155411648.htm"
   },
   "tuoitre.vn/thong-doc-nhat-ban-hat-tieng-viet-trong-mv-dat-giai-thuong-toan-quoc-ve-thong-tin-doi-ngoai-100261202131047035.htm": {
    "lead": [],
