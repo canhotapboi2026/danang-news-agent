@@ -2531,6 +2531,30 @@
    "urgent": true,
    "url": "https://www.vietnam.vn/da-nang-chu-dong-ung-pho-mua-lon-nguy-co-lu-quet-sat-lo"
   },
+  "41fb3ec0": {
+   "caption": "🏰 HOÀN THÀNH TRÙNG TU DI TÍCH QUỐC GIA ĐẶC BIỆT THÀNH ĐIỆN HẢI\n\nCông trình tu bổ và phục hồi di tích thành Điện Hải tại phường Hải Châu vừa chính thức khánh thành vào ngày 6/12 sau đợt trùng tu quy mô lớn nhất từ trước đến nay. Nơi đây từng là cánh cửa thép quan trọng trong hệ thống phòng thủ của triều Nguyễn, gắn liền với cuộc chiến chống liên quân Pháp Tây Ban Nha từ gần 170 năm trước. Sau khi hoàn thành, di tích được kỳ vọng trở thành không gian di sản sống kết hợp công nghệ thực tế ảo để kể câu chuyện lịch sử cho người dân và du khách. Bà con đã ghé qua không gian trưng bày mới này chưa.\n\n#Danang #BantinDaNang #DaNangNews #TinTucDaNang #KhamphaDaNang #DaNangDangSong #DuLichDaNang #ThanhDienHai\nCre: VnExpress",
+   "card_title": "Hoàn thành trùng tu di tích quốc gia đặc biệt thành Điện Hải",
+   "category": "du_lich_van_hoa",
+   "created": 1796675972,
+   "flags": [],
+   "id": "41fb3ec0",
+   "images": [
+    "https://vcdn1-vnexpress.vnecdn.net/2026/12/06/wm1-wm1-DSC07278-JPG-1796573530-5878-1796573922.jpg?w=1020&h=0&q=100&dpr=1&fit=crop&s=e0fCgIKxNKm03k9tZk9khQ",
+    "https://vcdn1-vnexpress.vnecdn.net/2026/12/06/wm1-wm1-DJI-0392-1796573444-4170-1796573922.jpg?w=1020&h=0&q=100&dpr=1&fit=crop&s=5VkZF1Y4ESVZ-bzoHfk04w",
+    "https://vcdn1-vnexpress.vnecdn.net/2026/12/06/DSC07318-JPG-1796573366-6809-1796573922.jpg?w=1020&h=0&q=100&dpr=1&fit=crop&s=RImGu4YfK8ut6gh2pRKuhQ",
+    "https://vcdn1-vnexpress.vnecdn.net/2026/12/06/wm1-wm1-DSC07309-JPG-1796573650-2131-1796573922.jpg?w=1020&h=0&q=100&dpr=1&fit=crop&s=4sULAfCHEfW7RC7fyqghqw"
+   ],
+   "media": {
+    "kind": "photo"
+   },
+   "priority": "thuong",
+   "site": "VnExpress",
+   "source": "Google News - Đà Nẵng",
+   "status": "queued",
+   "title": "Thành Điện Hải - hệ thống phòng thủ kiên cố của triều Nguyễn",
+   "urgent": false,
+   "url": "https://vnexpress.net/thanh-dien-hai-he-thong-phong-thu-kien-co-cua-trieu-nguyen-5152810.html"
+  },
   "4249113f": {
    "caption": "💡 ĐÀ NẴNG CHUẨN BỊ THÍ ĐIỂM SÀN GIAO DỊCH DỮ LIỆU TỪ NĂM 2026\n\nĐà Nẵng cùng với Hà Nội vừa được giao triển khai thí điểm mô hình sàn giao dịch dữ liệu trong giai đoạn 2026-2028, với thời gian thử nghiệm 24 tháng ngay sau khi đáp ứng đầy đủ điều kiện kỹ thuật và pháp lý. Dự án đặt mục tiêu niêm yết khoảng 20 bộ dữ liệu thuộc tối thiểu 3 đến 4 lĩnh vực trọng điểm, bao gồm cả dạng dữ liệu mở lẫn dữ liệu thương mại. Nền tảng này kỳ vọng sẽ thu hút ít nhất 10 đơn vị cung cấp cùng 20 đơn vị khai thác, giúp minh bạch hóa thị trường dữ liệu và hỗ trợ các doanh nghiệp vừa và nhỏ, startup dễ dàng tiếp cận nguồn thông tin chất lượng với chi phí hợp lý. Đây cũng được xem là nền móng thúc đẩy phát triển các ngành kinh tế dựa trên dữ liệu như trí tuệ nhân tạo, công nghệ tài chính hay du lịch thông minh tại địa phương. Các doanh nghiệp trên địa bàn thành phố thấy cơ hội này ra sao?\n\n#Danang #BantinDaNang #DaNangNews #TinTucDaNang #KhamphaDaNang #DaNangDangSong #KinhTeDaNang #SanDuLieu\nCre: Tuổi Trẻ",
    "card_title": "Đà Nẵng chuẩn bị thí điểm sàn giao dịch dữ liệu từ năm 2026",
@@ -3554,7 +3578,7 @@
    "priority": "thuong",
    "site": "Webthethao",
    "source": "Google News - Đà Nẵng",
-   "status": "queued",
+   "status": "expired",
    "title": "Nghẹt thở 4 set đấu, Ninh Bình khuất phục Đà Nẵng để ghi danh vào bán kết bóng chuyền nam",
    "urgent": false,
    "url": "https://webthethao.vn/bai-viet/ninh-binh-thang-da-nang-3-1-vao-ban-ket-bong-chuyen-nam-dai-hoi-the-thao-toan-ART-210893"
@@ -5066,7 +5090,7 @@
    "priority": "thuong",
    "site": "Tin bóng đá 24h",
    "source": "Google News - Đà Nẵng",
-   "status": "queued",
+   "status": "expired",
    "title": "Trợ lý HLV Park Hang Seo tự tin đưa Đà Nẵng vào tốp 5 V.League",
    "urgent": false,
    "url": "https://bongda24h.vn/bong-da-viet-nam/tro-ly-hlv-park-hang-seo-tu-tin-dua-da-nang-vao-top-5-v-league-168-466678.html"
@@ -8753,6 +8777,27 @@
    "title": "Đà Nẵng: Mưa lũ chia cắt lưu thông nhiều tuyến đường bộ, đường thủy Hội An - Cù Lao Chàm ngừng hoạt động",
    "urgent": true,
    "url": "https://baodanang.vn/da-nang-mua-lu-chia-cat-luu-thong-nhieu-tuyen-duong-bo-duong-thuy-hoi-an-cu-lao-cham-ngung-hoat-dong-3359892.html"
+  },
+  "d9a44877": {
+   "caption": "🏗️ ĐÀ NẴNG ĐẦU TƯ HƠN 415 TỶ ĐỒNG XÂY BA KHU TÁI ĐỊNH CƯ ĐƯỜNG SẮT\n\nThành phố vừa quyết định triển khai thêm ba khu tái định cư gồm Phú Quý 2, Phú Quý 3 và Trung Thành tại xã Tam Mỹ với tổng kinh phí hơn 415 tỷ đồng vào ngày 7/12. Dự án có tổng diện tích đất sử dụng khoảng 431.287,06m2, được đầu tư hạ tầng kỹ thuật đồng bộ từ giao thông, điện, nước cho đến cây xanh và phòng cháy chữa cháy trong giai đoạn từ năm 2026 đến năm 2029. Việc này nằm trong tổng thể các dự án thành phần nhằm phục vụ công tác giải phóng mặt bằng cho tuyến đường sắt tốc độ cao trục Bắc - Nam qua địa bàn. Bà con khu vực này có mong đợi gì về diện mạo mới của các khu dân cư sắp tới không?\n\n#Danang #BantinDaNang #DaNangNews #TinTucDaNang #KhamphaDaNang #DaNangDangSong #GiaoThongDaNang #DuongSatTocDoCao\nCre: Vietnam",
+   "card_title": "Đà Nẵng đầu tư hơn 415 tỷ đồng xây ba khu tái định cư đường sắt",
+   "category": "giao_thong",
+   "created": 1796675972,
+   "flags": [],
+   "id": "d9a44877",
+   "images": [
+    "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/07/1796661153590_img20261207212558-1796653739959412211412-0-95-1440-2399-crop-1796653876560882114694.jpeg"
+   ],
+   "media": {
+    "kind": "photo"
+   },
+   "priority": "thuong",
+   "site": "Vietnam",
+   "source": "Google News - Đà Nẵng",
+   "status": "queued",
+   "title": "Đà Nẵng phê duyệt thêm ba khu tái định cư phục vụ dự án đường sắt tốc độ cao",
+   "urgent": false,
+   "url": "https://www.vietnam.vn/da-nang-phe-duyet-them-ba-khu-tai-dinh-cu-phuc-vu-du-an-duong-sat-toc-do-cao"
   },
   "d9bbea8b": {
    "caption": "⚖️ TÒA ÁN HAI CẤP THÀNH PHỐ GIẢI QUYẾT HƠN 28000 VỤ VIỆC TRONG NĂM\n\nTrong chiều ngày 25 tháng 11, Ban Pháp chế Hội đồng nhân dân thành phố đã có buổi làm việc cùng Tòa án nhân dân hai cấp về kết quả công tác. Hệ thống tòa án đã thụ lý tổng cộng 29309 vụ việc và hoàn thành xử lý 28065 trường hợp, đạt tỷ lệ 95,75% trong năm. Đơn vị đã xử lý nghiêm minh nhiều vụ trọng điểm như vụ lừa đảo tại Công ty cổ phần GFDI cùng các vụ án tham nhũng, đồng thời đẩy mạnh ứng dụng công nghệ thông tin và xét xử trực tuyến. Theo đánh giá, bên cạnh những kết quả tích cực, ngành tòa án vẫn còn một số khó khăn về tiến độ giải quyết vài vụ việc phức tạp cũng như tình trạng thiếu hụt nhân sự.\n\n#Danang #BantinDaNang #DaNangNews #TinTucDaNang #KhamphaDaNang #DaNangDangSong #PhapLuatDaNang #ToaAnDaNang\nCre: Vietnam",
@@ -71310,6 +71355,22 @@
    ],
    "url": "https://baodanang.vn/da-nang-tang-cuong-hop-tac-toan-dien-voi-tinh-champasak-lao-3360486.html"
   },
+  "news.google.com/rss/articles/CBMimAFBVV95cUxOamxKczlZQ0VoVV9kbTd6aEJCZ0dIcEVwNGk0eHZxRFpSQmFhblBORC1SbUNpSFh6NXNpMGtrTXlnWk5SRWEzanBfY1dZb2pJSGdwZXMwdlZQZDhXYWpFdHl0YnYzM04tRVdOa3BvbWp3SzFNM1I4VGRrMFRBVW15T1Ewd1F6YUhMYzJBajlMM2ZXMTUxemkwMA?oc=5": {
+   "lead": [],
+   "t": 1796675972,
+   "title": [
+    "dien",
+    "hai",
+    "kien",
+    "nguyen",
+    "phong",
+    "thanh",
+    "thong",
+    "thu",
+    "trieu"
+   ],
+   "url": "https://vnexpress.net/thanh-dien-hai-he-thong-phong-thu-kien-co-cua-trieu-nguyen-5152810.html"
+  },
   "news.google.com/rss/articles/CBMimAFBVV95cUxPNGt4NHctbGlyY1FLM25malJvdnhFS0c2Ym8yOU1aYkZveTZxVi1QOXRkemdOY0ktMEdxNHllcGdlUllXbHVtRVdKMjNEXzRSQUgyQlB4OHBheTJyWTlYbUVKYUNTUGc4akRfYmxHbFdnLVpMSVA2TTV4djZBX0FxS2FDamF5aEtYQ1UtOUIzWW9Va09sZnpuTA?oc=5": {
    "lead": [],
    "t": 1796049518,
@@ -72539,6 +72600,24 @@
     "vui"
    ],
    "url": "https://vietnamnet.vn/larue-chung-vui-cung-nguoi-dan-da-nang-dip-ngay-hoi-dai-doan-ket-2579437.html"
+  },
+  "news.google.com/rss/articles/CBMioAFBVV95cUxOTHlTWTc5ZndoTnlGOEhpcUtFUHg5NTRaWWh2YWNWeG1FUmxsb2FzRjZya1pTQTNIWmFHZ0E2MW9qck1RS1o3LUhfRWdCVWNpVkduWVFYSVFqRUJiVUowN1hKNk1HNnV3Sm53bWdwelBDd0VxM0JDRGEzMXBQQ0pfY3VyVzY4WWIycGFCNXpDX2pKYWs3ZGJwVUdKc0RsQ3lp?oc=5": {
+   "lead": [],
+   "t": 1796675972,
+   "title": [
+    "cao",
+    "dinh",
+    "duong",
+    "duyet",
+    "khu",
+    "nang",
+    "phe",
+    "phuc",
+    "sat",
+    "them",
+    "toc"
+   ],
+   "url": "https://www.vietnam.vn/da-nang-phe-duyet-them-ba-khu-tai-dinh-cu-phuc-vu-du-an-duong-sat-toc-do-cao"
   },
   "news.google.com/rss/articles/CBMioAFBVV95cUxOTkxCNlFwSmNTSndMR25LbnhnUVE1Z0RmcHM1RXRNbC1HdDBUXzh6cmwyd1hiQkVUaTZrVVdGOUhSc3hVT2Mwd1A3RUxXSDk0NTZFaDA2OGRfcG85VGpPWGZfRVNzcnR0VjhPNUQ2OUMxbjd1UTViajhPcmJCRW0tQm0yZkJqQXFRMC1Bb3ZZRUtrV2ZaNGtYM0pFekVfTjY3?oc=5": {
    "lead": [],
@@ -73864,29 +73943,6 @@
    ],
    "url": "https://tin.skydoor.net/news/da-nang/da-nang-khai-truong-duong-bay-thang-bangkok-mo-rong-ket-noi-8461833"
   },
-  "news.google.com/rss/articles/CBMipwFBVV95cUxPVzdVYzZqMTZpcVFaY3NJUUpGVmZWRFpmeGN0Z2ZPOGdrbXNMY1huMk5yTVpVQk5Tb2YxME1mRFNpbmZseU53MGFLTXdNeFI0OFg2dGJKTTNFTzFtZ0JHUTF4b0NhOXZRR2xnbnNWellyUTNhWExGYzJYMjZSTE5SeEJsaFBqb21STGZrcEtvREpoQlhQampOX3BOYzVLRlotMnRKekI1RQ?oc=5": {
-   "lead": [],
-   "t": 1795464869,
-   "title": [
-    "bay",
-    "cao",
-    "chat",
-    "day",
-    "dung",
-    "hanh",
-    "hoc",
-    "khach",
-    "luong",
-    "manh",
-    "nang",
-    "phuc",
-    "san",
-    "sinh",
-    "trac",
-    "ung"
-   ],
-   "url": "https://tin.skydoor.net/news/da-nang/san-bay-da-nang-day-manh-sinh-trac-hoc-ung-dung-ai-nang-cao-8449620"
-  },
   "news.google.com/rss/articles/CBMipwFBVV95cUxPbDZrU3B4U19CaDA3bjBvckY0UUUtVk16OTFWeUhpTHRubTJvdFE0RlNpaVBHRXBtTTA2Q21EWC05NlJ5NzBDbDc4d0MzallYVnY3N0hPUmptOUJ0WUFOc0lqa1lZOUd1Zlk2UVo0amZCZmJZNkYtcDFrRGNjUWt1QlpKZ0hHN0kybWFaRlhWdTR5eVhFc3B6c0puZkVUUEZoZVZzNnJ1VQ?oc=5": {
    "lead": [],
    "t": 1796030071,
@@ -73999,6 +74055,23 @@
    ],
    "url": "https://tin.skydoor.net/news/da-nang/doi-boi-tiep-suc-4x100m-tu-do-nam-da-nang-pha-ky-luc-dai-hoi-8459514"
   },
+  "news.google.com/rss/articles/CBMiqAFBVV95cUxNWU14Z0hTUk5rMlhDWXMyR093b1d2UWNuT0p0TVBLc0xCWVhUSldvVWszRnV1TnMwNU1YSUNvbk1LSmdfdE1LT1BXZ1VBdjcwSUxXeFRTbXpmSWEtYkY4TjhuRE5KNl8yZ3dRS3A2WDcyOFlNWjJQLXZ4ZTI3SjFEUW15aWM1RU1BaHczdTU3SVpUMkFyMHJSTmpiZk1fcFJ6YjNWbTZ2WjI?oc=5": {
+   "lead": [],
+   "t": 1796675972,
+   "title": [
+    "bien",
+    "cai",
+    "dan",
+    "dang",
+    "dien",
+    "gioi",
+    "mai",
+    "nang",
+    "thuong",
+    "xuyen"
+   ],
+   "url": "https://tin.skydoor.net/news/da-nang/da-nang-dang-cai-dien-dan-thuong-mai-dien-tu-xuyen-bien-gioi-8471950"
+  },
   "news.google.com/rss/articles/CBMiqAFBVV95cUxNX3FmV3pPQ1p6V2VNVmZ4bWFsZU5qSTNFVnUxOG9ONkFrV0sxTGF2MV9IRm4zeDFZWjhtNUdDT3NvaUZxRE1NdGdCVU1oLV9hWHQwb1Bqczktb3hNem1rUmtvNy01MW4zS0NmZzZ4VENQTVBlVnBVWmJGa1hWQW5hZnFUZ2EwaE5iS3YzQS05VlBkb1Z5TVliZjB4Z1V5aUhDZVoxR2lUOGc?oc=5": {
    "lead": [],
    "t": 1795707148,
@@ -74051,23 +74124,6 @@
     "xay"
    ],
    "url": "https://www.sggp.org.vn/xay-dung-khu-lien-hop-lap-rap-o-to-dien-400-trieu-usd-tai-da-nang-post883919.html"
-  },
-  "news.google.com/rss/articles/CBMiqAFBVV95cUxOMjNzdFpRd1Z2a1VzOW96blFscElvblptQklDY0JUZ29kOFlyX0VrZVJtcWNoWFc2TUhpR3NYWU52S19ubDdTT2ZsM1dpM2p3T3h5X1NHQm8yQS1VUlRYX1dqblZvRkVobko5b09FM2lHVVMwTXVMNGVOMEltcUJ1bHV4ZjA3b1RqNEw5OUg2Uk9JZjZmOVBvNEo4Q3UtSENEekxSV3diaEU?oc=5": {
-   "lead": [],
-   "t": 1795464869,
-   "title": [
-    "che",
-    "chinh",
-    "kien",
-    "lay",
-    "luong",
-    "nang",
-    "quoc",
-    "tam",
-    "tien",
-    "trung"
-   ],
-   "url": "https://tin.skydoor.net/news/da-nang/lay-y-kien-ve-che-do-tien-luong-tai-trung-tam-tai-chinh-quoc-8449544"
   },
   "news.google.com/rss/articles/CBMiqAFBVV95cUxOaWdGUmthdThQUDZuTDdEUFUzZ09JUUlETkp0ZXJKeHdvaFdQeXVnMFFUelBVOVVGOE1hWVBtVGtxdm9qaU1KTXlpbVdKa0p0dC1YUmEtREhvMzRhaG1lNXJaNUdVanA4MHpaWU9Cc1pnLWlRZGpEREppWHBBblpQeFBrVF8tSkRyNU9Xbm5vWFowbmVFT3FDc281bnk3Sk1CTmpZWnpDWE8?oc=5": {
    "lead": [],
@@ -96433,21 +96489,6 @@
    ],
    "url": "https://thanhnien.vn/hlv-bao-anh-tu-bong-da-phui-den-ngoi-vo-dich-cung-yen-sao-non-nuoc-185261126154702245.htm"
   },
-  "thanhnien.vn/hlv-cristiano-roland-tu-hao-ve-u17-viet-nam-chien-dau-den-cung-cung-la-mot-chien-thang-185261124022140705.htm": {
-   "lead": [],
-   "t": 1795464869,
-   "title": [
-    "17",
-    "chien",
-    "cristiano",
-    "dau",
-    "hao",
-    "hlv",
-    "roland",
-    "viet"
-   ],
-   "url": "https://thanhnien.vn/hlv-cristiano-roland-tu-hao-ve-u17-viet-nam-chien-dau-den-cung-cung-la-mot-chien-thang-185261124022140705.htm"
-  },
   "thanhnien.vn/hlv-kewell-noi-cuc-hay-ve-ho-thanh-minh-hlv-phan-nhu-thuat-ha-tinh-thua-vi-chu-quan-185261128230607016.htm": {
    "lead": [],
    "t": 1795885433,
@@ -106639,23 +106680,6 @@
     "yeu"
    ],
    "url": "https://thanhnien.vn/nguoi-hue-mac-ao-dai-dap-xe-dieu-hanh-lan-toa-tinh-yeu-van-hoa-185261124094056916.htm"
-  },
-  "thanhnien.vn/nguoi-hung-duy-khang-xuc-dong-u17-viet-nam-da-lam-tat-ca-vi-la-co-to-quoc-185261124021316215.htm": {
-   "lead": [],
-   "t": 1795464869,
-   "title": [
-    "17",
-    "dong",
-    "duy",
-    "hung",
-    "khang",
-    "lam",
-    "quoc",
-    "tat",
-    "viet",
-    "xuc"
-   ],
-   "url": "https://thanhnien.vn/nguoi-hung-duy-khang-xuc-dong-u17-viet-nam-da-lam-tat-ca-vi-la-co-to-quoc-185261124021316215.htm"
   },
   "thanhnien.vn/nguoi-hung-lao-vao-duong-ray-cuu-nguoi-lo-bi-mao-danh-keu-goi-tien-quyen-gop-185261205183636349.htm": {
    "lead": [
@@ -119432,29 +119456,6 @@
     "xem"
    ],
    "url": "https://thanhnien.vn/trai-nghiem-tour-dem-tai-bao-tang-chung-tich-chien-tranh-xem-trinh-dien-anh-sang-giong-chuong-hoa-binh-tu-vo-bom-185261128231012298.htm"
-  },
-  "thanhnien.vn/tran-cuoi-gap-mali-u17-viet-nam-can-dieu-kien-gi-de-gianh-ve-vao-vong-32-doi-world-cup-185261124021108572.htm": {
-   "lead": [],
-   "t": 1795464869,
-   "title": [
-    "17",
-    "32",
-    "can",
-    "cuoi",
-    "cup",
-    "dieu",
-    "doi",
-    "gap",
-    "gianh",
-    "kien",
-    "mali",
-    "tran",
-    "vao",
-    "viet",
-    "vong",
-    "world"
-   ],
-   "url": "https://thanhnien.vn/tran-cuoi-gap-mali-u17-viet-nam-can-dieu-kien-gi-de-gianh-ve-vao-vong-32-doi-world-cup-185261124021108572.htm"
   },
   "thanhnien.vn/tran-quyet-chien-khong-duoc-dac-cach-vao-vong-chinh-world-cup-billiards-hurghada-tai-sao-185261201222320164.htm": {
    "lead": [],
@@ -181009,6 +181010,55 @@
    ],
    "url": "https://www.vietnam.vn/da-nang-phat-trien-cong-nghiep-gan-voi-nang-cao-doi-song-nguoi-dan"
   },
+  "vietnam.vn/da-nang-phe-duyet-them-ba-khu-tai-dinh-cu-phuc-vu-du-an-duong-sat-toc-do-cao": {
+   "lead": [
+    "12",
+    "22",
+    "415",
+    "7",
+    "bac",
+    "ban",
+    "cao",
+    "dau",
+    "dia",
+    "dinh",
+    "dong",
+    "duong",
+    "duyet",
+    "hon",
+    "khu",
+    "muc",
+    "nang",
+    "phan",
+    "phe",
+    "phuc",
+    "quyet",
+    "sat",
+    "tam",
+    "thanh",
+    "them",
+    "toc",
+    "tong",
+    "truc",
+    "ubnd",
+    "vua"
+   ],
+   "t": 1796675972,
+   "title": [
+    "cao",
+    "dinh",
+    "duong",
+    "duyet",
+    "khu",
+    "nang",
+    "phe",
+    "phuc",
+    "sat",
+    "them",
+    "toc"
+   ],
+   "url": "https://www.vietnam.vn/da-nang-phe-duyet-them-ba-khu-tai-dinh-cu-phuc-vu-du-an-duong-sat-toc-do-cao"
+  },
   "vietnam.vn/da-nang-siet-chat-cong-tac-dua-nguoi-lao-dong-di-lam-viec-o-nuoc-ngoai": {
    "lead": [
     "13054",
@@ -193191,6 +193241,68 @@
     "vuong"
    ],
    "url": "https://vnexpress.net/than-tien-ti-ti-vuong-so-nhien-mac-ton-dang-5153290.html"
+  },
+  "vnexpress.net/thanh-dien-hai-he-thong-phong-thu-kien-co-cua-trieu-nguyen-5152810.html": {
+   "lead": [
+    "12",
+    "2",
+    "2017",
+    "6",
+    "biet",
+    "canh",
+    "dac",
+    "day",
+    "dien",
+    "doan",
+    "dot",
+    "gia",
+    "giai",
+    "giap",
+    "giu",
+    "hai",
+    "han",
+    "hang",
+    "hoi",
+    "hue",
+    "khanh",
+    "kinh",
+    "lon",
+    "nang",
+    "nangnam",
+    "nguyen",
+    "nhat",
+    "phia",
+    "phong",
+    "phuc",
+    "quoc",
+    "quy",
+    "song",
+    "tao",
+    "thanh",
+    "the",
+    "thep",
+    "thu",
+    "tich",
+    "ton",
+    "tran",
+    "trieu",
+    "trung",
+    "vinh",
+    "xep"
+   ],
+   "t": 1796675972,
+   "title": [
+    "dien",
+    "hai",
+    "kien",
+    "nguyen",
+    "phong",
+    "thanh",
+    "thong",
+    "thu",
+    "trieu"
+   ],
+   "url": "https://vnexpress.net/thanh-dien-hai-he-thong-phong-thu-kien-co-cua-trieu-nguyen-5152810.html"
   },
   "vnexpress.net/thanh-sua-laptop-khoi-nghiep-tu-lang-thu-trieu-usd-5148094.html": {
    "lead": [],
