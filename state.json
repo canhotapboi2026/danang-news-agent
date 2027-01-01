@@ -445,7 +445,7 @@
    "priority": "thuong",
    "site": "Sohuutritue",
    "source": "Google News - Đà Nẵng",
-   "status": "queued",
+   "status": "expired",
    "title": "Đà Nẵng: Khởi tố hai người hàn quốc trong vụ đưa hàng ngàn sản phẩm thuốc lá điện tử vào Việt Nam",
    "urgent": false,
    "url": "https://sohuutritue.net.vn/da-nang-khoi-to-hai-nguoi-han-quoc-trong-vu-dua-hang-ngan-san-pham-thuoc-la-dien-tu-vao-viet-nam-d447171.html"
@@ -472,7 +472,7 @@
    "priority": "thuong",
    "site": "Thanh Niên",
    "source": "Thanh Niên - Trang chủ",
-   "status": "pending",
+   "status": "expired",
    "tg_msg_id": 1605,
    "title": "Khách Tây tự tay vẽ mặt nạ tuồng, khám phá di sản Hội An theo cách mới",
    "urgent": false,
@@ -1333,30 +1333,6 @@
    "urgent": false,
    "url": "https://vov.gov.vn/vuot-rung-sau-dua-dong-doi-tro-ve-dtnew-1179468"
   },
-  "555f5663": {
-   "caption": "🚌 TOÀN BỘ XE BUÝT ĐÔ THỊ ĐÀ NẴNG CHUYỂN SANG XE ĐIỆN\n\nToàn bộ một trăm linh lăm xe buýt tại khu vực đô thị đã chuyển sang sử dụng xe điện vào tháng chín năm ngoái, về đích sớm hơn mục tiêu đề ra theo thông tin từ Sở Xây dựng tại hội nghị ngày mười tám tháng mười hai. Sự thay đổi này giúp phương tiện công cộng thân thiện hơn với môi trường, trong khi các tuyến ngoài đô thị hoặc qua vùng núi vẫn đang chờ hoàn thiện hạ tầng trạm sạc. Bà con thường xuyên di chuyển bằng xe buýt khu vực này thấy trải nghiệm phương tiện mới ra sao.\n\n#Danang #BantinDaNang #DaNangNews #TinTucDaNang #KhamphaDaNang #DaNangDangSong #GiaoThongDaNang\nCre: Tuổi Trẻ",
-   "card_title": "Toàn bộ xe buýt đô thị Đà Nẵng chuyển sang xe điện",
-   "category": "giao_thong",
-   "created": 1797636920,
-   "flags": [],
-   "id": "555f5663",
-   "images": [
-    "https://cdn2.tuoitre.vn/zoom/1200_1200/471584752817336320/2026/12/18/2aoborkmkol1tj0l6lmwg0ucth5fdikssbileyzs-17975886425651096593786-293-0-1633-2560-crop-1797588678671783339962.jpg",
-    "https://cdn2.tuoitre.vn/zoom/211_132/471584752817336320/2023/6/8/xe-buyt-da-nang1-1686198451522885992696-142-0-1392-2000-crop-16861986562732764480.jpg",
-    "https://cdn2.tuoitre.vn/zoom/211_132/2019/11/1/img1444-15725844469631203951110-crop-15725850935721265699686.jpg",
-    "https://cdn2.tuoitre.vn/zoom/211_132/2019/7/26/bus-da-nang-2read-only-1564076837212386986342-crop-1564076873321209557723.jpg"
-   ],
-   "media": {
-    "kind": "photo"
-   },
-   "priority": "thuong",
-   "site": "Tuổi Trẻ",
-   "source": "Tuổi Trẻ - Tin mới nhất",
-   "status": "expired",
-   "title": "100% xe buýt đô thị tại Đà Nẵng đã được thay thế bằng xe buýt điện",
-   "urgent": false,
-   "url": "https://tuoitre.vn/100-xe-buyt-do-thi-tai-da-nang-da-duoc-thay-the-bang-xe-buyt-dien-100261218170822166.htm"
-  },
   "55ac9b97": {
    "caption": "⚽ CLB ĐÀ NẴNG TIẾP ĐÓN CÔNG AN HÀ NỘI TRÊN SÂN NHÀ HÒA XUÂN CHIỀU NAY\n\nChiều nay ngày 21.12 lúc 18 giờ, CLB Đà Nẵng sẽ có trận đấu đầy thử thách trước CLB Công an Hà Nội tại sân nhà Hòa Xuân trong khuôn khổ vòng 13 V-League 2026 - 2027 ⚽. Hiện tại đội bóng sông Hàn đang tạm đứng vị trí thứ 12 trên bảng xếp hạng với 12 điểm, trong khi đội khách đang sở hữu phong độ ấn tượng cùng chuỗi 7 trận liên tiếp không thua. Phải đối đầu với một hàng công mạnh mẽ và hàng phòng ngự mới để thủng lưới 7 bàn từ đầu mùa, thầy trò HLV Lee Young-jin được dự báo sẽ gặp rất nhiều khó khăn, và việc giành lại 1 điểm ngay trên sân nhà đã là mục tiêu thành công. Bà con mê bóng đá chiều nay có ra sân Hòa Xuân để tiếp sức cho đội nhà không?\n\n#Danang #BantinDaNang #DaNangNews #TinTucDaNang #KhamphaDaNang #DaNangDangSong #SuKienDaNang #HoaXuan\nCre: Thanh Niên",
    "card_title": "CLB Đà Nẵng tiếp đón Công an Hà Nội trên sân nhà Hòa Xuân chiều nay",
@@ -1916,7 +1892,7 @@
    "priority": "thuong",
    "site": "Chinhsachcuocsong",
    "source": "Google News - Đà Nẵng",
-   "status": "queued",
+   "status": "expired",
    "title": "Tạo đột phá năm 2027,  Đà Nẵng phấn đấu tăng trưởng kinh tế trên 11,5%",
    "urgent": false,
    "url": "https://chinhsachcuocsong.vnanet.vn/tao-dot-pha-nam-2027-da-nang-phan-dau-tang-truong-kinh-te-tren-115/106265.html"
@@ -2214,7 +2190,7 @@
    "priority": "khan",
    "site": "Tuổi Trẻ",
    "source": "Tuổi Trẻ - Tin mới nhất",
-   "status": "pending",
+   "status": "expired",
    "tg_msg_id": 1599,
    "title": "Cao tốc La Sơn - Hòa Liên áp dụng tốc độ tối đa 60km/h, cấm một số loại xe",
    "urgent": true,
@@ -2438,6 +2414,33 @@
    "urgent": false,
    "url": "https://cadn.com.vn/ro-tin-que-ngoc-hai-roi-shb-da-nang-post362994.html"
   },
+  "8c816a53": {
+   "caption": "🏗️ ĐÀ NẴNG ĐỊNH HÌNH NHỮNG CHIẾN LƯỢC LỚN ĐỂ VƯƠN TẦM PHÁT TRIỂN\n\nĐà Nẵng đang bước vào chặng đường phát triển mới với các động lực chiến lược như Trung tâm tài chính quốc tế Việt Nam khai trương ngày 9-1-2026, Khu thương mại tự do đã hoàn tất thủ tục đầu tư 6 trên 7 vị trí, cùng dự án cảng container Liên Chiểu và lĩnh vực công nghệ bán dẫn, trí tuệ nhân tạo. Bên cạnh đó, trong năm 2026 thành phố đã tập trung xử lý vướng mắc cho 1.992 trong tổng số 2.035 dự án, đưa khoảng 4.948 ha đất vào sử dụng với tổng vốn đầu tư khoảng 462.634 tỷ đồng. Sự chủ động trong quản trị, nâng cao chất lượng nguồn nhân lực gắn liền với bảo đảm an sinh xã hội và an ninh trật tự được xem là nền tảng cốt lõi để thành phố bứt phá bền vững. Bà con đánh giá thế nào về những định hướng phát triển mới này của thành phố?\n\n#Danang #BantinDaNang #DaNangNews #TinTucDaNang #KhamphaDaNang #DaNangDangSong #KinhTeDaNang\nCre: Cadn",
+   "card_title": "Đà Nẵng định hình những chiến lược lớn để vươn tầm phát triển",
+   "category": "kinh_te",
+   "created": 1798847149,
+   "fb_link": "https://www.facebook.com/904711256069968_122128528203267109",
+   "fb_post_id": "904711256069968_122128528203267109",
+   "flags": [],
+   "id": "8c816a53",
+   "images": [
+    "https://filesdata.cadn.com.vn/filedatacadn/media/1200/2027/1/1/23-2-6691955b4e73435c862f88bb9bb9fb3c.jpg",
+    "https://filesdata.cadn.com.vn/filedatacadn/media/1200/2027/1/1/23-1-1ce5f74b1945465fbb56245830588585.jpg",
+    "https://filesdata.cadn.com.vn/imagethumb/600x600/1200/2027/1/1/tl-b659ad4fd1164fdda649ee56a1b3901f.jpg",
+    "https://filesdata.cadn.com.vn/imagethumb/600x600/1172/2026/12/31/1172_71291239PM23-3-6a9346f536f34938ba8d5773209c3be3.jpg",
+    "https://filesdata.cadn.com.vn/imagethumb/600x600/1112/2026/12/30/1112_11184941PM23-1-e82dfea66d67455d9806ec128d299c4a.jpg"
+   ],
+   "media": {
+    "kind": "photo"
+   },
+   "priority": "thuong",
+   "site": "Cadn",
+   "source": "Google News - Đà Nẵng",
+   "status": "posted",
+   "title": "Đà Nẵng ba thập niên kiến tạo và khát vọng vươn xa (Kỳ cuối: Khát vọng vươn tầm, kiến tạo tương lai)",
+   "urgent": false,
+   "url": "https://cadn.com.vn/da-nang-ba-thap-nien-kien-tao-va-khat-vong-vuon-xa-ky-cuoi-khat-vong-vuon-tam-kien-tao-tuong-lai-post363420.html"
+  },
   "96de0077": {
    "caption": "💼 CƠ QUAN ĐIỀU HÀNH TRUNG TÂM TÀI CHÍNH QUỐC TẾ TẠI ĐÀ NẴNG TUYỂN DỤNG NHÂN SỰ\n\nCơ quan điều hành Trung tâm Tài chính quốc tế tại Đà Nẵng vừa phát thông báo tuyển chọn từ 7 đến 10 nhân sự cho sáu vị trí nhằm chuẩn bị hoạt động ngay từ đầu năm 2027. Đợt nhận hồ sơ đầu tiên kéo dài đến hết ngày 29-12 tại tòa nhà ICT1, Công viên phần mềm số 2 nằm trên đường Như Nguyệt, phường Hải Châu, trong khi đợt bổ sung tiếp theo diễn ra từ ngày 5-1 đến ngày 15-2-2027. Các ứng viên cần đáp ứng yêu cầu về trình độ chuyên môn, kinh nghiệm thực tế từ 5 đến 20 năm tùy theo vị trí cố vấn hoặc chuyên viên. Mức đãi ngộ cho đội ngũ này được áp dụng theo nghị quyết thông qua ngày 10-12 với khung lương dao động từ 30 triệu đồng đến 850 triệu đồng mỗi tháng tùy từng cấp bậc công việc.\n\n#Danang #BantinDaNang #DaNangNews #TinTucDaNang #KhamphaDaNang #DaNangDangSong #KinhTeDaNang #TrungTamTaiChinhQuocTe\nCre: Tuổi Trẻ",
    "card_title": "Cơ quan điều hành Trung tâm Tài chính quốc tế tại Đà Nẵng tuyển dụng nhân sự",
@@ -2511,28 +2514,6 @@
    "title": "Đổi mới phương pháp phục hồi vận động cho bệnh nhân đột quỵ",
    "urgent": false,
    "url": "https://www.vietnam.vn/doi-moi-phuong-phap-phuc-hoi-van-dong-cho-benh-nhan-dot-quy"
-  },
-  "998a1599": {
-   "caption": "🌧️ THỜI TIẾT ĐÀ NẴNG NGÀY 20 THÁNG 12 GIẢM NHIỆT MẠNH KÈM MƯA TO\n\nThời tiết Đà Nẵng trong ngày 20 tháng 12 ghi nhận mức nhiệt giảm sâu sáu độ so với hôm trước, dao động trong khoảng 23 đến 24 độ kèm theo mưa vừa, mưa to và dông diện rộng. Sang đêm, nhiệt độ tiếp tục hạ còn khoảng 21 độ kết hợp trời lạnh và mưa diễn biến kéo dài. Bà con khi di chuyển ra đường trong thời gian này nhớ mang theo áo mưa và trang bị đồ ấm đầy đủ nhé.\n\n#Danang #BantinDaNang #DaNangNews #TinTucDaNang #KhamphaDaNang #DaNangDangSong #ThoiTietDaNang\nCre: VIET NAM MOI",
-   "card_title": "Thời tiết Đà Nẵng ngày 20 tháng 12 giảm nhiệt mạnh kèm mưa to",
-   "category": "thoi_tiet",
-   "created": 1797636920,
-   "fb_link": "https://www.facebook.com/904711256069968_122127626511267109",
-   "fb_post_id": "904711256069968_122127626511267109",
-   "flags": [],
-   "id": "998a1599",
-   "images": [],
-   "media": {
-    "kind": "frame",
-    "video_url": "https://vietnammoi.vn/images/vif/box/202612031923-box-header.webm"
-   },
-   "priority": "thuong",
-   "site": "VIET NAM MOI",
-   "source": "Google News - Đà Nẵng",
-   "status": "posted",
-   "title": "Dự báo thời tiết ngày mai 20/12 rét hại 12 độ C, Đà Nẵng giảm sốc 6 độ, TP HCM nắng nóng 35 độ",
-   "urgent": false,
-   "url": "https://vietnammoi.vn/du-bao-thoi-tiet-ngay-mai-2012-ret-hai-12-do-c-da-nang-giam-soc-6-do-tp-hcm-nang-nong-35-do-20261218183929171.htm"
   },
   "9b93d8e6": {
    "caption": "📰 CÔNG AN XÃ NÚI THÀNH TỔNG KẾT CÔNG TÁC NĂM 2026\n\nChiều 23/12, Công an xã Núi Thành tổ chức hội nghị tổng kết công tác năm 2026 và triển khai nhiệm vụ năm 2027 với sự dự định của Đại tá Nguyễn Văn Tăng, Phó Giám đốc Công an thành phố Đà Nẵng. Trong năm qua, đơn vị đã kéo giảm tội phạm về trật tự xã hội vượt 37,06% chỉ tiêu, điều tra phá án đạt 90% và xử lý nhiều trường hợp vi phạm hành chính, ma túy. Phát biểu tại hội nghị, lãnh đạo Công an thành phố yêu cầu đơn vị tiếp tục đẩy mạnh phòng ngừa từ cơ sở, số hóa tài liệu cư trú và bảo đảm an ninh trật tự trong dịp Tết Nguyên đán sắp tới.\n\n#Danang #BantinDaNang #DaNangNews #TinTucDaNang #KhamphaDaNang #DaNangDangSong #PhapLuatDaNang\nCre: Sohuutritue",
@@ -3201,7 +3182,7 @@
    "priority": "thuong",
    "site": "Tuổi Trẻ",
    "source": "Tuổi Trẻ - Tin mới nhất",
-   "status": "pending",
+   "status": "expired",
    "tg_msg_id": 1594,
    "title": "Đà Nẵng, Hội An tặng vé máy bay hạng thương gia, đón hàng ngàn khách 'xông đất' ngày đầu năm 2027",
    "urgent": false,
@@ -4145,7 +4126,7 @@
    "priority": "thuong",
    "site": "Thanh Niên",
    "source": "Thanh Niên - Trang chủ",
-   "status": "pending",
+   "status": "expired",
    "tg_msg_id": 1611,
    "title": "Du khách quốc tế 'xông đất' rừng dừa Bảy Mẫu, trải nghiệm tour mới lạ",
    "urgent": false,
@@ -4427,6 +4408,7 @@
   "news.google.com/rss/articles/CBMingFBVV95cUxQN25pMkIySm1ubkc0TmExekVtMGluZ2VZX0FmVXpoNFpYajNlMWU0M1N5Rm9zNzAwaTNNUW5JQ3VOQmdvaTV0eW9aYUUzYjR2dnhQeDZTZGJfMFIwM0RQZUhwT25VdjlCSmNUNThWa05TMUVEVXloRFNXdjZ4bWZRLXk2ZFpTa043RXl6aHZ1NjNpM1ozRnZLNmJvTTQ2dw?oc=5": 1,
   "news.google.com/rss/articles/CBMinwFBVV95cUxNMENiNElQTDRRaVVXbGVmREctaDlNMjlTSHMzenM0OG1pR245aFQ5VnFKYUV3aWxzTzlDSUh0ZGxJU2lvT2hGWjBiU1JfNTB3dnI5U0pMZVFrcDV5N0hXQXRXZmYtUEc3SUVHN3VtRjQyaEJiRFBEcVZoQnVITUxQZ1p4NXRZeW91aUtTdDZPSUQ1RnNhMHhHT3VTVzNzX3M?oc=5": 2,
   "news.google.com/rss/articles/CBMinwFBVV95cUxOUlkwVFd4U3Q3dEo2WUl5Slh4VnlfQm1vdk45a2VTSUx1SEdxLVNfRWE0eWFfb1FZMjl4cmlQMzVaeV84WDBrR2dPdzl1U2p3MW5rbi1tVnRUZjNNSlNzTk80eDFYQ2VTWFFCZW1xSUZObTdmaXJlQ1hpTXJ4Sld5LVJYNHViZ09JdnBjME9mMjlLOG5lN1lneFpFblpHYXM?oc=5": 1,
+  "news.google.com/rss/articles/CBMinwFBVV95cUxPSTdvZEpvQ1d6WGhzSThxeTJPTkxYMG1mRjAtY1Rwd3kwaEJuVTFSSS1pYnpyeXZqSlFxTW1mQzdtQVpieVlqWEMwZ1hFb3JwWURZWDEySWVCZ0hrTkNYdGdOYW9meFg0QTJkTnR2R093b25jQUk1STAzU3Q3LXE2U1haWC1kdDNXZ1dudVZIbUhybHJPR29CamhLQ2pxRzA?oc=5": 1,
   "news.google.com/rss/articles/CBMioAFBVV95cUxNZDlRRnYzelNFWlJqcGZyakJtOXFMN3NKYkNwSHJXcS0tcVNtaUF4Zzd2Ym5JR3ZKVGxMLXNlbzU0Z0g4SEJCYjlwU0xVUVdMWFZMTWE5aHpPZVhkeFlGSTFqWGJlZkE4MkRwQnlPcnZvVGNkd05nX29ocmxEN0RWRmdrUm9JXzdQcHltLXpZS0p5VFg0RHV4SV81aHVUd3FK?oc=5": 1,
   "news.google.com/rss/articles/CBMioAFBVV95cUxOZ1J5NkRjT0RIUVZCblRsR2Q5YTJYOTAzQVlCNjhLZERFMkNySzNGNHJYbEduSDVyQ1ZuQld6WE5nU3RHcC11TGxmcFQ5VjRrOERxdjlOVEh4a2x0d1dWQUkwT25GX2cybG5pZ2p1Sm85RmdhbmxOMFI0TXh0NHFqY3QxanRVVk5ZTXhGWkNtMlBRMlZCUTJGcVhBNGJOY3RZ?oc=5": 1,
   "news.google.com/rss/articles/CBMiogFBVV95cUxQZDVTX1ZPYXFlODZDS0VOd1hibmZENWE5SVd0MUMtWFd1MWZWT1loUlZQU3BmeVc5OFNJY3FVZV9LdlctSEdmaE9feG5JeHcyR2pUQzR2WGRkdTZzSzdGZFVxTUlONGg1VWxsZnV3VXZ3QUJBZVM3aU9OYVNJVWV4VnlKZ2I0Q1d4R0RHU191TW81QTgyWGtrUHJsVktKR3A3cnc?oc=5": 1,
@@ -4461,6 +4443,7 @@
   "news.google.com/rss/articles/CBMirwFBVV95cUxOMFBOUjh0eGlwcXBxSnlDNm5nWW1YVGRMeUJjWFRyenZRZ0RtS3BKQWdmeHpYOUJzdEV6ai1kUUkzekNCVGQxQmo1bW9TZTd0Q3BvWEp6MEdLWW1TcGpDeE8wMWx3M1BlWnV5c3VVM2t2ZWdVZGVBS2ZsZ1hvaDdLWllMVThYNm53dDZSTU1kUUlSU3Q4VVA0c3hlMXpzQ0NQZkRyR0FQbEFFaDRjeGRR?oc=5": 1,
   "news.google.com/rss/articles/CBMirwFBVV95cUxOR1h0RXpxeVNaZnNKczVNZlBpYzZTbVVlUFU3RnVPTjFVS3NseW9vM1NzOURMYWFQS2Rna0huUmg2aU1NMDRJUUtNYWk5dVlsTWdLZ3NZTndLQUFGZlBjRWpjU1VYbkprVWo2dHYyLUlZTVh6WnJ6cl9HV3NfdFlKcjhuQmpJSUh5ZGVQU1hXR1gyeGstTHlGaHdFRTlGVUxQNTktdTFvVkNWM0ltaE8w?oc=5": 2,
   "news.google.com/rss/articles/CBMirwFBVV95cUxOYXRQOWpfQ0g4dTV4U1VfbGtucFEwbi11SlJWVWtHTW5ZNXlqTnhqNm01NzNZRDl1SHVoSE9RMmR0MW1COXBHdkVlSnllNDJjTjRWNXRoUU1QdnZSajVnVUdtWk0tMkdVeTZ6dHgyOTlZcEw5alN0aVVDWjFGQkFTQkEtblltdUtpdS1IUVlOaWxvaVJjV0V4cDBhd3M0VDBPNTRFdWNnWk5SSDdVOFY4?oc=5": 1,
+  "news.google.com/rss/articles/CBMirwFBVV95cUxQbG54b1Nhb2d2X3ZYemE4Q0dXVS1NMjAyZDc0VlJzclhWS1laUHl0TE5adTZxSFgxR19CcEJ1VG9Ec2hvMVY0czU2cS1WbE5RLWZUTUtMQVRDZzZKRTBGMFk2cFlMNllhZmd2VTNBM3hsV3BON2k5SnF2VV9JU0hTUkZzTEs1Y2t5a282NzloVWVOMnEwM3VLQ0JoV0x3YWpUWEM3WTYxcTI5YjdtSTRn?oc=5": 1,
   "news.google.com/rss/articles/CBMirwFBVV95cUxQeVdpMTZpYVJZczh2Mkt2QUVkZC15NGU4NUktZUpFLXQwMDRqamg0Vm03b3pEWmxXX29pOTZhS2NvaXcyaFozT2xuWHJlaXQ5UEd4N3Zvd1VyOEpXRHdOcHY4eW9jWFdnX3BRN1NJTHJSMS1qLWctZ2lMNUpyTGx1WXBOY040OEMzcWExeGFKMHVoTndfSDZTWm1tcFJZZUpFM05ROGlPSWQ0eTYteU1N?oc=5": 1,
   "news.google.com/rss/articles/CBMisAFBVV95cUxPQW1iQlRMVzlkWDJJSEN6RjV0MGZvdzM0N1JYRzR3SFBNQnBTTnpMb2U4a2wzaEN6bXREVjlKMVhVY0FLWlF2bFJxaDVzUGUxck1RbVhGTWdsT2J0V25mQVpYSlk0eFk4RWo0SW1XckZYQmxZMjFWXy1ubkR3UG5VN1VjeGNYZk5rcVRDeEM5NXlKWGFoa2sxMlFzLWxoaExXRkZSWGlpS19rdXQyTXdpTg?oc=5": 1,
   "news.google.com/rss/articles/CBMisgFBVV95cUxOZWthVXEzU2pLSUN4a0owNXhoUFNSYmIxSjl2V0F0UW83ZHdsYUpiWnRaa2VLQ2FBNlZiS0p2X1E5Y1JQZGJPd0JrdnR2T0FGaUtDU1FWaWtXdjRsODktSV9IUS1PeTl3NWRxUmgxSkowOHJ2Q3lCektqaDZuMFhoclN6ZksxTERVUWtWQnRSVDU4TnQwWHlQV2czeG5OaUFGMGxZc0liT1dNN0piajQ4Yk5R?oc=5": 1,
@@ -4548,63 +4531,6 @@
   "vnexpress.net/du-an-thung-lung-silicon-210-ha-o-da-nang-duoc-go-vuong-phap-ly-5158730.html": 1
  },
  "posted_captions": [
-  {
-   "t": 1797636920,
-   "tok": [
-    "12",
-    "20",
-    "21",
-    "23",
-    "24",
-    "bantindanang",
-    "bien",
-    "chuyen",
-    "cre",
-    "dai",
-    "danang",
-    "danangdangsong",
-    "danangnews",
-    "dao",
-    "day",
-    "dem",
-    "dien",
-    "dong",
-    "duong",
-    "ghi",
-    "giam",
-    "gian",
-    "hom",
-    "hop",
-    "kem",
-    "keo",
-    "ket",
-    "khamphadanang",
-    "khoang",
-    "lanh",
-    "mang",
-    "manh",
-    "moi",
-    "mua",
-    "muc",
-    "nang",
-    "nhan",
-    "nhe",
-    "nhiet",
-    "nho",
-    "rong",
-    "sang",
-    "thoi",
-    "thoitietdanang",
-    "tiep",
-    "tiet",
-    "tintucdanang",
-    "trang",
-    "troi",
-    "tuc",
-    "viet",
-    "vua"
-   ]
-  },
   {
    "t": 1797648187,
    "tok": [
@@ -7513,10 +7439,119 @@
     "vov",
     "vuc"
    ]
+  },
+  {
+   "t": 1798847149,
+   "tok": [
+    "035",
+    "1",
+    "2",
+    "2026",
+    "4",
+    "462",
+    "6",
+    "634",
+    "7",
+    "9",
+    "948",
+    "992",
+    "ban",
+    "bantindanang",
+    "bao",
+    "ben",
+    "buoc",
+    "but",
+    "cadn",
+    "cang",
+    "canh",
+    "cao",
+    "chang",
+    "chat",
+    "chien",
+    "chieu",
+    "chinh",
+    "chu",
+    "cong",
+    "container",
+    "cot",
+    "cre",
+    "dam",
+    "dan",
+    "danang",
+    "danangdangsong",
+    "danangnews",
+    "dang",
+    "danh",
+    "dat",
+    "dau",
+    "dinh",
+    "dong",
+    "dua",
+    "dung",
+    "duong",
+    "gan",
+    "gia",
+    "hinh",
+    "hoan",
+    "hoi",
+    "huong",
+    "khai",
+    "khamphadanang",
+    "khoang",
+    "khu",
+    "kinhtedanang",
+    "lien",
+    "linh",
+    "loi",
+    "lon",
+    "luc",
+    "luoc",
+    "luong",
+    "mac",
+    "mai",
+    "moi",
+    "nang",
+    "nao",
+    "nghe",
+    "nguon",
+    "nhan",
+    "ninh",
+    "pha",
+    "phat",
+    "pho",
+    "quan",
+    "quoc",
+    "sinh",
+    "tam",
+    "tang",
+    "tao",
+    "tap",
+    "tat",
+    "thanh",
+    "the",
+    "thu",
+    "thuong",
+    "tintucdanang",
+    "tong",
+    "trat",
+    "tri",
+    "trien",
+    "trung",
+    "truong",
+    "tuc",
+    "tue",
+    "vao",
+    "viet",
+    "von",
+    "vuc",
+    "vung",
+    "vuon",
+    "vuong",
+    "xem"
+   ]
   }
  ],
  "posted_times": [
-  1797636920,
   1797648187,
   1797669674,
   1797691430,
@@ -7548,7 +7583,8 @@
   1798698783,
   1798728988,
   1798768986,
-  1798797121
+  1798797121,
+  1798847149
  ],
  "seen": {
   "24h.com.vn/bong-da/quang-hai-tro-tai-vo-le-trung-nguyen-khien-khan-gia-ngo-ngang-voi-sieu-pham-de-doi-c48a1821091.html": {
@@ -8670,6 +8706,73 @@
     "tru"
    ],
    "url": "https://bongda24h.vn/bong-da-viet-nam/da-nang-mat-2-tru-cot-truoc-cuoc-tiep-don-cahn-168-467658.html"
+  },
+  "cadn.com.vn/da-nang-ba-thap-nien-kien-tao-va-khat-vong-vuon-xa-ky-cuoi-khat-vong-vuon-tam-kien-tao-tuong-lai-post363420.html": {
+   "lead": [
+    "ban",
+    "cang",
+    "chien",
+    "chieu",
+    "chinh",
+    "cong",
+    "dan",
+    "dang",
+    "dong",
+    "dung",
+    "gia",
+    "hanh",
+    "hoi",
+    "khat",
+    "khu",
+    "kinh",
+    "lang",
+    "lap",
+    "lien",
+    "luc",
+    "luoc",
+    "mai",
+    "moi",
+    "muoi",
+    "nang",
+    "nghiep",
+    "nhan",
+    "phat",
+    "pho",
+    "quoc",
+    "tam",
+    "tao",
+    "thanh",
+    "the",
+    "thuoc",
+    "thuong",
+    "tri",
+    "trien",
+    "tro",
+    "truc",
+    "trung",
+    "tue",
+    "uong",
+    "vong",
+    "vuc",
+    "vung",
+    "xac"
+   ],
+   "t": 1798847149,
+   "title": [
+    "cuoi",
+    "khat",
+    "kien",
+    "lai",
+    "nang",
+    "nien",
+    "tam",
+    "tao",
+    "thap",
+    "tuong",
+    "vong",
+    "vuon"
+   ],
+   "url": "https://cadn.com.vn/da-nang-ba-thap-nien-kien-tao-va-khat-vong-vuon-xa-ky-cuoi-khat-vong-vuon-tam-kien-tao-tuong-lai-post363420.html"
   },
   "cadn.com.vn/da-nang-mot-tuan-xu-ly-hon-300-truong-hop-vi-pham-nong-do-con-post362782.html": {
    "lead": [
@@ -10132,25 +10235,6 @@
    ],
    "url": "https://dantri.com.vn/bat-dong-san/7-meo-bai-tri-nha-cua-giup-cay-canh-xanh-tot-mua-dong-thieu-nang-20261228191414559.htm"
   },
-  "dantri.com.vn/bat-dong-san/8-chi-tiet-tuong-loi-thoi-trong-nha-co-lai-duoc-chuyen-gia-khuyen-giu-20261217205317238.htm": {
-   "lead": [],
-   "t": 1797636920,
-   "title": [
-    "8",
-    "chi",
-    "chuyen",
-    "gia",
-    "giu",
-    "khuyen",
-    "lai",
-    "loi",
-    "nha",
-    "thoi",
-    "tiet",
-    "tuong"
-   ],
-   "url": "https://dantri.com.vn/bat-dong-san/8-chi-tiet-tuong-loi-thoi-trong-nha-co-lai-duoc-chuyen-gia-khuyen-giu-20261217205317238.htm"
-  },
   "dantri.com.vn/bat-dong-san/ba-vi-xin-y-kien-quy-hoach-chi-tiet-du-an-safari-gan-300ha-20261228195313067.htm": {
    "lead": [],
    "t": 1798483887,
@@ -10769,27 +10853,6 @@
     "phat"
    ],
    "url": "https://dantri.com.vn/bat-dong-san/ngan-hang-o-at-phat-mai-nha-dat-cuoi-nam-khach-mua-de-dat-20261231122459435.htm"
-  },
-  "dantri.com.vn/bat-dong-san/nguoi-mua-nha-ngai-xuong-tien-kenh-nao-dang-hut-von-nhan-roi-cuoi-nam-2026-20261218212407953.htm": {
-   "lead": [],
-   "t": 1797636920,
-   "title": [
-    "2026",
-    "cuoi",
-    "dang",
-    "hut",
-    "kenh",
-    "mua",
-    "nao",
-    "ngai",
-    "nha",
-    "nhan",
-    "roi",
-    "tien",
-    "von",
-    "xuong"
-   ],
-   "url": "https://dantri.com.vn/bat-dong-san/nguoi-mua-nha-ngai-xuong-tien-kenh-nao-dang-hut-von-nhan-roi-cuoi-nam-2026-20261218212407953.htm"
   },
   "dantri.com.vn/bat-dong-san/nha-xa-hoi-vinhomes-o-hung-yen-du-dieu-kien-ban-co-can-chua-den-600-trieu-20261230185603834.htm": {
    "lead": [],
@@ -12942,6 +13005,24 @@
    ],
    "url": "https://dantri.com.vn/doi-song/ve-que-da-bong-dinh-bac-duoc-nguoi-ham-mo-vay-kin-co-vu-20261228203203428.htm"
   },
+  "dantri.com.vn/doi-song/vi-giam-doc-dong-cua-3-cua-hang-tu-lai-xe-xuyen-viet-ban-sach-rong-20261112160926278.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "3",
+    "ban",
+    "doc",
+    "dong",
+    "giam",
+    "hang",
+    "lai",
+    "rong",
+    "sach",
+    "viet",
+    "xuyen"
+   ],
+   "url": "https://dantri.com.vn/doi-song/vi-giam-doc-dong-cua-3-cua-hang-tu-lai-xe-xuyen-viet-ban-sach-rong-20261112160926278.htm"
+  },
   "dantri.com.vn/doi-song/vietinbank-tro-thanh-diem-tua-an-sinh-o-noi-con-nhieu-gian-kho-20261218214557921.htm": {
    "lead": [],
    "t": 1797648187,
@@ -13306,23 +13387,6 @@
     "xanh"
    ],
    "url": "https://dantri.com.vn/dt360/cay-bang-hon-500-nam-tuoi-rong-ruot-la-van-xanh-tot-20261223172110570.htm"
-  },
-  "dantri.com.vn/dt360/chang-tho-moc-tay-ngang-tac-tuong-voi-song-dong-nhu-that-20261218112637148.htm": {
-   "lead": [],
-   "t": 1797636920,
-   "title": [
-    "chang",
-    "dong",
-    "moc",
-    "ngang",
-    "song",
-    "tac",
-    "tay",
-    "that",
-    "tho",
-    "tuong"
-   ],
-   "url": "https://dantri.com.vn/dt360/chang-tho-moc-tay-ngang-tac-tuong-voi-song-dong-nhu-that-20261218112637148.htm"
   },
   "dantri.com.vn/dt360/cuoc-chay-dua-tien-do-tai-san-bay-phu-quoc-hon-58000-ty-dong-20261224152759361.htm": {
    "lead": [],
@@ -14748,6 +14812,22 @@
    ],
    "url": "https://dantri.com.vn/du-lich/khach-my-bat-ngo-duoc-tap-mua-khmer-khi-tham-quan-dinh-doc-lap-20261227172744922.htm"
   },
+  "dantri.com.vn/du-lich/khach-my-kinh-ngac-khi-lan-dau-thu-massage-via-he-o-viet-nam-20261230104526334.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "dau",
+    "khach",
+    "kinh",
+    "lan",
+    "massage",
+    "ngac",
+    "thu",
+    "via",
+    "viet"
+   ],
+   "url": "https://dantri.com.vn/du-lich/khach-my-kinh-ngac-khi-lan-dau-thu-massage-via-he-o-viet-nam-20261230104526334.htm"
+  },
   "dantri.com.vn/du-lich/khach-nga-chi-75-trieu-dong-di-nha-trang-thay-dang-tien-bat-ngo-vi-hai-san-20261223123756017.htm": {
    "lead": [],
    "t": 1798019195,
@@ -14769,25 +14849,6 @@
     "trieu"
    ],
    "url": "https://dantri.com.vn/du-lich/khach-nga-chi-75-trieu-dong-di-nha-trang-thay-dang-tien-bat-ngo-vi-hai-san-20261223123756017.htm"
-  },
-  "dantri.com.vn/du-lich/khach-tay-muon-tro-lai-viet-nam-vi-hanh-dong-cua-chu-nha-hang-tai-tphcm-20261215185450452.htm": {
-   "lead": [],
-   "t": 1797636920,
-   "title": [
-    "chu",
-    "dong",
-    "hang",
-    "hanh",
-    "khach",
-    "lai",
-    "muon",
-    "nha",
-    "tay",
-    "tphcm",
-    "tro",
-    "viet"
-   ],
-   "url": "https://dantri.com.vn/du-lich/khach-tay-muon-tro-lai-viet-nam-vi-hanh-dong-cua-chu-nha-hang-tai-tphcm-20261215185450452.htm"
   },
   "dantri.com.vn/du-lich/khach-tay-noi-ly-do-nghien-viet-nam-den-du-lich-phai-long-khong-muon-roi-20261213222919662.htm": {
    "lead": [],
@@ -15431,24 +15492,6 @@
    ],
    "url": "https://dantri.com.vn/giai-tri/happy-marketing-tang-truong-doanh-thu-ben-vung-tu-mo-hinh-quan-tri-10p-20261224204820004.htm"
   },
-  "dantri.com.vn/giai-tri/hau-hoang-khep-lai-tuoi-32-va-dau-an-trong-nhung-video-trieu-luot-xem-20261217112014225.htm": {
-   "lead": [],
-   "t": 1797636920,
-   "title": [
-    "32",
-    "dau",
-    "hau",
-    "hoang",
-    "khep",
-    "lai",
-    "luot",
-    "trieu",
-    "tuoi",
-    "video",
-    "xem"
-   ],
-   "url": "https://dantri.com.vn/giai-tri/hau-hoang-khep-lai-tuoi-32-va-dau-an-trong-nhung-video-trieu-luot-xem-20261217112014225.htm"
-  },
   "dantri.com.vn/giai-tri/hoa-hau-diem-huong-chi-gan-20-ty-dong-mo-quan-pho-ke-cuoc-song-o-canada-20261228174205579.htm": {
    "lead": [],
    "t": 1798510637,
@@ -15682,6 +15725,25 @@
     "tphcm"
    ],
    "url": "https://dantri.com.vn/giai-tri/my-tam-thay-do-trong-tich-tac-bien-nguoi-tphcm-cuong-nhiet-den-cuoi-dem-20261227115440621.htm"
+  },
+  "dantri.com.vn/giai-tri/nang-tho-cua-mat-biec-sau-7-nam-lay-chong-kem-tuoi-nhan-sac-thang-hang-20270101172540101.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "7",
+    "biec",
+    "chong",
+    "hang",
+    "kem",
+    "lay",
+    "mat",
+    "nang",
+    "nhan",
+    "sac",
+    "tho",
+    "tuoi"
+   ],
+   "url": "https://dantri.com.vn/giai-tri/nang-tho-cua-mat-biec-sau-7-nam-lay-chong-kem-tuoi-nhan-sac-thang-hang-20270101172540101.htm"
   },
   "dantri.com.vn/giai-tri/ngam-nhung-kiet-tac-hoi-hoa-cua-bac-thay-gustav-klimt-o-ha-noi-20261218182358415.htm": {
    "lead": [],
@@ -16092,25 +16154,6 @@
    ],
    "url": "https://dantri.com.vn/giai-tri/steven-nguyen-minh-trang-va-nhung-cap-doi-gay-sot-man-anh-vtv-2026-20261230083809090.htm"
   },
-  "dantri.com.vn/giai-tri/thay-gi-tu-phim-giang-ho-cua-ung-hoang-phuc-viet-huong-dong-loat-bien-mat-20261218010743896.htm": {
-   "lead": [],
-   "t": 1797636920,
-   "title": [
-    "bien",
-    "dong",
-    "giang",
-    "hoang",
-    "huong",
-    "loat",
-    "mat",
-    "phim",
-    "phuc",
-    "thay",
-    "ung",
-    "viet"
-   ],
-   "url": "https://dantri.com.vn/giai-tri/thay-gi-tu-phim-giang-ho-cua-ung-hoang-phuc-viet-huong-dong-loat-bien-mat-20261218010743896.htm"
-  },
   "dantri.com.vn/giai-tri/thoi-khac-dac-biet-6-diem-cau-phat-lai-loi-keu-goi-toan-quoc-khang-chien-20261219201548837.htm": {
    "lead": [],
    "t": 1797691430,
@@ -16507,27 +16550,6 @@
    ],
    "url": "https://dantri.com.vn/giao-duc/dai-hoc-y-ha-noi-thay-doi-phuong-thuc-xet-tuyen-lan-dau-ket-hop-sat-20261229131959238.htm"
   },
-  "dantri.com.vn/giao-duc/day-3-mon-ly-hoa-sinh-nu-giao-vien-nom-nop-so-hoc-sinh-hoi-bai-nang-cao-20261218080614110.htm": {
-   "lead": [],
-   "t": 1797636920,
-   "title": [
-    "3",
-    "bai",
-    "cao",
-    "day",
-    "giao",
-    "hoa",
-    "hoc",
-    "hoi",
-    "mon",
-    "nang",
-    "nom",
-    "nop",
-    "sinh",
-    "vien"
-   ],
-   "url": "https://dantri.com.vn/giao-duc/day-3-mon-ly-hoa-sinh-nu-giao-vien-nom-nop-so-hoc-sinh-hoi-bai-nang-cao-20261218080614110.htm"
-  },
   "dantri.com.vn/giao-duc/dia-phuong-dau-tien-cong-bo-mon-thi-thu-3-vao-lop-10-nam-2027-20261223191128724.htm": {
    "lead": [],
    "t": 1798045761,
@@ -16741,6 +16763,20 @@
     "vao"
    ],
    "url": "https://dantri.com.vn/giao-duc/kien-nghi-cong-bo-mon-thi-thu-3-vao-lop-10-ngay-khi-ket-thuc-hoc-ky-i-20261223190711843.htm"
+  },
+  "dantri.com.vn/giao-duc/ky-nguyen-ai-hoc-dai-hoc-khong-con-la-thuoc-va-nho-kien-thuc-20261230211050086.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "dai",
+    "hoc",
+    "kien",
+    "nguyen",
+    "nho",
+    "thuc",
+    "thuoc"
+   ],
+   "url": "https://dantri.com.vn/giao-duc/ky-nguyen-ai-hoc-dai-hoc-khong-con-la-thuoc-va-nho-kien-thuc-20261230211050086.htm"
   },
   "dantri.com.vn/giao-duc/lan-toa-tinh-than-giao-thong-an-toan-thanh-nep-song-den-tung-sinh-vien-20261221154950221.htm": {
    "lead": [],
@@ -17712,6 +17748,21 @@
    ],
    "url": "https://dantri.com.vn/khoa-hoc/nghien-cuu-he-lo-2-dac-diem-o-nguoi-co-tri-nho-tot-khi-ve-gia-20261222022858395.htm"
   },
+  "dantri.com.vn/khoa-hoc/nhung-hinh-anh-thien-nhien-hoang-da-an-tuong-nhat-nam-2026-20270101181810267.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "2026",
+    "anh",
+    "hinh",
+    "hoang",
+    "nhat",
+    "nhien",
+    "thien",
+    "tuong"
+   ],
+   "url": "https://dantri.com.vn/khoa-hoc/nhung-hinh-anh-thien-nhien-hoang-da-an-tuong-nhat-nam-2026-20270101181810267.htm"
+  },
   "dantri.com.vn/khoa-hoc/noi-bat-tuan-qua-nguoi-dan-ong-suyt-bi-ran-can-khi-dang-choi-cung-con-nho-20261227022050874.htm": {
    "lead": [],
    "t": 1798389028,
@@ -17915,6 +17966,22 @@
     "vao"
    ],
    "url": "https://dantri.com.vn/kinh-doanh/131-co-phieu-vao-bang-chinh-hose-dong-tien-lon-se-tim-den-dau-20261220121615213.htm"
+  },
+  "dantri.com.vn/kinh-doanh/18-hanh-vi-kinh-doanh-casino-bi-nghiem-cam-tu-151-20270101215258267.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "1",
+    "15",
+    "18",
+    "cam",
+    "casino",
+    "doanh",
+    "hanh",
+    "kinh",
+    "nghiem"
+   ],
+   "url": "https://dantri.com.vn/kinh-doanh/18-hanh-vi-kinh-doanh-casino-bi-nghiem-cam-tu-151-20270101215258267.htm"
   },
   "dantri.com.vn/kinh-doanh/3-thanh-vien-trong-mot-gia-dinh-viet-nam-so-huu-gan-45-ty-usd-20261220211428084.htm": {
    "lead": [],
@@ -18352,24 +18419,6 @@
     "uoc"
    ],
    "url": "https://dantri.com.vn/kinh-doanh/chi-ca-tram-nghin-dong-mua-12-trai-nho-dieu-uoc-truoc-them-nam-moi-20261229232818776.htm"
-  },
-  "dantri.com.vn/kinh-doanh/chi-hon-5-trieu-usd-an-trua-voi-buffett-thanh-ty-phu-co-ten-trong-di-chuc-20261218211206582.htm": {
-   "lead": [],
-   "t": 1797636920,
-   "title": [
-    "5",
-    "buffett",
-    "chi",
-    "chuc",
-    "hon",
-    "phu",
-    "ten",
-    "thanh",
-    "trieu",
-    "trua",
-    "usd"
-   ],
-   "url": "https://dantri.com.vn/kinh-doanh/chi-hon-5-trieu-usd-an-trua-voi-buffett-thanh-ty-phu-co-ten-trong-di-chuc-20261218211206582.htm"
   },
   "dantri.com.vn/kinh-doanh/cho-dau-moi-o-tphcm-co-the-duoc-ho-tro-10-ty-dong-nang-cap-khu-so-che-20261222084937143.htm": {
    "lead": [],
@@ -19529,22 +19578,6 @@
    ],
    "url": "https://dantri.com.vn/kinh-doanh/loat-quy-dinh-moi-ve-thue-co-hieu-luc-tu-dau-nam-2027-20261227121759215.htm"
   },
-  "dantri.com.vn/kinh-doanh/loat-y-tuong-kinh-doanh-tai-nha-co-the-khoi-dong-ngay-trong-nam-2027-20261218203301438.htm": {
-   "lead": [],
-   "t": 1797636920,
-   "title": [
-    "2027",
-    "doanh",
-    "dong",
-    "khoi",
-    "kinh",
-    "loat",
-    "nha",
-    "the",
-    "tuong"
-   ],
-   "url": "https://dantri.com.vn/kinh-doanh/loat-y-tuong-kinh-doanh-tai-nha-co-the-khoi-dong-ngay-trong-nam-2027-20261218203301438.htm"
-  },
   "dantri.com.vn/kinh-doanh/ly-do-nhieu-co-phieu-chung-khoan-giam-50-60-tu-dinh-20261224192453701.htm": {
    "lead": [],
    "t": 1798163677,
@@ -20687,29 +20720,6 @@
    ],
    "url": "https://dantri.com.vn/kinh-doanh/toan-canh-hoi-thao-quan-tri-ha-tang-chien-luoc-trong-ky-nguyen-ai-20261223181507278.htm"
   },
-  "dantri.com.vn/kinh-doanh/toi-1812-gia-vang-quay-dau-giam-khi-kha-nang-fed-tang-lai-suat-len-toi-85-20261218213441058.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "12",
-    "18",
-    "85",
-    "dau",
-    "fed",
-    "gia",
-    "giam",
-    "kha",
-    "lai",
-    "len",
-    "nang",
-    "quay",
-    "suat",
-    "tang",
-    "toi",
-    "vang"
-   ],
-   "url": "https://dantri.com.vn/kinh-doanh/toi-1812-gia-vang-quay-dau-giam-khi-kha-nang-fed-tang-lai-suat-len-toi-85-20261218213441058.htm"
-  },
   "dantri.com.vn/kinh-doanh/toi-2312-gia-vang-giam-nhanh-khi-thuoc-do-lam-phat-fed-van-neo-cao-20261223212007111.htm": {
    "lead": [],
    "t": 1798045761,
@@ -21560,6 +21570,21 @@
    ],
    "url": "https://dantri.com.vn/lao-dong-viec-lam/nguoi-dan-ong-thoat-ngheo-lam-giau-tu-lon-ga-den-ban-dia-20261226221058821.htm"
   },
+  "dantri.com.vn/lao-dong-viec-lam/nhung-khoan-tien-tang-theo-luong-toi-thieu-tu-112027-20261227214414751.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "1",
+    "2027",
+    "khoan",
+    "luong",
+    "tang",
+    "thieu",
+    "tien",
+    "toi"
+   ],
+   "url": "https://dantri.com.vn/lao-dong-viec-lam/nhung-khoan-tien-tang-theo-luong-toi-thieu-tu-112027-20261227214414751.htm"
+  },
   "dantri.com.vn/lao-dong-viec-lam/nhung-nganh-nghe-co-nhu-cau-tuyen-dung-cao-nhat-tphcm-trong-nam-2027-20261230133455998.htm": {
    "lead": [],
    "t": 1798698783,
@@ -21662,24 +21687,6 @@
     "trien"
    ],
    "url": "https://dantri.com.vn/lao-dong-viec-lam/thuc-day-su-tham-gia-cua-phu-nu-trong-phat-trien-kinh-te-nong-thon-20261218183152848.htm"
-  },
-  "dantri.com.vn/lao-dong-viec-lam/thuong-nhan-vien-vat-va-chu-tiem-bat-ngo-khi-biet-gia-canh-20261218151238878.htm": {
-   "lead": [],
-   "t": 1797636920,
-   "title": [
-    "bat",
-    "biet",
-    "canh",
-    "chu",
-    "gia",
-    "ngo",
-    "nhan",
-    "thuong",
-    "tiem",
-    "vat",
-    "vien"
-   ],
-   "url": "https://dantri.com.vn/lao-dong-viec-lam/thuong-nhan-vien-vat-va-chu-tiem-bat-ngo-khi-biet-gia-canh-20261218151238878.htm"
   },
   "dantri.com.vn/lao-dong-viec-lam/tieu-chuan-khat-khe-tuyen-nhan-su-trung-tam-tai-chinh-quoc-te-tai-da-nang-20261226163425171.htm": {
    "lead": [
@@ -21800,6 +21807,19 @@
     "xin"
    ],
    "url": "https://dantri.com.vn/lao-dong-viec-lam/xe-banh-mi-60-nam-tuoi-o-tphcm-viet-giay-xin-khach-duoc-tang-gia-5000-20261230195607592.htm"
+  },
+  "dantri.com.vn/lao-dong-viec-lam/xu-huong-chon-lam-viec-gan-nha-luong-khong-con-la-so-mot-20270101105356724.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "chon",
+    "gan",
+    "huong",
+    "lam",
+    "luong",
+    "nha"
+   ],
+   "url": "https://dantri.com.vn/lao-dong-viec-lam/xu-huong-chon-lam-viec-gan-nha-luong-khong-con-la-so-mot-20270101105356724.htm"
   },
   "dantri.com.vn/noi-vu/1313-hai-cot-liet-si-da-duoc-quy-tap-o-cong-vien-le-thi-rieng-20261223185950959.htm": {
    "lead": [],
@@ -22304,25 +22324,6 @@
     "tri"
    ],
    "url": "https://dantri.com.vn/noi-vu/mot-phuong-o-hue-giam-61-nhan-su-khi-ap-he-thong-vi-tri-viec-lam-moi-20261219072157679.htm"
-  },
-  "dantri.com.vn/noi-vu/muc-tro-cap-nguoi-co-cong-duoc-tang-len-tiep-tuc-mo-rong-doi-tuong-cham-lo-20261218162030387.htm": {
-   "lead": [],
-   "t": 1797636920,
-   "title": [
-    "cap",
-    "cham",
-    "cong",
-    "doi",
-    "len",
-    "muc",
-    "rong",
-    "tang",
-    "tiep",
-    "tro",
-    "tuc",
-    "tuong"
-   ],
-   "url": "https://dantri.com.vn/noi-vu/muc-tro-cap-nguoi-co-cong-duoc-tang-len-tiep-tuc-mo-rong-doi-tuong-cham-lo-20261218162030387.htm"
   },
   "dantri.com.vn/noi-vu/nen-cong-vu-se-van-hanh-the-nao-sau-tinh-gon-bo-may-20261226163747892.htm": {
    "lead": [],
@@ -24794,6 +24795,22 @@
    ],
    "url": "https://dantri.com.vn/phap-luat/mr-pips-mr-hunter-va-shark-binh-khang-cao-20261227082817343.htm"
   },
+  "dantri.com.vn/phap-luat/nam-2026-huan-hoa-hong-phu-le-va-loat-giang-ho-mang-bi-khoi-to-20261231150203764.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "2026",
+    "giang",
+    "hoa",
+    "hong",
+    "huan",
+    "khoi",
+    "loat",
+    "mang",
+    "phu"
+   ],
+   "url": "https://dantri.com.vn/phap-luat/nam-2026-huan-hoa-hong-phu-le-va-loat-giang-ho-mang-bi-khoi-to-20261231150203764.htm"
+  },
   "dantri.com.vn/phap-luat/nguoi-dan-giup-cong-an-phat-hien-xe-khach-cho-thuoc-la-va-phao-lau-20261227210237242.htm": {
    "lead": [],
    "t": 1798389028,
@@ -25933,6 +25950,22 @@
    ],
    "url": "https://dantri.com.vn/suc-khoe/dieu-uoc-cua-vo-chong-quan-nhan-7-nam-mong-cho-con-dau-long-20261219133933140.htm"
   },
+  "dantri.com.vn/suc-khoe/giao-su-nguyen-thien-nhan-chi-nguyen-nhan-khien-nguoi-tre-ngai-sinh-con-20261230133138481.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "chi",
+    "giao",
+    "khien",
+    "ngai",
+    "nguyen",
+    "nhan",
+    "sinh",
+    "thien",
+    "tre"
+   ],
+   "url": "https://dantri.com.vn/suc-khoe/giao-su-nguyen-thien-nhan-chi-nguyen-nhan-khien-nguoi-tre-ngai-sinh-con-20261230133138481.htm"
+  },
   "dantri.com.vn/suc-khoe/hai-benh-vien-o-tphcm-phoi-hop-cuu-song-nguoi-phu-nu-40-tuoi-ngung-tim-20261227104956860.htm": {
    "lead": [],
    "t": 1798389028,
@@ -26492,6 +26525,18 @@
    ],
    "url": "https://dantri.com.vn/suc-khoe/thu-hoi-165-san-pham-my-pham-tren-toan-quoc-20261222065955144.htm"
   },
+  "dantri.com.vn/suc-khoe/thuc-uong-tot-nhat-cho-than-20261228140156743.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "nhat",
+    "than",
+    "thuc",
+    "tot",
+    "uong"
+   ],
+   "url": "https://dantri.com.vn/suc-khoe/thuc-uong-tot-nhat-cho-than-20261228140156743.htm"
+  },
   "dantri.com.vn/suc-khoe/tphcm-nguoi-dan-ong-bi-can-cau-de-dut-lia-chan-qua-giai-doan-nguy-kich-20261229164911184.htm": {
    "lead": [],
    "t": 1798602081,
@@ -26903,6 +26948,21 @@
    ],
    "url": "https://dantri.com.vn/tam-diem/thoi-ai-om-lay-cong-viec-thoi-la-chua-du-20261227062509344.htm"
   },
+  "dantri.com.vn/tam-diem/tu-khoi-nguon-doi-moi-den-khat-vong-vuon-minh-20270101195816642.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "doi",
+    "khat",
+    "khoi",
+    "minh",
+    "moi",
+    "nguon",
+    "vong",
+    "vuon"
+   ],
+   "url": "https://dantri.com.vn/tam-diem/tu-khoi-nguon-doi-moi-den-khat-vong-vuon-minh-20270101195816642.htm"
+  },
   "dantri.com.vn/tam-diem/xay-nen-mong-cho-hoc-sinh-sinh-vien-20261224065327053.htm": {
    "lead": [],
    "t": 1798079059,
@@ -26914,25 +26974,6 @@
     "xay"
    ],
    "url": "https://dantri.com.vn/tam-diem/xay-nen-mong-cho-hoc-sinh-sinh-vien-20261224065327053.htm"
-  },
-  "dantri.com.vn/tam-long-nhan-ai/am-long-hai-anh-em-sinh-vien-ngheo-cham-me-duoc-ho-tro-hon-124-trieu-dong-20261218161226346.htm": {
-   "lead": [],
-   "t": 1797636920,
-   "title": [
-    "124",
-    "anh",
-    "cham",
-    "dong",
-    "hai",
-    "hon",
-    "long",
-    "ngheo",
-    "sinh",
-    "trieu",
-    "tro",
-    "vien"
-   ],
-   "url": "https://dantri.com.vn/tam-long-nhan-ai/am-long-hai-anh-em-sinh-vien-ngheo-cham-me-duoc-ho-tro-hon-124-trieu-dong-20261218161226346.htm"
   },
   "dantri.com.vn/tam-long-nhan-ai/am-long-nguoi-me-ung-thu-duoc-ban-doc-dan-tri-giup-xay-nha-20261227100248298.htm": {
    "lead": [],
@@ -27099,6 +27140,24 @@
    ],
    "url": "https://dantri.com.vn/tam-long-nhan-ai/khoi-cong-du-an-10-nha-nhan-ai-mang-tet-am-den-nguoi-ngheo-o-nghe-an-20261227100617547.htm"
   },
+  "dantri.com.vn/tam-long-nhan-ai/mai-am-khang-trang-truoc-them-xuan-cua-hai-anh-em-mac-benh-hiem-ngheo-20261231162301081.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "anh",
+    "benh",
+    "hai",
+    "hiem",
+    "khang",
+    "mac",
+    "mai",
+    "ngheo",
+    "them",
+    "trang",
+    "xuan"
+   ],
+   "url": "https://dantri.com.vn/tam-long-nhan-ai/mai-am-khang-trang-truoc-them-xuan-cua-hai-anh-em-mac-benh-hiem-ngheo-20261231162301081.htm"
+  },
   "dantri.com.vn/tam-long-nhan-ai/mai-am-nhan-ai-thap-len-hy-vong-don-tet-cua-3-me-con-vung-cao-xu-lang-20261227213331202.htm": {
    "lead": [],
    "t": 1798510637,
@@ -27136,6 +27195,22 @@
    ],
    "url": "https://dantri.com.vn/tam-long-nhan-ai/me-mac-ung-thu-vom-hong-nam-sinh-lop-11-nghi-hoc-di-lam-thue-20261213163355506.htm"
   },
+  "dantri.com.vn/tam-long-nhan-ai/mong-tet-du-day-cho-nhung-dua-tre-duoc-nuoi-bang-com-bo-doi-20270101152942253.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "bang",
+    "com",
+    "day",
+    "doi",
+    "dua",
+    "mong",
+    "nuoi",
+    "tet",
+    "tre"
+   ],
+   "url": "https://dantri.com.vn/tam-long-nhan-ai/mong-tet-du-day-cho-nhung-dua-tre-duoc-nuoi-bang-com-bo-doi-20270101152942253.htm"
+  },
   "dantri.com.vn/tam-long-nhan-ai/ngoi-nha-nhan-ai-la-diem-tua-de-me-con-chi-la-vung-vang-hon-trong-cuoc-song-20261219144310169.htm": {
    "lead": [],
    "t": 1797769615,
@@ -27153,23 +27228,6 @@
     "vung"
    ],
    "url": "https://dantri.com.vn/tam-long-nhan-ai/ngoi-nha-nhan-ai-la-diem-tua-de-me-con-chi-la-vung-vang-hon-trong-cuoc-song-20261219144310169.htm"
-  },
-  "dantri.com.vn/tam-long-nhan-ai/nguoi-dan-ong-phu-ho-chat-chiu-lo-cho-vo-benh-va-3-nguoi-than-khuyet-tat-20261205005531908.htm": {
-   "lead": [],
-   "t": 1797636920,
-   "title": [
-    "3",
-    "benh",
-    "chat",
-    "chiu",
-    "dan",
-    "khuyet",
-    "ong",
-    "phu",
-    "tat",
-    "than"
-   ],
-   "url": "https://dantri.com.vn/tam-long-nhan-ai/nguoi-dan-ong-phu-ho-chat-chiu-lo-cho-vo-benh-va-3-nguoi-than-khuyet-tat-20261205005531908.htm"
   },
   "dantri.com.vn/tam-long-nhan-ai/nguoi-me-mu-mac-ung-thu-viet-san-di-chuc-vi-so-con-trai-khong-co-ai-lo-20261218155128237.htm": {
    "lead": [],
@@ -27338,6 +27396,24 @@
     "uoc"
    ],
    "url": "https://dantri.com.vn/tam-long-nhan-ai/tu-dieu-uoc-troi-dung-mua-den-8-mai-am-nhan-ai-o-phu-tho-20261219125319008.htm"
+  },
+  "dantri.com.vn/tam-long-nhan-ai/tung-xin-ve-gap-con-lan-cuoi-nguoi-me-hanh-phuc-xuat-vien-don-nam-moi-20270101080008448.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "cuoi",
+    "don",
+    "gap",
+    "hanh",
+    "lan",
+    "moi",
+    "phuc",
+    "tung",
+    "vien",
+    "xin",
+    "xuat"
+   ],
+   "url": "https://dantri.com.vn/tam-long-nhan-ai/tung-xin-ve-gap-con-lan-cuoi-nguoi-me-hanh-phuc-xuat-vien-don-nam-moi-20270101080008448.htm"
   },
   "dantri.com.vn/tam-long-nhan-ai/vat-lieu-tac-duong-ba-con-lung-vui-van-doi-mua-ret-dung-truong-cho-tre-20261218203431224.htm": {
    "lead": [],
@@ -27883,27 +27959,6 @@
    ],
    "url": "https://dantri.com.vn/the-gioi/iran-canh-bao-tan-cong-loat-muc-tieu-chien-luoc-cua-my-20261225215839089.htm"
   },
-  "dantri.com.vn/the-gioi/iran-canh-bao-tang-yeu-cau-dam-phan-neu-my-tiep-tuc-ap-dat-trung-phat-20261218183227557.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "bao",
-    "canh",
-    "cau",
-    "dam",
-    "dat",
-    "iran",
-    "neu",
-    "phan",
-    "phat",
-    "tang",
-    "tiep",
-    "trung",
-    "tuc",
-    "yeu"
-   ],
-   "url": "https://dantri.com.vn/the-gioi/iran-canh-bao-tang-yeu-cau-dam-phan-neu-my-tiep-tuc-ap-dat-trung-phat-20261218183227557.htm"
-  },
   "dantri.com.vn/the-gioi/iran-de-nghi-5-nuoc-a-rap-boi-thuong-thiet-hai-do-xung-dot-20261219174649701.htm": {
    "lead": [],
    "t": 1797691430,
@@ -28116,6 +28171,21 @@
     "tri"
    ],
    "url": "https://dantri.com.vn/the-gioi/my-israel-co-the-da-nhat-tri-ve-lan-ranh-do-doi-voi-iran-20261224072210544.htm"
+  },
+  "dantri.com.vn/the-gioi/my-israel-noi-lai-khong-kich-iran-no-lon-don-dap-20270102055832204.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "dap",
+    "don",
+    "iran",
+    "israel",
+    "kich",
+    "lai",
+    "lon",
+    "noi"
+   ],
+   "url": "https://dantri.com.vn/the-gioi/my-israel-noi-lai-khong-kich-iran-no-lon-don-dap-20270102055832204.htm"
   },
   "dantri.com.vn/the-gioi/my-ket-toi-quan-nhan-dat-cuoc-vu-bat-tong-thong-venezuela-20261220135327316.htm": {
    "lead": [],
@@ -28465,20 +28535,6 @@
     "ukraine"
    ],
    "url": "https://dantri.com.vn/the-gioi/nga-moi-tong-thong-ukraine-toi-moscow-neu-lap-truong-dam-phan-20261222060336941.htm"
-  },
-  "dantri.com.vn/the-gioi/nga-neu-lap-truong-ve-su-dung-vu-khi-hat-nhan-20261218222636847.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "dung",
-    "hat",
-    "lap",
-    "neu",
-    "nga",
-    "nhan",
-    "truong"
-   ],
-   "url": "https://dantri.com.vn/the-gioi/nga-neu-lap-truong-ve-su-dung-vu-khi-hat-nhan-20261218222636847.htm"
   },
   "dantri.com.vn/the-gioi/nga-phat-thong-diep-manh-me-voi-nato-ve-moi-de-doa-o-bac-cuc-20261229114534663.htm": {
    "lead": [],
@@ -29558,20 +29614,6 @@
    ],
    "url": "https://dantri.com.vn/the-gioi/ukraine-bat-dau-san-xuat-hang-loat-ten-lua-dan-dao-noi-dia-20261231120903403.htm"
   },
-  "dantri.com.vn/the-gioi/ukraine-de-nghi-mo-rong-lenh-ngung-ban-voi-nga-20261219055506003.htm": {
-   "lead": [],
-   "t": 1797636920,
-   "title": [
-    "ban",
-    "lenh",
-    "nga",
-    "nghi",
-    "ngung",
-    "rong",
-    "ukraine"
-   ],
-   "url": "https://dantri.com.vn/the-gioi/ukraine-de-nghi-mo-rong-lenh-ngung-ban-voi-nga-20261219055506003.htm"
-  },
   "dantri.com.vn/the-gioi/ukraine-giai-thich-ly-do-dinh-tre-san-xuat-ten-lua-dan-dao-tam-ban-1000km-20261224214957438.htm": {
    "lead": [],
    "t": 1798130277,
@@ -29718,23 +29760,6 @@
     "viet"
    ],
    "url": "https://dantri.com.vn/the-thao/65-doi-tham-du-giai-bong-da-thanh-nien-sinh-vien-viet-nam-lan-5-nam-2027-20261223195919426.htm"
-  },
-  "dantri.com.vn/the-thao/afc-bao-indonesia-danh-gia-cao-dau-an-cua-dinh-bac-nam-2026-20261218192415660.htm": {
-   "lead": [],
-   "t": 1797636920,
-   "title": [
-    "2026",
-    "afc",
-    "bac",
-    "bao",
-    "cao",
-    "danh",
-    "dau",
-    "dinh",
-    "gia",
-    "indonesia"
-   ],
-   "url": "https://dantri.com.vn/the-thao/afc-bao-indonesia-danh-gia-cao-dau-an-cua-dinh-bac-nam-2026-20261218192415660.htm"
   },
   "dantri.com.vn/the-thao/afc-chi-ra-diem-an-tuong-cua-doi-tuyen-viet-nam-20261220185906692.htm": {
    "lead": [],
@@ -30207,6 +30232,24 @@
    ],
    "url": "https://dantri.com.vn/the-thao/clb-moi-cua-xuan-son-choi-lon-chieu-mo-bom-tan-nguoi-brazil-20261228200201596.htm"
   },
+  "dantri.com.vn/the-thao/cuoc-chien-tru-hang-cua-man-utd-bai-toan-cai-to-o-phien-cho-dong-20261230213700717.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "bai",
+    "cai",
+    "chien",
+    "cuoc",
+    "dong",
+    "hang",
+    "man",
+    "phien",
+    "toan",
+    "tru",
+    "utd"
+   ],
+   "url": "https://dantri.com.vn/the-thao/cuoc-chien-tru-hang-cua-man-utd-bai-toan-cai-to-o-phien-cho-dong-20261230213700717.htm"
+  },
   "dantri.com.vn/the-thao/cuu-chu-tich-ldbd-tay-ban-nha-thua-kien-sau-nu-hon-gay-chan-dong-world-cup-20261223143559557.htm": {
    "lead": [],
    "t": 1798019195,
@@ -30372,6 +30415,22 @@
    ],
    "url": "https://dantri.com.vn/the-thao/dong-doi-tuyen-argentina-tiet-lo-3-thang-bi-messi-phot-lo-20261227205445953.htm"
   },
+  "dantri.com.vn/the-thao/fifa-gui-thong-diep-dac-biet-toi-bong-da-viet-nam-20270101193812767.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "biet",
+    "bong",
+    "dac",
+    "diep",
+    "fifa",
+    "gui",
+    "thong",
+    "toi",
+    "viet"
+   ],
+   "url": "https://dantri.com.vn/the-thao/fifa-gui-thong-diep-dac-biet-toi-bong-da-viet-nam-20270101193812767.htm"
+  },
   "dantri.com.vn/the-thao/giai-pickleball-hoc-duong-ha-noi-2026-buoc-dem-huong-toi-sea-games-2027-20261223175324052.htm": {
    "lead": [],
    "t": 1798045761,
@@ -30507,6 +30566,25 @@
     "tuyen"
    ],
    "url": "https://dantri.com.vn/the-thao/he-lo-ve-mau-thuan-cang-thang-cua-cronaldo-o-tuyen-bo-dao-nha-20261227122610480.htm"
+  },
+  "dantri.com.vn/the-thao/hlv-pochettino-dat-muc-tieu-giup-man-utd-pha-dop-san-khach-20270102020350310.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "dat",
+    "dop",
+    "giup",
+    "hlv",
+    "khach",
+    "man",
+    "muc",
+    "pha",
+    "pochettino",
+    "san",
+    "tieu",
+    "utd"
+   ],
+   "url": "https://dantri.com.vn/the-thao/hlv-pochettino-dat-muc-tieu-giup-man-utd-pha-dop-san-khach-20270102020350310.htm"
   },
   "dantri.com.vn/the-thao/hlv-pochettino-quyet-khong-de-rashford-roi-man-utd-20261229042335984.htm": {
    "lead": [],
@@ -31138,24 +31216,6 @@
     "real"
    ],
    "url": "https://dantri.com.vn/the-thao/thang-dam-du-bi-duoi-nguoi-barcelona-bo-xa-real-madrid-den-11-diem-20261220063742914.htm"
-  },
-  "dantri.com.vn/the-thao/the-cong-viettel-hoa-ha-gia-lai-trong-tran-dau-co-3-ban-thang-bi-tu-choi-20261218215726452.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "3",
-    "ban",
-    "choi",
-    "cong",
-    "dau",
-    "gia",
-    "hoa",
-    "lai",
-    "the",
-    "tran",
-    "viettel"
-   ],
-   "url": "https://dantri.com.vn/the-thao/the-cong-viettel-hoa-ha-gia-lai-trong-tran-dau-co-3-ban-thang-bi-tu-choi-20261218215726452.htm"
   },
   "dantri.com.vn/the-thao/the-thao-thai-lan-kien-chu-nha-malaysia-vi-bo-noi-dung-the-manh-o-sea-games-20261223234402701.htm": {
    "lead": [],
@@ -33212,21 +33272,6 @@
    ],
    "url": "https://dantri.com.vn/thoi-su/ha-noi-o-nhiem-khong-khi-o-muc-xau-nguoi-dan-nen-han-che-ra-duong-20261231101025579.htm"
   },
-  "dantri.com.vn/thoi-su/ha-noi-tam-cam-nhieu-tuyen-duong-toi-1912-20261218222041250.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "12",
-    "19",
-    "cam",
-    "duong",
-    "noi",
-    "tam",
-    "toi",
-    "tuyen"
-   ],
-   "url": "https://dantri.com.vn/thoi-su/ha-noi-tam-cam-nhieu-tuyen-duong-toi-1912-20261218222041250.htm"
-  },
   "dantri.com.vn/thoi-su/ha-noi-tam-cam-nhieu-tuyen-duong-trong-toi-2612-20261225204645037.htm": {
    "lead": [],
    "t": 1798215893,
@@ -35096,24 +35141,6 @@
    ],
    "url": "https://dantri.com.vn/thoi-su/tim-thay-nam-thanh-nien-18-tuoi-mat-tich-tren-song-o-tay-ninh-20261227203135783.htm"
   },
-  "dantri.com.vn/thoi-su/tim-thay-them-9-bo-hai-cot-liet-si-o-cong-vien-le-thi-rieng-20261218204509788.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "9",
-    "cong",
-    "cot",
-    "hai",
-    "liet",
-    "rieng",
-    "thay",
-    "them",
-    "thi",
-    "tim",
-    "vien"
-   ],
-   "url": "https://dantri.com.vn/thoi-su/tim-thay-them-9-bo-hai-cot-liet-si-o-cong-vien-le-thi-rieng-20261218204509788.htm"
-  },
   "dantri.com.vn/thoi-su/to-chuc-mot-phut-tuong-niem-chung-tren-ca-nuoc-trong-ngay-277-20261223090907853.htm": {
    "lead": [],
    "t": 1797994154,
@@ -36012,6 +36039,21 @@
    ],
    "url": "https://dantri.com.vn/thoi-tiet/nam-bo-chenh-lech-nhiet-11-do-c-trong-ngay-chieu-toi-co-mua-dong-20261218195004343.htm"
   },
+  "dantri.com.vn/thoi-tiet/nam-bo-gia-tang-nang-nong-nhiet-do-co-the-len-37-do-c-20270101210539547.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "37",
+    "gia",
+    "len",
+    "nang",
+    "nhiet",
+    "nong",
+    "tang",
+    "the"
+   ],
+   "url": "https://dantri.com.vn/thoi-tiet/nam-bo-gia-tang-nang-nong-nhiet-do-co-the-len-37-do-c-20270101210539547.htm"
+  },
   "dantri.com.vn/thoi-tiet/nam-bo-nang-trong-ngay-cuoi-nam-nhiet-do-cao-nhat-34-do-c-20261230192056608.htm": {
    "lead": [],
    "t": 1798675687,
@@ -36244,24 +36286,6 @@
    ],
    "url": "https://dantri.com.vn/tinh-yeu-gioi-tinh/con-gai-dua-nguoi-yeu-ve-ra-mat-toi-sung-so-khi-thay-nguoi-dan-ong-do-20261221201137265.htm"
   },
-  "dantri.com.vn/tinh-yeu-gioi-tinh/con-trai-khien-2-nguoi-phu-nu-mang-thai-toi-hoi-han-vi-chuyen-da-lam-20261216111042064.htm": {
-   "lead": [],
-   "t": 1797636920,
-   "title": [
-    "2",
-    "chuyen",
-    "han",
-    "hoi",
-    "khien",
-    "lam",
-    "mang",
-    "phu",
-    "thai",
-    "toi",
-    "trai"
-   ],
-   "url": "https://dantri.com.vn/tinh-yeu-gioi-tinh/con-trai-khien-2-nguoi-phu-nu-mang-thai-toi-hoi-han-vi-chuyen-da-lam-20261216111042064.htm"
-  },
   "dantri.com.vn/tinh-yeu-gioi-tinh/giup-ban-than-thu-long-nguoi-yeu-toi-khong-ngo-chinh-minh-lai-sa-lay-20261224105445611.htm": {
    "lead": [],
    "t": 1798130277,
@@ -36337,6 +36361,24 @@
     "yeu"
    ],
    "url": "https://dantri.com.vn/tinh-yeu-gioi-tinh/moi-yeu-nua-nam-toi-da-muon-chia-tay-co-ban-gai-xinh-nhu-hoa-hau-20261221142647290.htm"
+  },
+  "dantri.com.vn/tinh-yeu-gioi-tinh/nam-lan-song-thu-de-tim-hieu-ky-truoc-khi-cuoi-toi-nhan-cai-ket-dang-20261231202239828.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "cai",
+    "cuoi",
+    "dang",
+    "hieu",
+    "ket",
+    "lan",
+    "nhan",
+    "song",
+    "thu",
+    "tim",
+    "toi"
+   ],
+   "url": "https://dantri.com.vn/tinh-yeu-gioi-tinh/nam-lan-song-thu-de-tim-hieu-ky-truoc-khi-cuoi-toi-nhan-cai-ket-dang-20261231202239828.htm"
   },
   "dantri.com.vn/tinh-yeu-gioi-tinh/phat-hien-chong-ngoai-tinh-voi-ban-than-toi-lam-ngo-suot-3-nam-va-cai-ket-20261225102659759.htm": {
    "lead": [],
@@ -36967,28 +37009,6 @@
     "xet"
    ],
    "url": "https://cadn.com.vn/truy-xet-bat-giu-3-doi-tuong-nguoi-trung-quoc-cuop-tai-san-bat-giu-nguoi-trai-phap-luat-tai-da-nang-post362731.html"
-  },
-  "news.google.com/rss/articles/CBMi0AFBVV95cUxNdURNT21rMm1JbjJBS21wZjlUVW9ydEk2U3JfZTRtN3cxNnlnNVAyXzJNdlFTMFNqQ0xiWndQSHlnZnFoQVFxVXoxTEI2MVVqM2lfekpqelNTd1FvQnp1TjNnOTV3U1NZSlVyQS0xS2E1dzlsR1hidEhwUzZfS2FFc0psYlQwNUJzZFY0RnJZUXowa1VBaEtmZnhDaVZlMzNmM2M2LWZzWXczbXdvM0pVOHhlZXJtRUFkX1F5a3pTU1VhZm5ZT0loRndlckJmbUpT?oc=5": {
-   "lead": [],
-   "t": 1797636920,
-   "title": [
-    "12",
-    "20",
-    "35",
-    "6",
-    "bao",
-    "giam",
-    "hai",
-    "hcm",
-    "mai",
-    "nang",
-    "nong",
-    "ret",
-    "soc",
-    "thoi",
-    "tiet"
-   ],
-   "url": "https://vietnammoi.vn/du-bao-thoi-tiet-ngay-mai-2012-ret-hai-12-do-c-da-nang-giam-soc-6-do-tp-hcm-nang-nong-35-do-20261218183929171.htm"
   },
   "news.google.com/rss/articles/CBMi0gFBVV95cUxOZ1BOQ1dyckYxQjNSUlBYVXl4NUEzYTFNbWFrYXNFX1hmc1BacFFINTFsMVpUZmxXR2puX0RqTUlEbUNIY2UxTkRtOGpLRmNOcnFfd1BMREpGTHVvVWh5Y05FRVFIUFJLYmhtOGgwdjAxUkR2NWk2dlhyb1lJWTB2X3hGaFpnX1VOZkpkVERxZ1ZWbGZkTjd4SG9pY3BubHJQdUNMWWtxUlRvX1dfOEl1MzJLYWVBOXNtNE5DUGR6cUE2WnBCUlRPZ041Y3MwM3RyUmc?oc=5": {
    "lead": [],
@@ -38182,24 +38202,6 @@
    ],
    "url": "https://taichinhdoanhnghiep.net.vn/du-lich-da-nang-truoc-co-hoi-but-pha-trong-nam-2027-d72234.html"
   },
-  "news.google.com/rss/articles/CBMioAFBVV95cUxQSWVDZVRiRjdSQjAtQnAtei1qZFhqSjk5RnJrNjc0UUVoaXpnNWh2RC1XVDFMREJQTjNPdzlkZUlkVGR4RkZBWnJzbGl4STFPZ3AxR1p0c0VuMkJYRnRVSWtwc1Y3c2I3Q1hURW5LMHlSM0hFNVRlaUljQXV5SFpLX2RkQlRsYjZaRTI0Z0xOS3RtUGNTbWpiVjA0YkxUODlD?oc=5": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "chuong",
-    "chuyen",
-    "don",
-    "dong",
-    "huan",
-    "lao",
-    "nang",
-    "quy",
-    "sinh",
-    "tang",
-    "thpt"
-   ],
-   "url": "https://tin.skydoor.net/news/da-nang/nam-sinh-thpt-chuyen-le-quy-don-da-nang-duoc-tang-huan-8490101"
-  },
   "news.google.com/rss/articles/CBMiogFBVV95cUxNUS01UjVSSDNsQVd4UHRyUGlyd0ZPMGxsZVZQeFZpMGl5aWJ2Sk5iZDhZa0lXakc1Vkk1SXp4dE5NdTdQQjFzSWF5QXh5ZlQzRU9VV1NXNzFldG5KMHQ1dzRhYU5IYlZZbnp1X1JJdmVyU1JIcDZNY1p4ZHprLWRWYXNfbmlHM3ZJenRMZUkwM043V1MtM243SUNyWVl3NHNSTGc?oc=5": {
    "lead": [],
    "t": 1798296553,
@@ -38449,24 +38451,6 @@
     "vien"
    ],
    "url": "https://nhandan.vn/anh-lung-linh-chiec-nhan-hoa-binh-khi-cong-vien-293-da-nang-len-den-post1011919.html"
-  },
-  "news.google.com/rss/articles/CBMipgFBVV95cUxPVzdSaEs3cXllMVpLaVVRY3I2dHBFN0ZyU0hrN21HbTNwc29TcUs2bUVHdnVqNjJIVmlUd2dDTnZhOHl3UmZ4NVB0Y1FPSnRmdnEyME9YTERLTUhuYmZrOVBzbllSc0NpcTdicXpCTUl1b0RkQnRNcDM4SE0zb084cVI1Zm0zbFZJVUJhb2VMVkZaVjVjeWFtT05tTjhtTjdycXc5anZR?oc=5": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "dai",
-    "hoc",
-    "hop",
-    "kinh",
-    "nang",
-    "quoc",
-    "rong",
-    "tac",
-    "tam",
-    "the",
-    "truong"
-   ],
-   "url": "https://tin.skydoor.net/news/da-nang/truong-dai-hoc-kinh-te-dh-da-nang-mo-rong-hop-tac-nang-tam-8490334"
   },
   "news.google.com/rss/articles/CBMipwFBVV95cUxPZkJyNHNZVXZHbDZLSGJscHhXTzh3cE40TTl0RnZadXA2Mi1JeFA5UXZycDRsaGNMb3dTSXhXXzNadG1MU3g4V2lRR3hZZG1yMFJNQ1hFZ1VtMUhrZ2JpWE1oQnBzOXhCOGJEb2hRQXA0dEVESVpTTnVEMTdacDBZVnVERUZteG1QT1M5N3owNktxRWhObkt6ZWRqUHNhTU5ScXBCN1NHYw?oc=5": {
    "lead": [],
@@ -39456,6 +39440,25 @@
     "vuot"
    ],
    "url": "https://doanhnghiepkinhtexanh.vn/da-nang-xa-tra-lienhieu-chi-tieu-kinh-te-xa-hoi-vuot-ke-hoach-tao-da-buoc-sang-nam-2027-a57735.html"
+  },
+  "news.google.com/rss/articles/CBMizAFBVV95cUxQRGQtOWcxN19ic1hvb3drZENhUEVHaG9oai1NNGtWejhCWmpZV1owMjBoWlhYb1BuX3o5SzRTQmdmeHVIZ1hGRmdKV0V6cTVRME5zeS1MMjh1dnBhTDNEYjgyZHZ4S082YktwdURhMlhUVzhsRm0wZ0hkQU00NkFfOV9yeGhXcFF4U2hjdVJ2ck05LS1zU2dhSHpjS2R2ZnVlWWdCQ293cWFaTy12NE01TVp5Z3Z1cUhVTWFicV9aSlhIdDhlS3NaRmhvMkU?oc=5": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "cuoi",
+    "khat",
+    "kien",
+    "lai",
+    "nang",
+    "nien",
+    "tam",
+    "tao",
+    "thap",
+    "tuong",
+    "vong",
+    "vuon"
+   ],
+   "url": "https://cadn.com.vn/da-nang-ba-thap-nien-kien-tao-va-khat-vong-vuon-xa-ky-cuoi-khat-vong-vuon-tam-kien-tao-tuong-lai-post363420.html"
   },
   "nguoi-viet.com/tin-chinh/da-nang-4-ong-trung-quoc-cuop-giat-10000-cua-dong-huong": {
    "lead": [
@@ -40896,6 +40899,25 @@
    ],
    "url": "https://thanhnien.vn/75-nam-an-ninh-dieu-tra-ban-linh-thep-thuong-ton-phap-luat-va-kien-tao-phat-trien-185261229170815601.htm"
   },
+  "thanhnien.vn/8-benh-vien-o-ca-mau-no-gan-186-ti-7-noi-thieu-nguon-de-thanh-toan-185270101172320697.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "186",
+    "7",
+    "8",
+    "benh",
+    "gan",
+    "mau",
+    "nguon",
+    "noi",
+    "thanh",
+    "thieu",
+    "toan",
+    "vien"
+   ],
+   "url": "https://thanhnien.vn/8-benh-vien-o-ca-mau-no-gan-186-ti-7-noi-thieu-nguon-de-thanh-toan-185270101172320697.htm"
+  },
   "thanhnien.vn/80000-vo-bao-3200-cay-luong-dung-hang-da-don-noel-o-nha-tho-noi-tieng-ninh-binh-185261219161930742.htm": {
    "lead": [],
    "t": 1797691430,
@@ -41611,6 +41633,26 @@
    ],
    "url": "https://thanhnien.vn/bac-si-oi-noi-soi-tieu-hoa-hien-dai-phat-hien-som-can-thiep-kip-thoi-185261220120340499.htm"
   },
+  "thanhnien.vn/bac-si-oi-ung-thu-da-day-tre-hoa-doi-tuong-nao-co-nguy-co-mac-benh-cao-185270101154008465.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "bac",
+    "benh",
+    "cao",
+    "day",
+    "doi",
+    "hoa",
+    "mac",
+    "nao",
+    "nguy",
+    "thu",
+    "tre",
+    "tuong",
+    "ung"
+   ],
+   "url": "https://thanhnien.vn/bac-si-oi-ung-thu-da-day-tre-hoa-doi-tuong-nao-co-nguy-co-mac-benh-cao-185270101154008465.htm"
+  },
   "thanhnien.vn/bai-bo-co-che-tai-chinh-dac-thu-cua-thue-hai-quan-265-ti-con-lai-xu-ly-the-nao-185261221215632954.htm": {
    "lead": [],
    "t": 1797933561,
@@ -41909,31 +41951,6 @@
     "xep"
    ],
    "url": "https://thanhnien.vn/bang-xep-hang-v-league-moi-nhat-slna-len-top-4-clb-tpdong-nai-chua-thoat-day-nhung-185261220175410623.htm"
-  },
-  "thanhnien.vn/bang-xep-hang-v-league-moi-nhat-the-cong-viettel-vung-top-2-tu-duoi-len-hagl-chua-het-nguy-nan-185261218210727659.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "2",
-    "bang",
-    "chua",
-    "cong",
-    "hagl",
-    "hang",
-    "het",
-    "league",
-    "len",
-    "moi",
-    "nan",
-    "nguy",
-    "nhat",
-    "the",
-    "top",
-    "viettel",
-    "vung",
-    "xep"
-   ],
-   "url": "https://thanhnien.vn/bang-xep-hang-v-league-moi-nhat-the-cong-viettel-vung-top-2-tu-duoi-len-hagl-chua-het-nguy-nan-185261218210727659.htm"
   },
   "thanhnien.vn/bang-xep-hang-v-league-moi-nhat-tpdong-nai-day-the-cong-viettel-xuong-day-vuc-hagl-bot-nguy-nan-185261226211013477.htm": {
    "lead": [],
@@ -42976,23 +42993,6 @@
     "xam"
    ],
    "url": "https://thanhnien.vn/bien-xam-thuc-lam-vo-ke-mem-o-hue-185261222181207972.htm"
-  },
-  "thanhnien.vn/billiards-co-thu-viet-nam-bung-no-se-ri-khong-lo-xanh-dung-buoc-day-bat-ngo-185261218222414316.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "bat",
-    "billiards",
-    "bung",
-    "buoc",
-    "day",
-    "dung",
-    "ngo",
-    "thu",
-    "viet",
-    "xanh"
-   ],
-   "url": "https://thanhnien.vn/billiards-co-thu-viet-nam-bung-no-se-ri-khong-lo-xanh-dung-buoc-day-bat-ngo-185261218222414316.htm"
   },
   "thanhnien.vn/billiards-cu-nguoc-dong-ngoan-muc-cua-tran-quyet-chien-185261228233858961.htm": {
    "lead": [],
@@ -44123,6 +44123,25 @@
    ],
    "url": "https://thanhnien.vn/cay-xanh-nghieng-nhanh-ra-duong-gay-nguy-hiem-185261222180138701.htm"
   },
+  "thanhnien.vn/cha-tu-nhat-ban-tro-ve-con-gai-9-tuoi-van-nhan-ra-du-chua-thay-mat-185261229135631341.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "9",
+    "ban",
+    "cha",
+    "chua",
+    "gai",
+    "mat",
+    "nhan",
+    "nhat",
+    "thay",
+    "tro",
+    "tuoi",
+    "van"
+   ],
+   "url": "https://thanhnien.vn/cha-tu-nhat-ban-tro-ve-con-gai-9-tuoi-van-nhan-ra-du-chua-thay-mat-185261229135631341.htm"
+  },
   "thanhnien.vn/cham-da-dau-mun-can-tet-3-buoc-don-gian-khong-nen-tri-hoan-185261220123924783.htm": {
    "lead": [],
    "t": 1797746438,
@@ -44872,19 +44891,6 @@
    ],
    "url": "https://thanhnien.vn/cho-muon-cau-thu-la-mot-nghe-thuat-18526123017382395.htm"
   },
-  "thanhnien.vn/cho-ong-ta-thu-phu-cho-bac-o-sai-gon-185261218220803464.htm": {
-   "lead": [],
-   "t": 1797636920,
-   "title": [
-    "bac",
-    "gon",
-    "ong",
-    "phu",
-    "sai",
-    "thu"
-   ],
-   "url": "https://thanhnien.vn/cho-ong-ta-thu-phu-cho-bac-o-sai-gon-185261218220803464.htm"
-  },
   "thanhnien.vn/cho-tet-0-dong-o-khanh-hoa-moi-ho-nhan-16-trieu-dong-tha-ho-chon-qua-185261223114809811.htm": {
    "lead": [],
    "t": 1798019195,
@@ -44937,6 +44943,31 @@
    ],
    "url": "https://thanhnien.vn/choang-ngop-5-hang-da-khong-lo-va-ong-gia-noel-cao-115-met-tai-nha-tho-xuan-duc-18526122015583106.htm"
   },
+  "thanhnien.vn/choang-ngop-chau-buoi-dien-dai-7-met-nang-15-tan-gia-888-trieu-don-tet-o-hung-yen-185270101205626896.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "15",
+    "7",
+    "888",
+    "buoi",
+    "chau",
+    "choang",
+    "dai",
+    "dien",
+    "don",
+    "gia",
+    "hung",
+    "met",
+    "nang",
+    "ngop",
+    "tan",
+    "tet",
+    "trieu",
+    "yen"
+   ],
+   "url": "https://thanhnien.vn/choang-ngop-chau-buoi-dien-dai-7-met-nang-15-tan-gia-888-trieu-don-tet-o-hung-yen-185270101205626896.htm"
+  },
   "thanhnien.vn/chon-chong-phai-cao-1m73-luong-tren-20-trieu-dong-la-ken-chon-treo-cao-185261222141341547.htm": {
    "lead": [],
    "t": 1798079059,
@@ -44954,21 +44985,6 @@
     "trieu"
    ],
    "url": "https://thanhnien.vn/chon-chong-phai-cao-1m73-luong-tren-20-trieu-dong-la-ken-chon-treo-cao-185261222141341547.htm"
-  },
-  "thanhnien.vn/chon-nguoi-dung-dau-dh-dung-de-chiec-ao-dong-phuc-can-buoc-nguoi-tai-185261218221524418.htm": {
-   "lead": [],
-   "t": 1797636920,
-   "title": [
-    "buoc",
-    "can",
-    "chiec",
-    "chon",
-    "dau",
-    "dong",
-    "dung",
-    "phuc"
-   ],
-   "url": "https://thanhnien.vn/chon-nguoi-dung-dau-dh-dung-de-chiec-ao-dong-phuc-can-buoc-nguoi-tai-185261218221524418.htm"
   },
   "thanhnien.vn/chong-lao-hoa-2027-xu-huong-retinol-thuan-goc-thuc-vat-50-len-ngoi-185261227141530863.htm": {
    "lead": [],
@@ -45411,28 +45427,6 @@
     "xuong"
    ],
    "url": "https://thanhnien.vn/chung-cu-o-can-tho-xuong-cap-nhung-ke-hoach-sua-vuong-mac-suot-5-nam-185261221182635409.htm"
-  },
-  "thanhnien.vn/chung-ket-nguoc-bat-phan-thang-bai-the-cong-viettel-va-hagl-niu-nhau-chim-day-bang-185261218210931931.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "bai",
-    "bang",
-    "bat",
-    "chim",
-    "chung",
-    "cong",
-    "day",
-    "hagl",
-    "ket",
-    "nguoc",
-    "nhau",
-    "niu",
-    "phan",
-    "the",
-    "viettel"
-   ],
-   "url": "https://thanhnien.vn/chung-ket-nguoc-bat-phan-thang-bai-the-cong-viettel-va-hagl-niu-nhau-chim-day-bang-185261218210931931.htm"
   },
   "thanhnien.vn/chuoi-su-kien-hap-dan-dip-giang-sinh-sap-dien-ra-tai-aqua-city-185261221205545114.htm": {
    "lead": [],
@@ -45878,17 +45872,6 @@
    ],
    "url": "https://thanhnien.vn/co-nen-dung-san-pham-boi-bo-gan-than-bac-si-giai-dap-185261216204236949.htm"
   },
-  "thanhnien.vn/co-nen-giam-toc-do-xe-khach-tren-cao-toc-185261218172206024.htm": {
-   "lead": [],
-   "t": 1797636920,
-   "title": [
-    "cao",
-    "giam",
-    "khach",
-    "toc"
-   ],
-   "url": "https://thanhnien.vn/co-nen-giam-toc-do-xe-khach-tren-cao-toc-185261218172206024.htm"
-  },
   "thanhnien.vn/co-nen-luu-video-camera-an-ninh-truc-tiep-vao-the-nho-o-cung-185261229235414167.htm": {
    "lead": [],
    "t": 1798602081,
@@ -45974,6 +45957,21 @@
     "tien"
    ],
    "url": "https://thanhnien.vn/con-dao-don-nhung-vi-khach-dau-tien-cua-nam-2027-185270101143722665.htm"
+  },
+  "thanhnien.vn/con-duong-rac-o-hung-yen-cu-don-het-lai-day-185270101081619115.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "day",
+    "don",
+    "duong",
+    "het",
+    "hung",
+    "lai",
+    "rac",
+    "yen"
+   ],
+   "url": "https://thanhnien.vn/con-duong-rac-o-hung-yen-cu-don-het-lai-day-185270101081619115.htm"
   },
   "thanhnien.vn/con-trai-ong-trump-khong-ung-ho-danh-iran-ly-giai-that-bai-cua-dang-cong-hoa-185261228072054246.htm": {
    "lead": [],
@@ -47097,23 +47095,6 @@
    ],
    "url": "https://thanhnien.vn/cuu-ke-toan-quy-bao-ve-moi-truong-tham-o-hon-54-ti-dong-de-danh-bac-185261230195956439.htm"
   },
-  "thanhnien.vn/cuu-nguoi-dan-ong-suy-kiet-sau-khi-bi-cat-phan-lon-ruot-non-185261217204849294.htm": {
-   "lead": [],
-   "t": 1797636920,
-   "title": [
-    "cat",
-    "cuu",
-    "dan",
-    "kiet",
-    "lon",
-    "non",
-    "ong",
-    "phan",
-    "ruot",
-    "suy"
-   ],
-   "url": "https://thanhnien.vn/cuu-nguoi-dan-ong-suy-kiet-sau-khi-bi-cat-phan-lon-ruot-non-185261217204849294.htm"
-  },
   "thanhnien.vn/cuu-thu-tuong-bangladesh-an-dinh-ngay-ve-nuoc-bat-chap-an-tu-hinh-185261224075836284.htm": {
    "lead": [],
    "t": 1798079059,
@@ -47727,6 +47708,25 @@
     "tuong"
    ],
    "url": "https://thanhnien.vn/dan-sao-hollywood-tuong-nho-huyen-thoai-clint-eastwood-18526122312594458.htm"
+  },
+  "thanhnien.vn/dan-soc-o-cong-vien-tao-dan-chuyen-canh-lay-thuc-an-du-khach-thich-thu-185261231200834365.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "canh",
+    "chuyen",
+    "cong",
+    "dan",
+    "khach",
+    "lay",
+    "soc",
+    "tao",
+    "thich",
+    "thu",
+    "thuc",
+    "vien"
+   ],
+   "url": "https://thanhnien.vn/dan-soc-o-cong-vien-tao-dan-chuyen-canh-lay-thuc-an-du-khach-thich-thu-185261231200834365.htm"
   },
   "thanhnien.vn/dang-bo-mat-tran-to-quoc-cac-doan-the-tphcm-co-ten-moi-185261224150914309.htm": {
    "lead": [],
@@ -48424,6 +48424,22 @@
     "sat"
    ],
    "url": "https://thanhnien.vn/di-lam-giay-to-gap-nu-canh-sat-robot-ai-biet-noi-luong-0-dong-185261224161007602.htm"
+  },
+  "thanhnien.vn/di-tat-co-xuong-khop-o-tre-vi-sao-can-theo-doi-ca-sau-phau-thuat-185261225172858472.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "can",
+    "doi",
+    "khop",
+    "phau",
+    "sao",
+    "tat",
+    "thuat",
+    "tre",
+    "xuong"
+   ],
+   "url": "https://thanhnien.vn/di-tat-co-xuong-khop-o-tre-vi-sao-can-theo-doi-ca-sau-phau-thuat-185261225172858472.htm"
   },
   "thanhnien.vn/di-vat-dai-22-cm-mac-ket-trong-truc-trang-nguoi-dan-ong-31-tuoi-nhap-vien-18526122011031036.htm": {
    "lead": [],
@@ -50993,21 +51009,6 @@
    ],
    "url": "https://thanhnien.vn/giac-mo-truyen-ngan-cua-che-diem-tram-185261226204729482.htm"
   },
-  "thanhnien.vn/giai-bai-toan-lech-pha-cung-cau-lao-dong-185261218191511025.htm": {
-   "lead": [],
-   "t": 1797636920,
-   "title": [
-    "bai",
-    "cau",
-    "dong",
-    "giai",
-    "lao",
-    "lech",
-    "pha",
-    "toan"
-   ],
-   "url": "https://thanhnien.vn/giai-bai-toan-lech-pha-cung-cau-lao-dong-185261218191511025.htm"
-  },
   "thanhnien.vn/giai-bong-da-lua-tuoi-16-quoc-gia-cong-an-nhan-dan-thang-dam-hagl-co-diem-dau-tien-185261223221020053.htm": {
    "lead": [],
    "t": 1798045761,
@@ -51186,18 +51187,6 @@
     "viet"
    ],
    "url": "https://thanhnien.vn/giai-thuong-sao-vang-dat-viet-2026-menas-nhan-danh-hieu-top-100-thuong-hieu-tieu-bieu-viet-nam-185261230211618234.htm"
-  },
-  "thanhnien.vn/giam-ap-luc-chi-tieu-cuoi-nam-185261218225832712.htm": {
-   "lead": [],
-   "t": 1797636920,
-   "title": [
-    "chi",
-    "cuoi",
-    "giam",
-    "luc",
-    "tieu"
-   ],
-   "url": "https://thanhnien.vn/giam-ap-luc-chi-tieu-cuoi-nam-185261218225832712.htm"
   },
   "thanhnien.vn/giam-doc-ai-microsoft-du-bao-nam-2027-co-ai-tu-chu-tai-chinh-tham-hoa-lon-185261231111252018.htm": {
    "lead": [],
@@ -51860,22 +51849,6 @@
    ],
    "url": "https://thanhnien.vn/ha-tang-thong-tin-va-he-thong-5g-6g-cho-duong-sat-toc-do-cao-185261226211308354.htm"
   },
-  "thanhnien.vn/haaland-vozinha-va-nhung-nguoi-hung-dac-biet-cua-bong-da-the-gioi-nam-2026-185261217124437185.htm": {
-   "lead": [],
-   "t": 1797636920,
-   "title": [
-    "2026",
-    "biet",
-    "bong",
-    "dac",
-    "gioi",
-    "haaland",
-    "hung",
-    "the",
-    "vozinha"
-   ],
-   "url": "https://thanhnien.vn/haaland-vozinha-va-nhung-nguoi-hung-dac-biet-cua-bong-da-the-gioi-nam-2026-185261217124437185.htm"
-  },
   "thanhnien.vn/hai-chien-dau-co-f-16-va-cham-tai-my-185261230092425722.htm": {
    "lead": [],
    "t": 1798602081,
@@ -52262,22 +52235,6 @@
    ],
    "url": "https://thanhnien.vn/he-lo-lich-thi-dau-vong-loai-world-cup-2030-co-doi-tuyen-viet-nam-mat-do-day-den-chong-mat-185261219085759779.htm"
   },
-  "thanhnien.vn/he-lo-loi-ich-kinh-te-bat-ngo-cua-vac-xin-covid-19-185261217134504253.htm": {
-   "lead": [],
-   "t": 1797636920,
-   "title": [
-    "19",
-    "bat",
-    "covid",
-    "ich",
-    "kinh",
-    "loi",
-    "ngo",
-    "vac",
-    "xin"
-   ],
-   "url": "https://thanhnien.vn/he-lo-loi-ich-kinh-te-bat-ngo-cua-vac-xin-covid-19-185261217134504253.htm"
-  },
   "thanhnien.vn/he-lo-the-thuc-vong-loai-world-cup-2030-doi-tuyen-viet-nam-co-co-hoi-lon-185261225082459615.htm": {
    "lead": [],
    "t": 1798163677,
@@ -52484,28 +52441,6 @@
     "van"
    ],
    "url": "https://thanhnien.vn/highlight-clb-tpdong-nai-1-1-slna-van-binh-cuu-thua-ngoan-muc-chu-nha-van-chim-day-bang-185261220212948027.htm"
-  },
-  "thanhnien.vn/highlight-the-cong-viettel-1-1-hagl-bat-phan-thang-bai-nong-bong-cuoc-dua-tru-hang-185261218214224194.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "1",
-    "bai",
-    "bat",
-    "bong",
-    "cong",
-    "cuoc",
-    "dua",
-    "hagl",
-    "hang",
-    "highlight",
-    "nong",
-    "phan",
-    "the",
-    "tru",
-    "viettel"
-   ],
-   "url": "https://thanhnien.vn/highlight-the-cong-viettel-1-1-hagl-bat-phan-thang-bai-nong-bong-cuoc-dua-tru-hang-185261218214224194.htm"
   },
   "thanhnien.vn/hlv-kim-sang-sik-chia-suc-the-nao-khi-sea-games-va-vong-loai-world-cup-noi-tiep-nhau-185261222082508792.htm": {
    "lead": [],
@@ -52757,22 +52692,6 @@
    ],
    "url": "https://thanhnien.vn/hoa-hau-dien-anh-1991-huong-giang-gio-ra-sao-1852612282128189.htm"
   },
-  "thanhnien.vn/hoa-kieng-tet-phap-phong-vi-thoi-tiet-bat-thuong-185261218180120881.htm": {
-   "lead": [],
-   "t": 1797636920,
-   "title": [
-    "bat",
-    "hoa",
-    "kieng",
-    "phap",
-    "phong",
-    "tet",
-    "thoi",
-    "thuong",
-    "tiet"
-   ],
-   "url": "https://thanhnien.vn/hoa-kieng-tet-phap-phong-vi-thoi-tiet-bat-thuong-185261218180120881.htm"
-  },
   "thanhnien.vn/hoa-minzy-va-loat-my-nhan-viet-vao-top-100-guong-mat-dep-nhat-the-gioi-185261228134013373.htm": {
    "lead": [],
    "t": 1798444559,
@@ -52809,23 +52728,6 @@
     "quen"
    ],
    "url": "https://thanhnien.vn/hoang-phi-ky-uc-ve-thang-cuoi-va-bai-hoc-kho-quen-tu-co-nghe-si-le-binh-185261223120532628.htm"
-  },
-  "thanhnien.vn/hoc-lich-su-de-biet-minh-can-lam-gi-cho-dat-nuoc-hom-nay-va-mai-sau-185261218204730316.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "biet",
-    "can",
-    "dat",
-    "hoc",
-    "hom",
-    "lam",
-    "lich",
-    "mai",
-    "minh",
-    "nuoc"
-   ],
-   "url": "https://thanhnien.vn/hoc-lich-su-de-biet-minh-can-lam-gi-cho-dat-nuoc-hom-nay-va-mai-sau-185261218204730316.htm"
   },
   "thanhnien.vn/hoc-sinh-vung-giap-ranh-da-nang-quang-ngai-duoc-xay-tang-truong-moi-185261225150740062.htm": {
    "lead": [
@@ -53461,21 +53363,6 @@
    ],
    "url": "https://thanhnien.vn/ke-ten-mon-do-khong-tang-gia-trong-vong-10-nam-185261223134707881.htm"
   },
-  "thanhnien.vn/kenh-dao-panama-mang-lai-doanh-thu-ky-luc-185261218220424014.htm": {
-   "lead": [],
-   "t": 1797636920,
-   "title": [
-    "dao",
-    "doanh",
-    "kenh",
-    "lai",
-    "luc",
-    "mang",
-    "panama",
-    "thu"
-   ],
-   "url": "https://thanhnien.vn/kenh-dao-panama-mang-lai-doanh-thu-ky-luc-185261218220424014.htm"
-  },
   "thanhnien.vn/ket-qua-xo-so-kien-thiet-hau-giang-ngay-19122026-185261219174953103.htm": {
    "lead": [],
    "t": 1797691430,
@@ -53507,30 +53394,6 @@
     "thiet"
    ],
    "url": "https://thanhnien.vn/ket-qua-xo-so-kien-thiet-hau-giang-ngay-26122026-185261226170234183.htm"
-  },
-  "thanhnien.vn/ket-qua-xo-so-vietlott-mega-6-45-toi-1812-giai-doc-dac-cong-don-153-ti-dong-185261218193303452.htm": {
-   "lead": [],
-   "t": 1797636920,
-   "title": [
-    "12",
-    "15",
-    "18",
-    "3",
-    "45",
-    "6",
-    "cong",
-    "dac",
-    "doc",
-    "don",
-    "dong",
-    "giai",
-    "ket",
-    "mega",
-    "qua",
-    "toi",
-    "vietlott"
-   ],
-   "url": "https://thanhnien.vn/ket-qua-xo-so-vietlott-mega-6-45-toi-1812-giai-doc-dac-cong-don-153-ti-dong-185261218193303452.htm"
   },
   "thanhnien.vn/ket-qua-xo-so-vietlott-mega-6-45-toi-2012-giai-doc-dac-cong-don-171-ti-dong-185261220190316833.htm": {
    "lead": [],
@@ -53872,21 +53735,6 @@
     "vck"
    ],
    "url": "https://thanhnien.vn/khai-mac-vck-giai-vo-dich-lua-tuoi-16-quoc-gia-truong-tuoi-cup-2026-185261220173301138.htm"
-  },
-  "thanhnien.vn/khai-tru-dang-nguyen-thu-truong-bo-y-te-nguyen-tri-thuc-185261218215050392.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "dang",
-    "khai",
-    "nguyen",
-    "thu",
-    "thuc",
-    "tri",
-    "tru",
-    "truong"
-   ],
-   "url": "https://thanhnien.vn/khai-tru-dang-nguyen-thu-truong-bo-y-te-nguyen-tri-thuc-185261218215050392.htm"
   },
   "thanhnien.vn/kham-benh-phat-thuoc-trao-qua-cho-gia-dinh-chinh-sach-185261219171230551.htm": {
    "lead": [],
@@ -54273,6 +54121,26 @@
     "tim"
    ],
    "url": "https://thanhnien.vn/khong-bo-sot-mot-tac-dat-tim-thay-hang-chuc-hai-cot-liet-si-o-quang-ngai-185261222082408893.htm"
+  },
+  "thanhnien.vn/khong-can-may-euv-trung-quoc-thu-nghiem-cong-nghe-che-tao-chip-4-nm-185270101212714311.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "4",
+    "can",
+    "che",
+    "chip",
+    "cong",
+    "euv",
+    "may",
+    "nghe",
+    "nghiem",
+    "quoc",
+    "tao",
+    "thu",
+    "trung"
+   ],
+   "url": "https://thanhnien.vn/khong-can-may-euv-trung-quoc-thu-nghiem-cong-nghe-che-tao-chip-4-nm-185270101212714311.htm"
   },
   "thanhnien.vn/khong-chi-co-phieu-tai-khoan-chung-khoan-shinhan-con-dau-tu-duoc-nhung-gi-185261222150330831.htm": {
    "lead": [],
@@ -55036,21 +54904,6 @@
    ],
    "url": "https://thanhnien.vn/le-ky-yen-tai-dinh-than-hon-200-nam-tuoi-o-tphcm-nguoi-dan-lap-huong-an-truoc-nha-185261223161420902.htm"
   },
-  "thanhnien.vn/le-thiet-hung-nguoi-mang-quan-ham-tuong-dau-tien-185261218220130373.htm": {
-   "lead": [],
-   "t": 1797636920,
-   "title": [
-    "dau",
-    "ham",
-    "hung",
-    "mang",
-    "quan",
-    "thiet",
-    "tien",
-    "tuong"
-   ],
-   "url": "https://thanhnien.vn/le-thiet-hung-nguoi-mang-quan-ham-tuong-dau-tien-185261218220130373.htm"
-  },
   "thanhnien.vn/le-xuan-nghi-trinh-dien-bung-no-tai-le-cong-bo-tnsv-thaco-cup-2027-185261223172825632.htm": {
    "lead": [],
    "t": 1798045761,
@@ -55106,22 +54959,6 @@
     "ukraine"
    ],
    "url": "https://thanhnien.vn/lenh-ngung-ban-nga-ukraine-co-hieu-luc-tong-thong-trump-gui-thong-diep-185261224080138963.htm"
-  },
-  "thanhnien.vn/lich-am-hom-nay-1912-ngay-dinh-mao-thang-canh-ty-nam-binh-ngo-185261218084003419.htm": {
-   "lead": [],
-   "t": 1797636920,
-   "title": [
-    "12",
-    "19",
-    "binh",
-    "canh",
-    "dinh",
-    "hom",
-    "lich",
-    "mao",
-    "ngo"
-   ],
-   "url": "https://thanhnien.vn/lich-am-hom-nay-1912-ngay-dinh-mao-thang-canh-ty-nam-binh-ngo-185261218084003419.htm"
   },
   "thanhnien.vn/lich-am-hom-nay-20122026-ngay-mau-thin-thang-canh-ty-nam-binh-ngo-185261219082829839.htm": {
    "lead": [],
@@ -55675,24 +55512,6 @@
    ],
    "url": "https://thanhnien.vn/luat-su-nguyen-huu-tho-nhieu-de-xuat-di-truoc-thoi-gian-185260926143432993.htm"
   },
-  "thanhnien.vn/luat-su-nguyen-huu-tho-trong-tam-lam-luat-cho-tot-giam-sat-cho-thuc-chat-185260926110519596.htm": {
-   "lead": [],
-   "t": 1797636920,
-   "title": [
-    "chat",
-    "giam",
-    "huu",
-    "lam",
-    "luat",
-    "nguyen",
-    "sat",
-    "tam",
-    "tho",
-    "thuc",
-    "tot"
-   ],
-   "url": "https://thanhnien.vn/luat-su-nguyen-huu-tho-trong-tam-lam-luat-cho-tot-giam-sat-cho-thuc-chat-185260926110519596.htm"
-  },
   "thanhnien.vn/luat-su-nguyen-huu-tho-va-quan-diem-quan-he-bang-co-che-khong-bang-hao-tam-185260926112211482.htm": {
    "lead": [],
    "t": 1797727657,
@@ -55957,23 +55776,6 @@
     "xuong"
    ],
    "url": "https://thanhnien.vn/mau-son-xuong-0-do-c-hang-tram-nguoi-vuot-ret-len-nui-san-bang-185261220201607505.htm"
-  },
-  "thanhnien.vn/may-man-bong-da-viet-nam-van-con-nhieu-nguoi-thay-nhu-hlv-van-sy-son-185261218172532513.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "bong",
-    "hlv",
-    "hon",
-    "man",
-    "may",
-    "ran",
-    "son",
-    "thay",
-    "van",
-    "viet"
-   ],
-   "url": "https://thanhnien.vn/may-man-bong-da-viet-nam-van-con-nhieu-nguoi-thay-nhu-hlv-van-sy-son-185261218172532513.htm"
   },
   "thanhnien.vn/may-nhiet-doi-dang-bien-doi-185270101152946514.htm": {
    "lead": [],
@@ -56713,22 +56515,6 @@
    ],
    "url": "https://thanhnien.vn/mu-thang-tran-thu-2-lien-tiep-dung-ngay-sinh-nhat-sir-ferguson-hlv-pochettino-noi-dieu-bat-ngo-185261231052031096.htm"
   },
-  "thanhnien.vn/mua-ban-xe-cu-chua-sang-ten-nguoi-mua-hay-nguoi-ban-bi-phat-5-trieu-dong-185261218175238603.htm": {
-   "lead": [],
-   "t": 1797636920,
-   "title": [
-    "5",
-    "ban",
-    "chua",
-    "dong",
-    "mua",
-    "phat",
-    "sang",
-    "ten",
-    "trieu"
-   ],
-   "url": "https://thanhnien.vn/mua-ban-xe-cu-chua-sang-ten-nguoi-mua-hay-nguoi-ban-bi-phat-5-trieu-dong-185261218175238603.htm"
-  },
   "thanhnien.vn/mua-lanh-them-nhieu-lua-chon-voi-nhung-thiet-ke-ao-len-sanh-dieu-185261222183251247.htm": {
    "lead": [],
    "t": 1798019195,
@@ -57203,20 +56989,6 @@
    ],
    "url": "https://thanhnien.vn/nga-tuyen-bo-co-bang-chung-chau-au-chuan-bi-cho-xung-dot-quan-su-nam-2030-18526122216390969.htm"
   },
-  "thanhnien.vn/nga-tuyen-bo-mo-rong-lenh-ngung-ban-ra-bien-den-185261218223601589.htm": {
-   "lead": [],
-   "t": 1797636920,
-   "title": [
-    "ban",
-    "bien",
-    "lenh",
-    "nga",
-    "ngung",
-    "rong",
-    "tuyen"
-   ],
-   "url": "https://thanhnien.vn/nga-tuyen-bo-mo-rong-lenh-ngung-ban-ra-bien-den-185261218223601589.htm"
-  },
   "thanhnien.vn/nga-ukraine-ket-thuc-dot-ngung-ban-dip-giang-sinh-18526122622233077.htm": {
    "lead": [],
    "t": 1798325872,
@@ -57384,6 +57156,23 @@
     "vong"
    ],
    "url": "https://thanhnien.vn/ngay-dau-nam-2027-mot-vong-pho-thi-muon-kieu-don-nam-moi-o-tphcm-185270101140512628.htm"
+  },
+  "thanhnien.vn/ngay-thuong-xe-noi-dai-sang-dau-nam-2027-nhieu-tuyen-duong-tphcm-ra-sao-185270101162246977.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "2027",
+    "dai",
+    "dau",
+    "duong",
+    "hcm",
+    "noi",
+    "sang",
+    "sao",
+    "thuong",
+    "tuyen"
+   ],
+   "url": "https://thanhnien.vn/ngay-thuong-xe-noi-dai-sang-dau-nam-2027-nhieu-tuyen-duong-tphcm-ra-sao-185270101162246977.htm"
   },
   "thanhnien.vn/nghe-an-nhieu-sai-pham-tai-du-an-cong-vien-trung-tam-185261224190204543.htm": {
    "lead": [],
@@ -57640,38 +57429,6 @@
     "van"
    ],
    "url": "https://thanhnien.vn/ngu-du-8-tieng-van-chua-chac-ngu-ngon-6-dau-hieu-can-biet-18526122118234346.htm"
-  },
-  "thanhnien.vn/nguoi-ban-dao-ep-mua-3-ve-e-khach-tphcm-trung-6-ti-xo-so-mien-nam-185261218115249276.htm": {
-   "lead": [],
-   "t": 1797636920,
-   "title": [
-    "3",
-    "6",
-    "ban",
-    "dao",
-    "hcm",
-    "khach",
-    "mien",
-    "mua",
-    "trung"
-   ],
-   "url": "https://thanhnien.vn/nguoi-ban-dao-ep-mua-3-ve-e-khach-tphcm-trung-6-ti-xo-so-mien-nam-185261218115249276.htm"
-  },
-  "thanhnien.vn/nguoi-ban-ve-so-xe-om-o-tphcm-tham-gia-nghiep-doan-mong-moi-gi-nhat-185261218142329114.htm": {
-   "lead": [],
-   "t": 1797636920,
-   "title": [
-    "ban",
-    "doan",
-    "gia",
-    "hcm",
-    "moi",
-    "mong",
-    "nghiep",
-    "nhat",
-    "tham"
-   ],
-   "url": "https://thanhnien.vn/nguoi-ban-ve-so-xe-om-o-tphcm-tham-gia-nghiep-doan-mong-moi-gi-nhat-185261218142329114.htm"
   },
   "thanhnien.vn/nguoi-bi-benh-than-co-nen-su-dung-mat-ong-khong-185261221095033159.htm": {
    "lead": [],
@@ -58186,6 +57943,22 @@
    ],
    "url": "https://thanhnien.vn/nguyen-van-dai-cam-ket-khong-tai-dien-viec-phat-tan-thong-tin-sai-su-that-ve-vingroup-185261219174119363.htm"
   },
+  "thanhnien.vn/nha-co-hon-200-nam-tuoi-ben-dong-o-lau-nhung-an-y-trong-kien-truc-185261229150526171.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "200",
+    "ben",
+    "dong",
+    "hon",
+    "kien",
+    "lau",
+    "nha",
+    "truc",
+    "tuoi"
+   ],
+   "url": "https://thanhnien.vn/nha-co-hon-200-nam-tuoi-ben-dong-o-lau-nhung-an-y-trong-kien-truc-185261229150526171.htm"
+  },
   "thanhnien.vn/nha-co-tram-tuoi-cua-quan-tri-huyen-o-tphcm-bi-thao-do-chuyen-gi-phia-sau-185261230224642668.htm": {
    "lead": [],
    "t": 1798675687,
@@ -58257,26 +58030,6 @@
     "viet"
    ],
    "url": "https://thanhnien.vn/nha-moi-cua-doi-tuyen-viet-nam-trong-nam-2027-sieu-san-pvf-60000-cho-co-gi-doc-la-185261230200412148.htm"
-  },
-  "thanhnien.vn/nha-thiet-ke-si-hoang-tran-tro-ve-bai-toan-dau-tu-phat-trien-van-hoa-viet-18526121821232965.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "bai",
-    "dau",
-    "hoa",
-    "hoang",
-    "nha",
-    "phat",
-    "thiet",
-    "toan",
-    "tran",
-    "trien",
-    "tro",
-    "van",
-    "viet"
-   ],
-   "url": "https://thanhnien.vn/nha-thiet-ke-si-hoang-tran-tro-ve-bai-toan-dau-tu-phat-trien-van-hoa-viet-18526121821232965.htm"
   },
   "thanhnien.vn/nha-tho-co-8-mai-ven-quoc-lo-20-kien-truc-toi-gian-nhung-doc-la-185261222204632403.htm": {
    "lead": [],
@@ -59106,25 +58859,6 @@
     "phu"
    ],
    "url": "https://thanhnien.vn/ninh-binh-phat-4-phu-huynh-giao-xe-cho-con-chua-du-dieu-kien-dieu-khien-18526122618311796.htm"
-  },
-  "thanhnien.vn/ninh-binh-xu-ly-hon-300-thanh-thieu-nien-tu-tap-lang-lach-danh-vong-185261218213218314.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "300",
-    "binh",
-    "danh",
-    "hon",
-    "lach",
-    "lang",
-    "nien",
-    "ninh",
-    "tap",
-    "thanh",
-    "thieu",
-    "vong"
-   ],
-   "url": "https://thanhnien.vn/ninh-binh-xu-ly-hon-300-thanh-thieu-nien-tu-tap-lang-lach-danh-vong-185261218213218314.htm"
   },
   "thanhnien.vn/no-luc-ha-nhiet-xung-dot-sudan-truoc-nguy-co-lan-rong-185261229221157239.htm": {
    "lead": [],
@@ -60481,27 +60215,6 @@
    ],
    "url": "https://thanhnien.vn/phuong-trung-tam-o-tphcm-thu-ngan-sach-hon-4100-ti-dong-185261223151624468.htm"
   },
-  "thanhnien.vn/phuong-trung-tam-tphcm-du-kien-boi-thuong-dat-hon-297-trieu-m-lam-metro-so-2-185261218171837634.htm": {
-   "lead": [],
-   "t": 1797636920,
-   "title": [
-    "2",
-    "297",
-    "boi",
-    "dat",
-    "hcm",
-    "hon",
-    "kien",
-    "lam",
-    "metro",
-    "phuong",
-    "tam",
-    "thuong",
-    "trieu",
-    "trung"
-   ],
-   "url": "https://thanhnien.vn/phuong-trung-tam-tphcm-du-kien-boi-thuong-dat-hon-297-trieu-m-lam-metro-so-2-185261218171837634.htm"
-  },
   "thanhnien.vn/pullman-saigon-centre-khai-mo-trai-nghiem-le-hoi-dang-cap-cho-mua-cuoi-nam-185261219185458364.htm": {
    "lead": [],
    "t": 1797691430,
@@ -60815,6 +60528,26 @@
    ],
    "url": "https://thanhnien.vn/quang-tri-to-chuc-le-truy-dieu-an-tang-40-hai-cot-liet-si-185261231103501026.htm"
   },
+  "thanhnien.vn/quat-canh-o-quang-ngai-qua-nho-hon-moi-nam-thuong-lai-van-hoi-mua-18527010115022721.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "canh",
+    "hoi",
+    "hon",
+    "lai",
+    "moi",
+    "mua",
+    "ngai",
+    "nho",
+    "qua",
+    "quang",
+    "quat",
+    "thuong",
+    "van"
+   ],
+   "url": "https://thanhnien.vn/quat-canh-o-quang-ngai-qua-nho-hon-moi-nam-thuong-lai-van-hoi-mua-18527010115022721.htm"
+  },
   "thanhnien.vn/quoc-anh-cam-phuc-nghi-luc-cua-cau-be-mo-coi-song-cung-ba-sau-bien-co-185261224173436139.htm": {
    "lead": [],
    "t": 1798130277,
@@ -60956,24 +60689,6 @@
     "thong"
    ],
    "url": "https://thanhnien.vn/quyen-nao-tren-android-co-the-doc-ca-thong-bao-ngan-hang-cua-ban-185261222134235902.htm"
-  },
-  "thanhnien.vn/rac-thai-phu-kin-nhieu-doan-de-bien-go-cong-nguoi-dan-kho-so-vi-mui-hoi-18526121818165184.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "bien",
-    "cong",
-    "dan",
-    "doan",
-    "hoi",
-    "kho",
-    "kin",
-    "mui",
-    "phu",
-    "rac",
-    "thai"
-   ],
-   "url": "https://thanhnien.vn/rac-thai-phu-kin-nhieu-doan-de-bien-go-cong-nguoi-dan-kho-so-vi-mui-hoi-18526121818165184.htm"
   },
   "thanhnien.vn/rach-chiec-cuoc-hoi-tu-moi-cua-gioi-tinh-hoa-tphcm-185261221151216738.htm": {
    "lead": [],
@@ -61178,24 +60893,6 @@
     "tiet"
    ],
    "url": "https://thanhnien.vn/ronaldo-tiet-lo-thoi-diem-giai-nghe-cung-messi-185261229070824078.htm"
-  },
-  "thanhnien.vn/rui-ro-dia-chinh-tri-khi-cong-nghe-bao-mat-gap-thach-thuc-185261218220053077.htm": {
-   "lead": [],
-   "t": 1797636920,
-   "title": [
-    "bao",
-    "chinh",
-    "cong",
-    "dia",
-    "gap",
-    "mat",
-    "nghe",
-    "rui",
-    "thach",
-    "thuc",
-    "tri"
-   ],
-   "url": "https://thanhnien.vn/rui-ro-dia-chinh-tri-khi-cong-nghe-bao-mat-gap-thach-thuc-185261218220053077.htm"
   },
   "thanhnien.vn/sa-lan-mac-can-o-lam-dong-nguy-co-tran-2000-lit-dau-do-185261230075657955.htm": {
    "lead": [],
@@ -62183,21 +61880,6 @@
     "tre"
    ],
    "url": "https://thanhnien.vn/stress-o-nguoi-tre-hiem-hoa-tu-ap-luc-deadline-185261229125222186.htm"
-  },
-  "thanhnien.vn/su-canh-tranh-day-chat-luong-cua-doi-tuyen-viet-nam-185261218214446101.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "canh",
-    "chat",
-    "day",
-    "doi",
-    "luong",
-    "tranh",
-    "tuyen",
-    "viet"
-   ],
-   "url": "https://thanhnien.vn/su-canh-tranh-day-chat-luong-cua-doi-tuyen-viet-nam-185261218214446101.htm"
   },
   "thanhnien.vn/su-dung-ai-hoc-tap-sao-cho-hieu-qua-185261220160432201.htm": {
    "lead": [],
@@ -63694,21 +63376,6 @@
    ],
    "url": "https://thanhnien.vn/thong-diep-nam-moi-2027-tu-cac-nha-lanh-dao-the-gioi-185270101144517649.htm"
   },
-  "thanhnien.vn/thu-hep-vung-xam-tren-thi-truong-lao-dong-185261218225415301.htm": {
-   "lead": [],
-   "t": 1797636920,
-   "title": [
-    "dong",
-    "hep",
-    "lao",
-    "thi",
-    "thu",
-    "truong",
-    "vung",
-    "xam"
-   ],
-   "url": "https://thanhnien.vn/thu-hep-vung-xam-tren-thi-truong-lao-dong-185261218225415301.htm"
-  },
   "thanhnien.vn/thu-hoi-dat-tai-khanh-hoa-ai-khong-du-dieu-kien-boi-thuong-van-duoc-ho-tro-185261222152210516.htm": {
    "lead": [],
    "t": 1797933561,
@@ -64030,25 +63697,6 @@
    ],
    "url": "https://thanhnien.vn/thuong-nghi-si-my-muon-dieu-tran-ve-quyet-dinh-cua-ong-trump-doi-voi-iran-185261219195424652.htm"
   },
-  "thanhnien.vn/thuong-vien-duc-nghien-cuu-kha-nang-cam-dang-cuc-huu-afd-185261218212044608.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "afd",
-    "cam",
-    "cuc",
-    "cuu",
-    "dang",
-    "duc",
-    "huu",
-    "kha",
-    "nang",
-    "nghien",
-    "thuong",
-    "vien"
-   ],
-   "url": "https://thanhnien.vn/thuong-vien-duc-nghien-cuu-kha-nang-cam-dang-cuc-huu-afd-185261218212044608.htm"
-  },
   "thanhnien.vn/thuong-vien-my-cam-nghi-si-quan-he-tinh-duc-voi-nhan-vien-18526122021305529.htm": {
    "lead": [],
    "t": 1797787741,
@@ -64354,6 +64002,28 @@
    ],
    "url": "https://thanhnien.vn/tieu-diem-quoc-te-2012-buoc-tien-cua-ten-lua-tu-nhan-trung-quoc-thu-tuong-anh-muon-bo-vien-quy-toc-185261219233937336.htm"
   },
+  "thanhnien.vn/tieu-diem-quoc-te-21-iran-san-sang-danh-tra-ong-trump-tang-thue-o-to-canada-185270101221349145.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "1",
+    "2",
+    "canada",
+    "danh",
+    "diem",
+    "iran",
+    "ong",
+    "quoc",
+    "san",
+    "sang",
+    "tang",
+    "thue",
+    "tieu",
+    "tra",
+    "trump"
+   ],
+   "url": "https://thanhnien.vn/tieu-diem-quoc-te-21-iran-san-sang-danh-tra-ong-trump-tang-thue-o-to-canada-185270101221349145.htm"
+  },
   "thanhnien.vn/tieu-diem-quoc-te-2712-kim-cuong-nhan-tao-gay-soc-thi-truong-indonesia-khong-mua-lai-s-400-185261226233856103.htm": {
    "lead": [],
    "t": 1798325872,
@@ -64377,30 +64047,6 @@
     "truong"
    ],
    "url": "https://thanhnien.vn/tieu-diem-quoc-te-2712-kim-cuong-nhan-tao-gay-soc-thi-truong-indonesia-khong-mua-lai-s-400-185261226233856103.htm"
-  },
-  "thanhnien.vn/tieu-diem-quoc-te-ngay-1912-nga-he-lo-ke-hoach-hat-nhan-ong-trump-noi-co-lien-danh-tranh-cu-bat-bai-185261218215603151.htm": {
-   "lead": [],
-   "t": 1797636920,
-   "title": [
-    "12",
-    "19",
-    "bai",
-    "bat",
-    "danh",
-    "diem",
-    "hat",
-    "hoach",
-    "lien",
-    "nga",
-    "nhan",
-    "noi",
-    "ong",
-    "quoc",
-    "tieu",
-    "tranh",
-    "trump"
-   ],
-   "url": "https://thanhnien.vn/tieu-diem-quoc-te-ngay-1912-nga-he-lo-ke-hoach-hat-nhan-ong-trump-noi-co-lien-danh-tranh-cu-bat-bai-185261218215603151.htm"
   },
   "thanhnien.vn/tieu-diem-quoc-te-ngay-2112-bieu-tinh-bao-luc-o-israel-nguoi-trung-quoc-doi-gu-hang-hieu-185261220233635097.htm": {
    "lead": [],
@@ -64612,6 +64258,28 @@
    ],
    "url": "https://thanhnien.vn/tim-thay-hai-cot-liet-si-nguyen-van-khue-o-dong-lua-sau-64-nam-hy-sinh-185261229104427353.htm"
   },
+  "thanhnien.vn/tin-cac-phuong-tphcm-ngay-212027-chua-hoang-phap-du-kien-tang-60000-banh-bao-18527010200174941.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "000",
+    "1",
+    "2",
+    "2027",
+    "60",
+    "banh",
+    "bao",
+    "chua",
+    "hcm",
+    "hoang",
+    "kien",
+    "phap",
+    "phuong",
+    "tang",
+    "tin"
+   ],
+   "url": "https://thanhnien.vn/tin-cac-phuong-tphcm-ngay-212027-chua-hoang-phap-du-kien-tang-60000-banh-bao-18527010200174941.htm"
+  },
   "thanhnien.vn/tin-quoc-te-ngay-1912-ong-trump-he-lo-kha-nang-gap-ong-kim-jong-un-18526121907083068.htm": {
    "lead": [],
    "t": 1797648187,
@@ -64689,23 +64357,6 @@
     "tuc"
    ],
    "url": "https://thanhnien.vn/tin-tuc-cac-phuong-tphcm-don-nam-moi-2027-tai-cho-binh-tay-quang-truong-tan-my-185261230182452942.htm"
-  },
-  "thanhnien.vn/tin-tuc-dac-biet-tren-bao-in-thanh-nien-19122026-185261218223915821.htm": {
-   "lead": [],
-   "t": 1797636920,
-   "title": [
-    "12",
-    "19",
-    "2026",
-    "bao",
-    "biet",
-    "dac",
-    "nien",
-    "thanh",
-    "tin",
-    "tuc"
-   ],
-   "url": "https://thanhnien.vn/tin-tuc-dac-biet-tren-bao-in-thanh-nien-19122026-185261218223915821.htm"
   },
   "thanhnien.vn/tin-tuc-dac-biet-tren-bao-in-thanh-nien-20122026-18526121923164498.htm": {
    "lead": [],
@@ -65163,25 +64814,6 @@
    ],
    "url": "https://thanhnien.vn/toan-canh-trung-tam-ha-noi-sau-80-nam-ngay-toan-quoc-khang-chien-185261218094207069.htm"
   },
-  "thanhnien.vn/toan-canh-vu-nghi-pham-lai-o-to-tong-me-tu-vong-o-hue-nhung-tinh-tiet-dang-chu-y-185261218215108678.htm": {
-   "lead": [],
-   "t": 1797636920,
-   "title": [
-    "canh",
-    "chu",
-    "dang",
-    "hue",
-    "lai",
-    "nghi",
-    "pham",
-    "tiet",
-    "tinh",
-    "toan",
-    "tong",
-    "vong"
-   ],
-   "url": "https://thanhnien.vn/toan-canh-vu-nghi-pham-lai-o-to-tong-me-tu-vong-o-hue-nhung-tinh-tiet-dang-chu-y-185261218215108678.htm"
-  },
   "thanhnien.vn/toan-canh-vu-tranh-chap-gia-tai-cua-co-nsut-vu-linh-185261219174750231.htm": {
    "lead": [],
    "t": 1797691430,
@@ -65384,22 +65016,6 @@
    ],
    "url": "https://thanhnien.vn/tong-thong-trump-canh-bao-my-tra-gia-dat-vi-luat-siet-xuat-khau-chip-185261228065948051.htm"
   },
-  "thanhnien.vn/tong-thong-trump-lien-tuc-gap-kho-o-quoc-hoi-my-18526121822330017.htm": {
-   "lead": [],
-   "t": 1797636920,
-   "title": [
-    "gap",
-    "hoi",
-    "kho",
-    "lien",
-    "quoc",
-    "thong",
-    "tong",
-    "trump",
-    "tuc"
-   ],
-   "url": "https://thanhnien.vn/tong-thong-trump-lien-tuc-gap-kho-o-quoc-hoi-my-18526121822330017.htm"
-  },
   "thanhnien.vn/tong-thu-ky-vff-bong-da-sinh-vien-rat-quan-trong-giup-bong-da-viet-nam-phat-trien-ben-vung-185261223145226949.htm": {
    "lead": [],
    "t": 1798019195,
@@ -65541,24 +65157,6 @@
    ],
    "url": "https://thanhnien.vn/tphcm-chot-phuong-an-xu-ly-truong-tieu-hoc-tran-van-kieu-bo-hoang-16-nam-185261224160618465.htm"
   },
-  "thanhnien.vn/tphcm-con-hon-21700-dia-diem-chua-xac-dinh-duoc-toa-do-tren-ban-do-so-185261218195826596.htm": {
-   "lead": [],
-   "t": 1797636920,
-   "title": [
-    "21",
-    "700",
-    "ban",
-    "chua",
-    "dia",
-    "diem",
-    "dinh",
-    "hcm",
-    "hon",
-    "toa",
-    "xac"
-   ],
-   "url": "https://thanhnien.vn/tphcm-con-hon-21700-dia-diem-chua-xac-dinh-duoc-toa-do-tren-ban-do-so-185261218195826596.htm"
-  },
   "thanhnien.vn/tphcm-cuoi-nam-van-ham-hap-nang-nong-co-the-keo-dai-den-thang-52027-185261219222721633.htm": {
    "lead": [],
    "t": 1797717504,
@@ -65699,19 +65297,6 @@
     "thuong"
    ],
    "url": "https://thanhnien.vn/tphcm-duyet-du-an-boi-thuong-kenh-hang-bang-hon-3600-ti-dong-185261218204223374.htm"
-  },
-  "thanhnien.vn/tphcm-giai-bai-toan-tai-dinh-cu-cac-du-an-trong-diem-185261218214140114.htm": {
-   "lead": [],
-   "t": 1797636920,
-   "title": [
-    "bai",
-    "diem",
-    "dinh",
-    "giai",
-    "hcm",
-    "toan"
-   ],
-   "url": "https://thanhnien.vn/tphcm-giai-bai-toan-tai-dinh-cu-cac-du-an-trong-diem-185261218214140114.htm"
   },
   "thanhnien.vn/tphcm-ho-tro-den-35-trieu-dong-ho-lap-dien-mat-troi-mai-nha-de-su-dung-185261230090351203.htm": {
    "lead": [],
@@ -66463,6 +66048,25 @@
    ],
    "url": "https://thanhnien.vn/tron-6-thang-quy-tap-1313-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-185261223175246779.htm"
   },
+  "thanhnien.vn/trung-doc-dac-xo-so-mien-nam-dai-ly-mang-tien-mat-toi-nha-dau-nam-2027-185270101152019797.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "2027",
+    "dac",
+    "dai",
+    "dau",
+    "doc",
+    "mang",
+    "mat",
+    "mien",
+    "nha",
+    "tien",
+    "toi",
+    "trung"
+   ],
+   "url": "https://thanhnien.vn/trung-doc-dac-xo-so-mien-nam-dai-ly-mang-tien-mat-toi-nha-dau-nam-2027-185270101152019797.htm"
+  },
   "thanhnien.vn/trung-dong-chua-thoat-vong-xoay-bat-on-185261219220025141.htm": {
    "lead": [],
    "t": 1797727657,
@@ -66732,6 +66336,25 @@
    ],
    "url": "https://thanhnien.vn/truong-dh-tan-tao-lam-le-xuat-quan-tan-binh-quyet-tao-dau-an-dep-185261228201040047.htm"
   },
+  "thanhnien.vn/truong-dh-tay-do-mai-giua-hang-cong-san-ve-vang-tai-tnsv-thaco-cup-2027-185270101084611518.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "2027",
+    "cong",
+    "cup",
+    "giua",
+    "hang",
+    "mai",
+    "san",
+    "tay",
+    "thaco",
+    "tnsv",
+    "truong",
+    "vang"
+   ],
+   "url": "https://thanhnien.vn/truong-dh-tay-do-mai-giua-hang-cong-san-ve-vang-tai-tnsv-thaco-cup-2027-185270101084611518.htm"
+  },
   "thanhnien.vn/truong-hoc-tphcm-chinh-thuc-dang-lich-nghi-tet-2027-12-ngay-tinh-ca-cuoi-tuan-185261222153004232.htm": {
    "lead": [],
    "t": 1797933561,
@@ -66934,25 +66557,6 @@
    ],
    "url": "https://thanhnien.vn/tu-he-vi-sinh-den-van-dong-nhung-yeu-to-dinh-hinh-suc-khoe-truong-tho-185261230092345613.htm"
   },
-  "thanhnien.vn/tu-hom-nay-19122026-di-qua-vong-xoay-dan-chu-o-tphcm-theo-huong-nao-185261218223227226.htm": {
-   "lead": [],
-   "t": 1797636920,
-   "title": [
-    "12",
-    "19",
-    "2026",
-    "chu",
-    "dan",
-    "hcm",
-    "hom",
-    "huong",
-    "nao",
-    "qua",
-    "vong",
-    "xoay"
-   ],
-   "url": "https://thanhnien.vn/tu-hom-nay-19122026-di-qua-vong-xoay-dan-chu-o-tphcm-theo-huong-nao-185261218223227226.htm"
-  },
   "thanhnien.vn/tu-nguy-co-dut-gay-nguon-cung-den-nhung-quyet-sach-kip-thoi-185261228135226269.htm": {
    "lead": [],
    "t": 1798444559,
@@ -67030,6 +66634,22 @@
     "vui"
    ],
    "url": "https://thanhnien.vn/tu-van-truc-tuyen-phong-benh-ho-hap-nguy-hiem-vui-le-tron-niem-vui-185261224172300652.htm"
+  },
+  "thanhnien.vn/tu-vi-ngay-2-thang-1-tuoi-suu-co-loc-dau-nam-tuoi-hoi-cho-chu-quan-185270101191035512.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "1",
+    "2",
+    "chu",
+    "dau",
+    "hoi",
+    "loc",
+    "quan",
+    "suu",
+    "tuoi"
+   ],
+   "url": "https://thanhnien.vn/tu-vi-ngay-2-thang-1-tuoi-suu-co-loc-dau-nam-tuoi-hoi-cho-chu-quan-185270101191035512.htm"
   },
   "thanhnien.vn/tu-vi-ngay-20-thang-12-tuoi-ti-de-gap-may-tuoi-tuat-dung-co-chap-185261219174253077.htm": {
    "lead": [],
@@ -67486,6 +67106,28 @@
    ],
    "url": "https://thanhnien.vn/ung-dung-ngan-hang-so-timo-hoat-dong-tro-lai-18526122415470823.htm"
   },
+  "thanhnien.vn/ung-thu-dai-truc-trang-o-nguoi-tre-nghien-cuu-phat-hien-3-dau-hieu-thuong-gap-185261231190028883.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "3",
+    "cuu",
+    "dai",
+    "dau",
+    "gap",
+    "hien",
+    "hieu",
+    "nghien",
+    "phat",
+    "thu",
+    "thuong",
+    "trang",
+    "tre",
+    "truc",
+    "ung"
+   ],
+   "url": "https://thanhnien.vn/ung-thu-dai-truc-trang-o-nguoi-tre-nghien-cuu-phat-hien-3-dau-hieu-thuong-gap-185261231190028883.htm"
+  },
   "thanhnien.vn/uong-thuoc-ha-huyet-ap-nhung-chi-so-van-cao-bao-lau-thuoc-moi-co-tac-dung-185261220171114193.htm": {
    "lead": [],
    "t": 1797787741,
@@ -67605,20 +67247,6 @@
     "xuong"
    ],
    "url": "https://thanhnien.vn/v-league-chua-phai-dat-lanh-voi-hlv-han-quoc-tro-ly-cu-ong-park-se-xuong-hang-18526121913434695.htm"
-  },
-  "thanhnien.vn/v-league-huong-noi-doi-tuyen-viet-nam-huong-loi-185261218214731894.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "doi",
-    "huong",
-    "league",
-    "loi",
-    "noi",
-    "tuyen",
-    "viet"
-   ],
-   "url": "https://thanhnien.vn/v-league-huong-noi-doi-tuyen-viet-nam-huong-loi-185261218214731894.htm"
   },
   "thanhnien.vn/van-de-voi-dien-thoai-samsung-va-google-du-duoc-cam-ket-cap-nhat-7-nam-18526122100183214.htm": {
    "lead": [],
@@ -67987,20 +67615,6 @@
    ],
    "url": "https://thanhnien.vn/vi-sao-mien-bac-ret-hai-nhung-nam-bo-van-nang-nong-gay-gat-185261219090301973.htm"
   },
-  "thanhnien.vn/vi-sao-mu-chua-the-khoi-sac-duoi-tay-pochettino-185261218215106262.htm": {
-   "lead": [],
-   "t": 1797636920,
-   "title": [
-    "chua",
-    "khoi",
-    "pochettino",
-    "sac",
-    "sao",
-    "tay",
-    "the"
-   ],
-   "url": "https://thanhnien.vn/vi-sao-mu-chua-the-khoi-sac-duoi-tay-pochettino-185261218215106262.htm"
-  },
   "thanhnien.vn/vi-sao-mua-he-o-chau-au-ngay-cang-tro-nen-chet-choc-hon-185261226185653862.htm": {
    "lead": [],
    "t": 1798363201,
@@ -68102,17 +67716,6 @@
     "xoa"
    ],
    "url": "https://thanhnien.vn/vi-sao-thu-tuong-anh-muon-xoa-bo-thuong-vien-hien-nay-185261219182053495.htm"
-  },
-  "thanhnien.vn/vi-sao-ty-gia-tang-nhanh-185261218204816025.htm": {
-   "lead": [],
-   "t": 1797636920,
-   "title": [
-    "gia",
-    "nhanh",
-    "sao",
-    "tang"
-   ],
-   "url": "https://thanhnien.vn/vi-sao-ty-gia-tang-nhanh-185261218204816025.htm"
   },
   "thanhnien.vn/vi-thieu-tuong-duoc-phong-quan-ham-tren-duong-ve-tiep-quan-thu-do-185261219193356495.htm": {
    "lead": [],
@@ -68618,25 +68221,6 @@
     "von"
    ],
    "url": "https://thanhnien.vn/von-cong-dan-dat-phu-quoc-hoan-thien-ha-tang-don-apec-2027-185261224143704316.htm"
-  },
-  "thanhnien.vn/vong-loai-world-cup-2030-co-the-doi-the-thuc-co-hoi-nao-cho-doi-tuyen-viet-nam-185261218211120062.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "2030",
-    "cup",
-    "doi",
-    "hoi",
-    "loai",
-    "nao",
-    "the",
-    "thuc",
-    "tuyen",
-    "viet",
-    "vong",
-    "world"
-   ],
-   "url": "https://thanhnien.vn/vong-loai-world-cup-2030-co-the-doi-the-thuc-co-hoi-nao-cho-doi-tuyen-viet-nam-185261218211120062.htm"
   },
   "thanhnien.vn/vong-xoay-dan-chu-o-tphcm-nen-di-huong-nao-de-tranh-ket-xe-185261223125830729.htm": {
    "lead": [],
@@ -70267,63 +69851,6 @@
    ],
    "url": "https://tuoitre.vn/100-ngay-lua-doi-la-phim-han-quoc-hay-nhat-nam-2026-100261223141555085.htm"
   },
-  "tuoitre.vn/100-xe-buyt-do-thi-tai-da-nang-da-duoc-thay-the-bang-xe-buyt-dien-100261218170822166.htm": {
-   "lead": [
-    "105",
-    "12",
-    "18",
-    "2026",
-    "9",
-    "ban",
-    "bang",
-    "bien",
-    "biet",
-    "buyt",
-    "chu",
-    "chuyen",
-    "day",
-    "dia",
-    "dien",
-    "dinh",
-    "doi",
-    "dong",
-    "dung",
-    "giao",
-    "hoat",
-    "hoi",
-    "huong",
-    "khu",
-    "luong",
-    "nang",
-    "nghi",
-    "phat",
-    "pho",
-    "thay",
-    "the",
-    "thi",
-    "thong",
-    "tin",
-    "toan",
-    "trien",
-    "truong",
-    "van",
-    "vuc",
-    "xanh",
-    "xay"
-   ],
-   "t": 1797636920,
-   "title": [
-    "100",
-    "bang",
-    "buyt",
-    "dien",
-    "nang",
-    "thay",
-    "the",
-    "thi"
-   ],
-   "url": "https://tuoitre.vn/100-xe-buyt-do-thi-tai-da-nang-da-duoc-thay-the-bang-xe-buyt-dien-100261218170822166.htm"
-  },
   "tuoitre.vn/1000-hoc-sinh-dap-xe-ket-hoa-tuoi-dieu-pho-chao-du-khach-da-lat-100261220110357404.htm": {
    "lead": [],
    "t": 1797746438,
@@ -70401,29 +69928,6 @@
     "thu"
    ],
    "url": "https://tuoitre.vn/179-don-vi-ca-nhan-gop-hon-35-ty-dong-cham-lo-tet-cho-nguoi-dan-phuong-thu-duc-100261227110004721.htm"
-  },
-  "tuoitre.vn/1808-sinh-vien-su-pham-phai-boi-hoan-hon-80-ti-dong-chi-moi-thu-hoi-duoc-34-100261218161100738.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "1",
-    "34",
-    "80",
-    "808",
-    "boi",
-    "chi",
-    "dong",
-    "hoan",
-    "hoi",
-    "hon",
-    "moi",
-    "phai",
-    "pham",
-    "sinh",
-    "thu",
-    "vien"
-   ],
-   "url": "https://tuoitre.vn/1808-sinh-vien-su-pham-phai-boi-hoan-hon-80-ti-dong-chi-moi-thu-hoi-duoc-34-100261218161100738.htm"
   },
   "tuoitre.vn/20-nam-noi-nhip-yeu-thuong-dong-hanh-cung-thanh-nien-cong-nhan-100261221170641989.htm": {
    "lead": [],
@@ -70778,21 +70282,6 @@
     "xuan"
    ],
    "url": "https://tuoitre.vn/4000-thanh-nien-tphcm-ra-quan-chien-dich-xuan-tinh-nguyen-2027-den-168-phuong-xa-dac-khu-100261226192320251.htm"
-  },
-  "tuoitre.vn/45-phut-ung-pho-su-co-phong-xa-gia-dinh-o-ha-noi-100261218170703555.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "45",
-    "dinh",
-    "gia",
-    "noi",
-    "pho",
-    "phong",
-    "phut",
-    "ung"
-   ],
-   "url": "https://tuoitre.vn/45-phut-ung-pho-su-co-phong-xa-gia-dinh-o-ha-noi-100261218170703555.htm"
   },
   "tuoitre.vn/497-dai-bieu-dai-dien-hon-23500-luat-su-tham-du-dai-hoi-dai-bieu-luat-su-toan-quoc-100261219164318741.htm": {
    "lead": [],
@@ -71557,24 +71046,6 @@
    ],
    "url": "https://tuoitre.vn/ba-bao-ve-nhan-400000-dong-mo-cong-cho-ba-trum-ma-tuy-mai-anh-khang-cao-ban-an-2-nam-tu-100261228105514266.htm"
   },
-  "tuoitre.vn/ba-chu-nhat-nam-bi-de-nghi-tu-chung-than-phai-boi-thuong-3133-ti-dong-100261218161207168.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "133",
-    "3",
-    "boi",
-    "chu",
-    "chung",
-    "dong",
-    "nghi",
-    "nhat",
-    "phai",
-    "than",
-    "thuong"
-   ],
-   "url": "https://tuoitre.vn/ba-chu-nhat-nam-bi-de-nghi-tu-chung-than-phai-boi-thuong-3133-ti-dong-100261218161207168.htm"
-  },
   "tuoitre.vn/ba-chu-nhat-nam-khoc-xin-khong-phai-chiu-an-tu-chung-than-mong-co-ngay-ve-om-cac-con-100261219204819582.htm": {
    "lead": [],
    "t": 1797706552,
@@ -71930,42 +71401,23 @@
    ],
    "url": "https://tuoitre.vn/ban-bi-thu-huong-dan-ve-cac-truong-hop-duoc-mien-khong-xu-ly-hoac-chua-xem-xet-xu-ly-ky-luat-100261220091120015.htm"
   },
-  "tuoitre.vn/ban-bi-thu-khai-tru-dang-cac-ong-nguyen-tri-thuc-vu-dinh-hung-nguyen-dac-luc-va-5-can-bo-100261127144555007.htm": {
+  "tuoitre.vn/ban-bi-thu-tap-trung-hoan-thien-bo-tri-sap-xep-can-bo-theo-vi-tri-viec-lam-100270101075953691.htm": {
    "lead": [],
-   "t": 1797623966,
+   "t": 1798847149,
    "title": [
-    "5",
     "ban",
     "can",
-    "dac",
-    "dang",
-    "dinh",
-    "hung",
-    "khai",
-    "luc",
-    "nguyen",
-    "ong",
+    "hoan",
+    "lam",
+    "sap",
+    "tap",
+    "thien",
     "thu",
-    "thuc",
     "tri",
-    "tru"
+    "trung",
+    "xep"
    ],
-   "url": "https://tuoitre.vn/ban-bi-thu-khai-tru-dang-cac-ong-nguyen-tri-thuc-vu-dinh-hung-nguyen-dac-luc-va-5-can-bo-100261127144555007.htm"
-  },
-  "tuoitre.vn/ban-bi-thu-khong-to-chuc-tham-chuc-tet-cap-tren-va-lanh-dao-cac-cap-100261218202349925.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "ban",
-    "cap",
-    "chuc",
-    "dao",
-    "lanh",
-    "tet",
-    "tham",
-    "thu"
-   ],
-   "url": "https://tuoitre.vn/ban-bi-thu-khong-to-chuc-tham-chuc-tet-cap-tren-va-lanh-dao-cac-cap-100261218202349925.htm"
+   "url": "https://tuoitre.vn/ban-bi-thu-tap-trung-hoan-thien-bo-tri-sap-xep-can-bo-theo-vi-tri-viec-lam-100270101075953691.htm"
   },
   "tuoitre.vn/ban-doc-vui-mung-khi-benh-vien-lon-mo-co-so-moi-luu-y-bai-toan-nhan-luc-100261230174840421.htm": {
    "lead": [],
@@ -72110,25 +71562,6 @@
    ],
    "url": "https://tuoitre.vn/bang-xep-hang-luot-di-v-league-2026-2027-nam-dinh-dung-dau-the-cong-viettel-chot-bang-100261227000904461.htm"
   },
-  "tuoitre.vn/bang-xep-hang-v-league-sau-vong-12-nam-dinh-dan-dau-cong-an-ha-noi-va-ha-noi-theo-sat-10026121822571724.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "12",
-    "bang",
-    "cong",
-    "dan",
-    "dau",
-    "dinh",
-    "hang",
-    "league",
-    "noi",
-    "sat",
-    "vong",
-    "xep"
-   ],
-   "url": "https://tuoitre.vn/bang-xep-hang-v-league-sau-vong-12-nam-dinh-dan-dau-cong-an-ha-noi-va-ha-noi-theo-sat-10026121822571724.htm"
-  },
   "tuoitre.vn/bang-xep-hang-v-league-sau-vong-13-nam-dinh-xay-chac-ngoi-dau-100261222210411892.htm": {
    "lead": [],
    "t": 1797978282,
@@ -72146,28 +71579,6 @@
     "xep"
    ],
    "url": "https://tuoitre.vn/bang-xep-hang-v-league-sau-vong-13-nam-dinh-xay-chac-ngoi-dau-100261222210411892.htm"
-  },
-  "tuoitre.vn/bao-an-do-an-tuong-voi-cong-trinh-san-van-dong-lon-nhat-the-gioi-dang-xay-dung-o-viet-nam-100261218184500839.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "bao",
-    "cong",
-    "dang",
-    "dong",
-    "dung",
-    "gioi",
-    "lon",
-    "nhat",
-    "san",
-    "the",
-    "trinh",
-    "tuong",
-    "van",
-    "viet",
-    "xay"
-   ],
-   "url": "https://tuoitre.vn/bao-an-do-an-tuong-voi-cong-trinh-san-van-dong-lon-nhat-the-gioi-dang-xay-dung-o-viet-nam-100261218184500839.htm"
   },
   "tuoitre.vn/bao-as-yamal-se-vuot-mat-kane-mbappe-o-giai-thuong-lon-100261224062912463.htm": {
    "lead": [],
@@ -72207,24 +71618,6 @@
     "tuong"
    ],
    "url": "https://tuoitre.vn/bao-luc-bung-phat-trong-cuoc-bieu-tinh-lon-nhat-o-israel-thu-tuong-gadi-canh-bao-danh-thep-100261221083709358.htm"
-  },
-  "tuoitre.vn/bao-phuong-vinh-thang-quyet-chien-trong-tran-sieu-kinh-dien-billiards-viet-nam-100261218214408293.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "bao",
-    "billiards",
-    "chien",
-    "dien",
-    "kinh",
-    "phuong",
-    "quyet",
-    "sieu",
-    "tran",
-    "viet",
-    "vinh"
-   ],
-   "url": "https://tuoitre.vn/bao-phuong-vinh-thang-quyet-chien-trong-tran-sieu-kinh-dien-billiards-viet-nam-100261218214408293.htm"
   },
   "tuoitre.vn/bao-tang-o-tphcm-nam-2026-doi-cach-trung-bay-dua-di-san-vao-doi-song-100261225131401987.htm": {
    "lead": [],
@@ -72294,28 +71687,6 @@
     "xuan"
    ],
    "url": "https://tuoitre.vn/bao-tuoi-tre-xuan-va-nhung-cau-chuyen-cham-vao-long-nguoi-100261219074804915.htm"
-  },
-  "tuoitre.vn/bat-19-nguoi-nup-bong-tiem-cam-do-t79-t98-luu-gia-cho-500-nguoi-vay-lai-320-430-nam-100261218195318846.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "19",
-    "320",
-    "430",
-    "500",
-    "bat",
-    "bong",
-    "cam",
-    "gia",
-    "lai",
-    "luu",
-    "nup",
-    "t79",
-    "t98",
-    "tiem",
-    "vay"
-   ],
-   "url": "https://tuoitre.vn/bat-19-nguoi-nup-bong-tiem-cam-do-t79-t98-luu-gia-cho-500-nguoi-vay-lai-320-430-nam-100261218195318846.htm"
   },
   "tuoitre.vn/bat-3-nghi-pham-loi-dung-danh-nghia-bao-chi-tiep-can-gan-60-co-quan-doanh-nghiep-de-truc-loi-100261224122049356.htm": {
    "lead": [],
@@ -72638,6 +72009,28 @@
    ],
    "url": "https://tuoitre.vn/bay-ghe-dau-ban-ca-phe-100-robusta-viet-giua-long-paris-100261225150345994.htm"
   },
+  "tuoitre.vn/be-trai-nang-hon-3kg-chao-doi-trong-ngay-dau-benh-vien-nhan-dan-115-co-so-con-dao-hoat-dong-100270101173949209.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "115",
+    "3kg",
+    "benh",
+    "chao",
+    "dan",
+    "dao",
+    "dau",
+    "doi",
+    "dong",
+    "hoat",
+    "hon",
+    "nang",
+    "nhan",
+    "trai",
+    "vien"
+   ],
+   "url": "https://tuoitre.vn/be-trai-nang-hon-3kg-chao-doi-trong-ngay-dau-benh-vien-nhan-dan-115-co-so-con-dao-hoat-dong-100270101173949209.htm"
+  },
   "tuoitre.vn/ben-trong-cuoc-chay-dua-bao-ve-thu-do-my-truoc-kich-ban-iran-tung-don-tan-cong-100261219230428178.htm": {
    "lead": [],
    "t": 1797746438,
@@ -72737,6 +72130,30 @@
     "vien"
    ],
    "url": "https://tuoitre.vn/benh-vien-da-khoa-tam-minh-duc-ung-dung-cong-nghe-cao-trong-dieu-tri-benh-100261220153852467.htm"
+  },
+  "tuoitre.vn/benh-vien-da-khoa-trung-uong-can-tho-tiep-nhan-them-co-so-moi-tu-2027-hoat-dong-o-3-dia-diem-100270101175406786.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "2027",
+    "3",
+    "benh",
+    "can",
+    "dia",
+    "diem",
+    "dong",
+    "hoat",
+    "khoa",
+    "moi",
+    "nhan",
+    "them",
+    "tho",
+    "tiep",
+    "trung",
+    "uong",
+    "vien"
+   ],
+   "url": "https://tuoitre.vn/benh-vien-da-khoa-trung-uong-can-tho-tiep-nhan-them-co-so-moi-tu-2027-hoat-dong-o-3-dia-diem-100270101175406786.htm"
   },
   "tuoitre.vn/benh-vien-hoan-my-cuu-long-tiep-nhan-cap-cuu-tan-noi-24-7-100261229153111382.htm": {
    "lead": [],
@@ -73357,6 +72774,27 @@
    ],
    "url": "https://tuoitre.vn/bo-hoang-mot-phan-thua-dat-tinh-thue-02-ra-sao-tu-1-7-2027-100261231165407223.htm"
   },
+  "tuoitre.vn/bo-kh-cn-moi-chuyen-gia-ai-viet-nam-toan-cau-dang-ky-giang-day-huong-dan-nghien-cuu-sinh-100270101170807899.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "cau",
+    "chuyen",
+    "cuu",
+    "dan",
+    "dang",
+    "day",
+    "gia",
+    "giang",
+    "huong",
+    "moi",
+    "nghien",
+    "sinh",
+    "toan",
+    "viet"
+   ],
+   "url": "https://tuoitre.vn/bo-kh-cn-moi-chuyen-gia-ai-viet-nam-toan-cau-dang-ky-giang-day-huong-dan-nghien-cuu-sinh-100270101170807899.htm"
+  },
   "tuoitre.vn/bo-nhiem-bac-si-nguyen-thanh-phong-lam-giam-doc-benh-vien-benh-nhiet-doi-tphcm-100261225163629826.htm": {
    "lead": [],
    "t": 1798215893,
@@ -73626,6 +73064,20 @@
     "roi"
    ],
    "url": "https://tuoitre.vn/bong-da-nhat-ban-han-quoc-malaysia-roi-chau-a-100261227231835908.htm"
+  },
+  "tuoitre.vn/bosch-viet-nam-co-tong-giam-doc-nguoi-viet-thu-hai-100270101190821644.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "bosch",
+    "doc",
+    "giam",
+    "hai",
+    "thu",
+    "tong",
+    "viet"
+   ],
+   "url": "https://tuoitre.vn/bosch-viet-nam-co-tong-giam-doc-nguoi-viet-thu-hai-100270101190821644.htm"
   },
   "tuoitre.vn/bts-la-nghe-si-k-pop-xuat-sac-nhat-nam-2026-100261219184037397.htm": {
    "lead": [],
@@ -74264,6 +73716,30 @@
    ],
    "url": "https://tuoitre.vn/can-tho-chieu-3d-mapping-o-tru-so-ubnd-thanh-pho-dung-san-khau-sa-lan-don-tet-duong-lich-100261224141735259.htm"
   },
+  "tuoitre.vn/can-tho-dong-dao-nguoi-dan-xem-trinh-dien-anh-sang-3d-mapping-nhieu-diem-vui-choi-tu-2-den-4-1-100270101212152617.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "1",
+    "2",
+    "4",
+    "anh",
+    "can",
+    "choi",
+    "dan",
+    "dao",
+    "diem",
+    "dien",
+    "dong",
+    "mapping",
+    "sang",
+    "tho",
+    "trinh",
+    "vui",
+    "xem"
+   ],
+   "url": "https://tuoitre.vn/can-tho-dong-dao-nguoi-dan-xem-trinh-dien-anh-sang-3d-mapping-nhieu-diem-vui-choi-tu-2-den-4-1-100270101212152617.htm"
+  },
   "tuoitre.vn/can-tho-gap-rut-keo-ong-nuoc-sach-den-khu-vuc-ven-bien-phuc-vu-nguoi-dan-100261220153317369.htm": {
    "lead": [],
    "t": 1797769615,
@@ -74876,25 +74352,6 @@
    ],
    "url": "https://tuoitre.vn/chat-xo-quan-trong-nhung-nen-bo-sung-nhu-the-nao-100261223084033229.htm"
   },
-  "tuoitre.vn/chay-lon-kho-phe-lieu-trong-khu-cong-nghiep-o-hung-yen-khoi-den-cuon-cuon-100261218165942421.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "chay",
-    "cong",
-    "cuon",
-    "hung",
-    "kho",
-    "khoi",
-    "khu",
-    "lieu",
-    "lon",
-    "nghiep",
-    "phe",
-    "yen"
-   ],
-   "url": "https://tuoitre.vn/chay-lon-kho-phe-lieu-trong-khu-cong-nghiep-o-hung-yen-khoi-den-cuon-cuon-100261218165942421.htm"
-  },
   "tuoitre.vn/chay-lon-tai-cong-trinh-nha-tam-trong-khu-dan-cu-o-xa-binh-hung-100261228210545472.htm": {
    "lead": [],
    "t": 1798483887,
@@ -74984,6 +74441,26 @@
    ],
    "url": "https://tuoitre.vn/chi-tiet-de-an-so-an-toan-thuc-pham-tphcm-thanh-chi-cuc-truc-thuoc-so-y-te-tu-1-1-2027-10026122918520281.htm"
   },
+  "tuoitre.vn/chi-tiet-muc-tang-luong-toi-thieu-vung-moi-tai-tphcm-va-ha-noi-tu-1-1-2027-100270101150920399.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "1",
+    "2027",
+    "chi",
+    "hcm",
+    "luong",
+    "moi",
+    "muc",
+    "noi",
+    "tang",
+    "thieu",
+    "tiet",
+    "toi",
+    "vung"
+   ],
+   "url": "https://tuoitre.vn/chi-tiet-muc-tang-luong-toi-thieu-vung-moi-tai-tphcm-va-ha-noi-tu-1-1-2027-100270101150920399.htm"
+  },
   "tuoitre.vn/chiem-doat-hon-800-trieu-dong-phi-bao-hiem-cua-11-khach-hang-lanh-13-nam-tu-100261224165522315.htm": {
    "lead": [],
    "t": 1798130277,
@@ -75004,27 +74481,6 @@
     "trieu"
    ],
    "url": "https://tuoitre.vn/chiem-doat-hon-800-trieu-dong-phi-bao-hiem-cua-11-khach-hang-lanh-13-nam-tu-100261224165522315.htm"
-  },
-  "tuoitre.vn/chien-dich-quang-ba-du-lich-tai-15-thanh-pho-cua-grab-nhan-giai-ai-marketing-xuat-sac-nhat-100261218222737712.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "15",
-    "chien",
-    "dich",
-    "giai",
-    "grab",
-    "lich",
-    "marketing",
-    "nhan",
-    "nhat",
-    "pho",
-    "quang",
-    "sac",
-    "thanh",
-    "xuat"
-   ],
-   "url": "https://tuoitre.vn/chien-dich-quang-ba-du-lich-tai-15-thanh-pho-cua-grab-nhan-giai-ai-marketing-xuat-sac-nhat-100261218222737712.htm"
   },
   "tuoitre.vn/chien-su-ukraine-ong-zelensky-phe-duyet-tan-cong-tam-xa-vao-nga-matxcova-tap-kich-zaporizhzhia-756-lan-100261222150051112.htm": {
    "lead": [],
@@ -75382,6 +74838,28 @@
    ],
    "url": "https://tuoitre.vn/chu-tich-cuba-diaz-canel-cuba-tranh-leo-thang-quan-su-nhung-se-khong-hen-nhat-100261229065252404.htm"
   },
+  "tuoitre.vn/chu-tich-cuba-gui-thong-diep-nam-moi-keu-goi-doan-ket-va-vuot-qua-thach-thuc-10027010120170973.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "chu",
+    "cuba",
+    "diep",
+    "doan",
+    "goi",
+    "gui",
+    "ket",
+    "keu",
+    "moi",
+    "qua",
+    "thach",
+    "thong",
+    "thuc",
+    "tich",
+    "vuot"
+   ],
+   "url": "https://tuoitre.vn/chu-tich-cuba-gui-thong-diep-nam-moi-keu-goi-doan-ket-va-vuot-qua-thach-thuc-10027010120170973.htm"
+  },
   "tuoitre.vn/chu-tich-dic-corp-gom-10-trieu-co-phieu-dig-sau-nhieu-lan-bi-ban-giai-chap-100261222175747852.htm": {
    "lead": [],
    "t": 1797978282,
@@ -75705,30 +75183,6 @@
     "ubnd"
    ],
    "url": "https://tuoitre.vn/chu-tich-ubnd-tphcm-le-quoc-phong-phuong-sai-gon-phai-la-noi-to-chuc-nhan-su-khoa-hoc-de-phat-huy-loi-the-cao-nhat-100261225120107318.htm"
-  },
-  "tuoitre.vn/chu-tich-ubnd-tphcm-le-quoc-phong-ra-soat-nhu-cau-tung-noi-de-chuyen-dat-nha-doi-du-thanh-truong-hoc-100261218191548614.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "cau",
-    "chu",
-    "chuyen",
-    "dat",
-    "doi",
-    "hcm",
-    "hoc",
-    "nha",
-    "noi",
-    "phong",
-    "quoc",
-    "soat",
-    "thanh",
-    "tich",
-    "truong",
-    "tung",
-    "ubnd"
-   ],
-   "url": "https://tuoitre.vn/chu-tich-ubnd-tphcm-le-quoc-phong-ra-soat-nhu-cau-tung-noi-de-chuyen-dat-nha-doi-du-thanh-truong-hoc-100261218191548614.htm"
   },
   "tuoitre.vn/chu-tich-ubnd-tphcm-le-quoc-phong-thanh-pho-no-luc-hoan-thanh-toi-da-nhiem-vu-nam-2026-tao-da-nam-2027-100261219111412064.htm": {
    "lead": [],
@@ -76289,23 +75743,6 @@
    ],
    "url": "https://tuoitre.vn/clb-cong-an-ha-noi-thang-nghet-tho-tren-san-chi-lang-100261221202636376.htm"
   },
-  "tuoitre.vn/clb-cong-an-nhan-dan-lo-co-hoi-rut-ngan-cuoc-dua-vo-dich-100261218215040982.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "clb",
-    "cong",
-    "cuoc",
-    "dan",
-    "dich",
-    "dua",
-    "hoi",
-    "ngan",
-    "nhan",
-    "rut"
-   ],
-   "url": "https://tuoitre.vn/clb-cong-an-nhan-dan-lo-co-hoi-rut-ngan-cuoc-dua-vo-dich-100261218215040982.htm"
-  },
   "tuoitre.vn/clb-cong-an-tphcm-bi-doi-chot-bang-danh-bai-ngay-tren-san-thong-nhat-100261226214129704.htm": {
    "lead": [],
    "t": 1798325872,
@@ -76643,6 +76080,24 @@
    ],
    "url": "https://tuoitre.vn/co-nhung-dieu-mua-xuan-muon-giu-lai-10026123014530646.htm"
   },
+  "tuoitre.vn/co-phat-duoc-tai-xe-khi-bien-bao-khu-dong-dan-cu-tren-duong-tranh-dong-hoi-sai-chuan-10027010119541933.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "bao",
+    "bien",
+    "chuan",
+    "dan",
+    "dong",
+    "duong",
+    "hoi",
+    "khu",
+    "phat",
+    "sai",
+    "tranh"
+   ],
+   "url": "https://tuoitre.vn/co-phat-duoc-tai-xe-khi-bien-bao-khu-dong-dan-cu-tren-duong-tranh-dong-hoi-sai-chuan-10027010119541933.htm"
+  },
   "tuoitre.vn/co-phieu-ky-vong-sinh-loi-17-18-nam-2027-moi-du-suc-canh-tranh-voi-tien-gui-tiet-kiem-100261223184505826.htm": {
    "lead": [],
    "t": 1798045761,
@@ -76752,22 +76207,6 @@
     "tien"
    ],
    "url": "https://tuoitre.vn/con-dao-ron-rang-don-nhung-du-khach-dau-tien-cua-nam-2027-100270101105534707.htm"
-  },
-  "tuoitre.vn/con-nhieu-kho-khan-khi-xu-ly-chuyen-huong-voi-nguoi-chua-thanh-nien-pham-toi-10026121816562262.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "chua",
-    "chuyen",
-    "huong",
-    "khan",
-    "kho",
-    "nien",
-    "pham",
-    "thanh",
-    "toi"
-   ],
-   "url": "https://tuoitre.vn/con-nhieu-kho-khan-khi-xu-ly-chuyen-huong-voi-nguoi-chua-thanh-nien-pham-toi-10026121816562262.htm"
   },
   "tuoitre.vn/con-trai-clint-eastwood-chia-se-anh-thoi-tho-au-ben-cha-100261226194937001.htm": {
    "lead": [],
@@ -77243,24 +76682,6 @@
    ],
    "url": "https://tuoitre.vn/coopsmile-khai-truong-cua-hang-tien-loi-dau-tien-trong-truong-dai-hoc-100261222145826227.htm"
   },
-  "tuoitre.vn/country-market-chinh-thuc-mo-cua-them-dia-chi-an-uong-vui-choi-dip-le-100261218204121742.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "chi",
-    "chinh",
-    "choi",
-    "country",
-    "dia",
-    "dip",
-    "market",
-    "them",
-    "thuc",
-    "uong",
-    "vui"
-   ],
-   "url": "https://tuoitre.vn/country-market-chinh-thuc-mo-cua-them-dia-chi-an-uong-vui-choi-dip-le-100261218204121742.htm"
-  },
   "tuoitre.vn/cp-viet-nam-duoc-vinh-danh-tai-4-hang-muc-giai-thuong-chau-a-nam-2026-100261231093818567.htm": {
    "lead": [],
    "t": 1798698783,
@@ -77376,31 +76797,6 @@
     "washington"
    ],
    "url": "https://tuoitre.vn/cuba-cat-dut-quan-he-ngoai-giao-voi-my-washington-khuyen-cao-cong-dan-o-cuba-tru-an-tai-cho-100261228212750267.htm"
-  },
-  "tuoitre.vn/cuc-canh-sat-giao-thong-nghien-cuu-sua-nghi-dinh-168-khong-doi-mu-bao-hiem-lan-dau-co-phat-tien-100261218201407896.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "168",
-    "bao",
-    "canh",
-    "cuc",
-    "cuu",
-    "dau",
-    "dinh",
-    "doi",
-    "giao",
-    "hiem",
-    "lan",
-    "nghi",
-    "nghien",
-    "phat",
-    "sat",
-    "sua",
-    "thong",
-    "tien"
-   ],
-   "url": "https://tuoitre.vn/cuc-canh-sat-giao-thong-nghien-cuu-sua-nghi-dinh-168-khong-doi-mu-bao-hiem-lan-dau-co-phat-tien-100261218201407896.htm"
   },
   "tuoitre.vn/cuc-csgt-mo-binh-luan-bang-clip-hinh-anh-de-tiep-nhan-phan-anh-giao-thong-tren-facebook-100261229162615553.htm": {
    "lead": [],
@@ -77672,6 +77068,23 @@
     "the"
    ],
    "url": "https://tuoitre.vn/da-co-noi-gio-tap-the-cac-anh-hung-liet-si-biet-dong-sai-gon-gia-dinh-100261222145047592.htm"
+  },
+  "tuoitre.vn/da-den-luc-doanh-nghiep-cong-nghe-viet-but-pha-ra-toan-cau-100270101161129739.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "but",
+    "cau",
+    "cong",
+    "doanh",
+    "luc",
+    "nghe",
+    "nghiep",
+    "pha",
+    "toan",
+    "viet"
+   ],
+   "url": "https://tuoitre.vn/da-den-luc-doanh-nghiep-cong-nghe-viet-but-pha-ra-toan-cau-100270101161129739.htm"
   },
   "tuoitre.vn/da-den-luc-robusta-viet-thoat-mac-ca-phe-dang-gia-re-100261229175324853.htm": {
    "lead": [],
@@ -78351,25 +77764,6 @@
    ],
    "url": "https://tuoitre.vn/dac-khu-con-dao-khanh-thanh-2-cong-trinh-cung-cap-nuoc-va-xu-ly-nuoc-thai-100261219153129028.htm"
   },
-  "tuoitre.vn/dai-bieu-quoc-hoi-va-dai-bieu-hdnd-tphcm-phoi-hop-xay-dung-chinh-sach-100261218182722191.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "bieu",
-    "chinh",
-    "dai",
-    "dung",
-    "hcm",
-    "hdnd",
-    "hoi",
-    "hop",
-    "phoi",
-    "quoc",
-    "sach",
-    "xay"
-   ],
-   "url": "https://tuoitre.vn/dai-bieu-quoc-hoi-va-dai-bieu-hdnd-tphcm-phoi-hop-xay-dung-chinh-sach-100261218182722191.htm"
-  },
   "tuoitre.vn/dai-hoc-cong-nghe-dong-nai-vo-dich-giai-bong-da-phong-trao-lon-nhat-tphcm-100261227154829881.htm": {
    "lead": [],
    "t": 1798389028,
@@ -78551,6 +77945,47 @@
     "van"
    ],
    "url": "https://tuoitre.vn/dai-tuong-phan-van-giang-giao-nhiem-vu-tai-tuan-le-cap-cao-apec-cho-quan-khu-9-100261224171359156.htm"
+  },
+  "tuoitre.vn/dai-tuong-raul-castro-cuba-se-vung-buoc-tien-len-vuot-qua-moi-tro-ngai-100270101182442736.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "buoc",
+    "castro",
+    "cuba",
+    "dai",
+    "len",
+    "moi",
+    "ngai",
+    "qua",
+    "raul",
+    "tien",
+    "tro",
+    "tuong",
+    "vung",
+    "vuot"
+   ],
+   "url": "https://tuoitre.vn/dai-tuong-raul-castro-cuba-se-vung-buoc-tien-len-vuot-qua-moi-tro-ngai-100270101182442736.htm"
+  },
+  "tuoitre.vn/dak-lak-triet-xoa-duong-day-mua-ban-phao-no-nhap-lau-lien-tinh-100270101175440906.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "ban",
+    "dak",
+    "day",
+    "duong",
+    "lak",
+    "lau",
+    "lien",
+    "mua",
+    "nhap",
+    "phao",
+    "tinh",
+    "triet",
+    "xoa"
+   ],
+   "url": "https://tuoitre.vn/dak-lak-triet-xoa-duong-day-mua-ban-phao-no-nhap-lau-lien-tinh-100270101175440906.htm"
   },
   "tuoitre.vn/dan-co-dat-o-khong-duoc-xay-dung-nha-xin-loi-dan-va-cap-phep-xay-hon-3-tang-10026123121280913.htm": {
    "lead": [],
@@ -78869,6 +78304,42 @@
     "van"
    ],
    "url": "https://tuoitre.vn/dau-khuong-duy-thang-lien-tiep-3-van-tai-giai-co-nhanh-the-gioi-2026-100261227232458064.htm"
+  },
+  "tuoitre.vn/dau-nam-moi-co-ngan-hang-chao-lai-suat-tiet-kiem-toi-95-nam-100270101224021905.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "5",
+    "9",
+    "chao",
+    "dau",
+    "hang",
+    "kiem",
+    "lai",
+    "moi",
+    "ngan",
+    "suat",
+    "tiet",
+    "toi"
+   ],
+   "url": "https://tuoitre.vn/dau-nam-moi-co-ngan-hang-chao-lai-suat-tiet-kiem-toi-95-nam-100270101224021905.htm"
+  },
+  "tuoitre.vn/dau-nam-moi-nguoi-hung-than-nhon-tang-xe-trao-gao-cho-ba-con-kho-khan-100270101171220629.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "dau",
+    "gao",
+    "hung",
+    "khan",
+    "kho",
+    "moi",
+    "nhon",
+    "tang",
+    "than",
+    "trao"
+   ],
+   "url": "https://tuoitre.vn/dau-nam-moi-nguoi-hung-than-nhon-tang-xe-trao-gao-cho-ba-con-kho-khan-100270101171220629.htm"
   },
   "tuoitre.vn/day-nghe-cho-nguoi-cai-nghien-man-han-tu-phai-hoi-doanh-nghiep-can-gi-100261231190032292.htm": {
    "lead": [],
@@ -80814,21 +80285,6 @@
    ],
    "url": "https://tuoitre.vn/du-luat-chip-moi-cua-my-vi-sao-ca-trung-quoc-va-chau-au-deu-len-tieng-chi-trich-100261222190958182.htm"
   },
-  "tuoitre.vn/du-phong-hpv-o-nam-gioi-hieu-dung-de-bao-ve-minh-va-nguoi-thuong-100261218170236906.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "bao",
-    "dung",
-    "gioi",
-    "hieu",
-    "hpv",
-    "minh",
-    "phong",
-    "thuong"
-   ],
-   "url": "https://tuoitre.vn/du-phong-hpv-o-nam-gioi-hieu-dung-de-bao-ve-minh-va-nguoi-thuong-100261218170236906.htm"
-  },
   "tuoitre.vn/du-thuyen-kham-pha-alaska-ngam-ca-voi-va-song-bang-nghin-nam-100261218164654263.htm": {
    "lead": [],
    "t": 1797648187,
@@ -81064,6 +80520,22 @@
    ],
    "url": "https://tuoitre.vn/duong-nong-thon-dua-vao-su-dung-chua-day-thang-tiep-tuc-sat-lo-100261228105035258.htm"
   },
+  "tuoitre.vn/el-nino-co-the-keo-dai-den-he-2027-thoi-tiet-nuoc-ta-se-ra-sao-100270101171001501.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "2027",
+    "dai",
+    "keo",
+    "nino",
+    "nuoc",
+    "sao",
+    "the",
+    "thoi",
+    "tiet"
+   ],
+   "url": "https://tuoitre.vn/el-nino-co-the-keo-dai-den-he-2027-thoi-tiet-nuoc-ta-se-ra-sao-100270101171001501.htm"
+  },
   "tuoitre.vn/el-nino-day-nang-nong-o-nam-bo-len-dinh-diem-trong-3-thang-toi-100261224190538619.htm": {
    "lead": [],
    "t": 1798130277,
@@ -81152,6 +80624,29 @@
    ],
    "url": "https://tuoitre.vn/evnspc-ho-tro-14-ti-xay-200-nha-dai-doan-ket-cho-ho-dan-kho-khan-o-phu-quoc-10026123121351399.htm"
   },
+  "tuoitre.vn/facebooker-day-lam-giau-tan-nguyen-lap-3-doanh-nghiep-2-cong-ty-da-quyet-dinh-giai-the-100270101203619897.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "2",
+    "3",
+    "cong",
+    "day",
+    "dinh",
+    "doanh",
+    "facebooker",
+    "giai",
+    "giau",
+    "lam",
+    "lap",
+    "nghiep",
+    "nguyen",
+    "quyet",
+    "tan",
+    "the"
+   ],
+   "url": "https://tuoitre.vn/facebooker-day-lam-giau-tan-nguyen-lap-3-doanh-nghiep-2-cong-ty-da-quyet-dinh-giai-the-100270101203619897.htm"
+  },
   "tuoitre.vn/fan-mua-sao-troi-tang-wanbi-tuan-anh-gui-ten-hau-hoang-toi-nasa-100261220202400082.htm": {
    "lead": [],
    "t": 1797787741,
@@ -81222,6 +80717,25 @@
    ],
    "url": "https://tuoitre.vn/gan-1000-nguoi-cung-chay-ben-dong-song-tien-100261231111532017.htm"
   },
+  "tuoitre.vn/gan-11-ti-dong-ho-tro-gia-dinh-nu-cong-nhan-tu-vong-trong-vu-no-nha-xuong-o-tphcm-100270101180036914.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "1",
+    "cong",
+    "dinh",
+    "dong",
+    "gan",
+    "gia",
+    "hcm",
+    "nha",
+    "nhan",
+    "tro",
+    "vong",
+    "xuong"
+   ],
+   "url": "https://tuoitre.vn/gan-11-ti-dong-ho-tro-gia-dinh-nu-cong-nhan-tu-vong-trong-vu-no-nha-xuong-o-tphcm-100270101180036914.htm"
+  },
   "tuoitre.vn/gan-25-trieu-luot-khach-du-festival-hoa-da-lat-2026-100261231224853324.htm": {
    "lead": [],
    "t": 1798751911,
@@ -81258,6 +80772,25 @@
     "tuan"
    ],
    "url": "https://tuoitre.vn/gan-300-co-phieu-nghi-giao-dich-hai-ngay-trong-tuan-toi-nha-dau-tu-can-luu-y-gi-100261220113645033.htm"
+  },
+  "tuoitre.vn/gaza-don-nam-moi-trong-dau-thuong-israel-tan-cong-it-nhat-18-nguoi-thiet-mang-10027010122553363.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "18",
+    "cong",
+    "dau",
+    "don",
+    "gaza",
+    "israel",
+    "mang",
+    "moi",
+    "nhat",
+    "tan",
+    "thiet",
+    "thuong"
+   ],
+   "url": "https://tuoitre.vn/gaza-don-nam-moi-trong-dau-thuong-israel-tan-cong-it-nhat-18-nguoi-thiet-mang-10027010122553363.htm"
   },
   "tuoitre.vn/gelex-bat-tay-hop-tac-quoc-te-linh-vuc-blockchain-va-tai-chinh-so-100261225201812189.htm": {
    "lead": [],
@@ -81544,26 +81077,6 @@
     "van"
    ],
    "url": "https://tuoitre.vn/gia-tri-cua-cong-nghiep-van-hoa-nhin-tu-chuoi-su-kien-bigbang-100261225120644903.htm"
-  },
-  "tuoitre.vn/gia-vang-bien-dong-manh-do-ap-luc-lai-suat-ve-nguong-3650-usd-ounce-100261219001815338.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "3",
-    "650",
-    "bien",
-    "dong",
-    "gia",
-    "lai",
-    "luc",
-    "manh",
-    "nguong",
-    "ounce",
-    "suat",
-    "usd",
-    "vang"
-   ],
-   "url": "https://tuoitre.vn/gia-vang-bien-dong-manh-do-ap-luc-lai-suat-ve-nguong-3650-usd-ounce-100261219001815338.htm"
   },
   "tuoitre.vn/gia-vang-giam-tuan-thu-2-lien-tiep-roi-xa-nguong-3700-usd-ounce-100261220184718457.htm": {
    "lead": [],
@@ -82072,6 +81585,24 @@
    ],
    "url": "https://tuoitre.vn/giam-tai-chuong-trinh-giao-duc-tang-niem-vui-hoc-tap-cho-hoc-sinh-100261219174815372.htm"
   },
+  "tuoitre.vn/gian-lan-thi-cu-ca-nhan-co-the-bi-phat-den-50-trieu-dong-to-chuc-bi-phat-den-100-trieu-dong-100270101194100189.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "100",
+    "50",
+    "chuc",
+    "dong",
+    "gian",
+    "lan",
+    "nhan",
+    "phat",
+    "the",
+    "thi",
+    "trieu"
+   ],
+   "url": "https://tuoitre.vn/gian-lan-thi-cu-ca-nhan-co-the-bi-phat-den-50-trieu-dong-to-chuc-bi-phat-den-100-trieu-dong-100270101194100189.htm"
+  },
   "tuoitre.vn/giang-sinh-lam-mon-gio-heo-ham-hat-de-cao-bang-100261222102429476.htm": {
    "lead": [],
    "t": 1797994154,
@@ -82350,26 +81881,6 @@
     "zendaya"
    ],
    "url": "https://tuoitre.vn/gu-thoi-trang-dong-dieu-cua-timothee-chalamet-va-zendaya-10026122211324746.htm"
-  },
-  "tuoitre.vn/ha-noi-co-the-xuong-9-do-c-gio-mua-tang-cuong-mien-bac-ret-dam-ret-hai-100261218173548018.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "9",
-    "bac",
-    "cuong",
-    "dam",
-    "gio",
-    "hai",
-    "mien",
-    "mua",
-    "noi",
-    "ret",
-    "tang",
-    "the",
-    "xuong"
-   ],
-   "url": "https://tuoitre.vn/ha-noi-co-the-xuong-9-do-c-gio-mua-tang-cuong-mien-bac-ret-dam-ret-hai-100261218173548018.htm"
   },
   "tuoitre.vn/ha-noi-de-xuat-nghien-cuu-mot-so-tuyen-duong-cho-o-to-chay-ngam-100261220101315487.htm": {
    "lead": [],
@@ -83481,23 +82992,6 @@
    ],
    "url": "https://tuoitre.vn/hlv-harry-kewell-clb-ha-noi-tu-dang-chien-thang-cho-nam-dinh-100261221221934588.htm"
   },
-  "tuoitre.vn/hlv-hoang-anh-gia-lai-noi-trong-tai-thien-vi-the-cong-viettel-100261218221403387.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "anh",
-    "cong",
-    "gia",
-    "hlv",
-    "hoang",
-    "lai",
-    "noi",
-    "the",
-    "thien",
-    "viettel"
-   ],
-   "url": "https://tuoitre.vn/hlv-hoang-anh-gia-lai-noi-trong-tai-thien-vi-the-cong-viettel-100261218221403387.htm"
-  },
   "tuoitre.vn/hlv-kim-sang-sik-du-kien-ky-hop-dong-3-nam-voi-vff-trong-thang-1-2027-100261229195601721.htm": {
    "lead": [],
    "t": 1798566631,
@@ -84109,25 +83603,6 @@
    ],
    "url": "https://tuoitre.vn/hoi-nha-bao-tphcm-to-chuc-toa-dam-lam-ro-nhung-diem-moi-cua-luat-bao-chi-nam-2025-100261219125001358.htm"
   },
-  "tuoitre.vn/hoi-thao-quoc-te-ve-toan-ung-dung-quy-tu-nha-khoa-hoc-tu-12-quoc-gia-10026121817011839.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "12",
-    "dung",
-    "gia",
-    "hoc",
-    "hoi",
-    "khoa",
-    "nha",
-    "quoc",
-    "quy",
-    "thao",
-    "toan",
-    "ung"
-   ],
-   "url": "https://tuoitre.vn/hoi-thao-quoc-te-ve-toan-ung-dung-quy-tu-nha-khoa-hoc-tu-12-quoc-gia-10026121817011839.htm"
-  },
   "tuoitre.vn/hon-10-ngay-nua-dang-dan-chu-kiem-soat-thuong-vien-my-so-phan-de-cu-cua-ong-hung-cao-ra-sao-100261222001151963.htm": {
    "lead": [],
    "t": 1797908064,
@@ -84307,28 +83782,6 @@
     "vuot"
    ],
    "url": "https://tuoitre.vn/hon-400-thanh-thieu-nien-khuyet-tat-tham-gia-le-hoi-vuot-song-100261227122300594.htm"
-  },
-  "tuoitre.vn/hon-4400-sinh-vien-truong-dh-nguyen-tat-thanh-hoc-tai-toa-soan-bao-tuoi-tre-10026121818320688.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "4",
-    "400",
-    "bao",
-    "hoc",
-    "hon",
-    "nguyen",
-    "sinh",
-    "soan",
-    "tat",
-    "thanh",
-    "toa",
-    "tre",
-    "truong",
-    "tuoi",
-    "vien"
-   ],
-   "url": "https://tuoitre.vn/hon-4400-sinh-vien-truong-dh-nguyen-tat-thanh-hoc-tai-toa-soan-bao-tuoi-tre-10026121818320688.htm"
   },
   "tuoitre.vn/hon-500000-hoc-sinh-cuoi-cap-tphcm-buoc-vao-ky-kiem-tra-dau-tien-theo-de-chung-100261221090908822.htm": {
    "lead": [],
@@ -84923,27 +84376,6 @@
    ],
    "url": "https://tuoitre.vn/keu-goi-nha-thu-phap-ca-nuoc-gui-tang-thu-phap-cau-doi-tet-cho-bo-doi-hai-quan-100261225200625086.htm"
   },
-  "tuoitre.vn/khach-check-in-som-roi-di-tre-bi-doi-phi-khach-san-giao-phong-muon-thi-moi-ly-nuoc-100261218164515244.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "check",
-    "doi",
-    "giao",
-    "khach",
-    "moi",
-    "muon",
-    "nuoc",
-    "phi",
-    "phong",
-    "roi",
-    "san",
-    "som",
-    "thi",
-    "tre"
-   ],
-   "url": "https://tuoitre.vn/khach-check-in-som-roi-di-tre-bi-doi-phi-khach-san-giao-phong-muon-thi-moi-ly-nuoc-100261218164515244.htm"
-  },
   "tuoitre.vn/khach-hang-acb-lien-tiep-trung-iphone-18-pro-max-va-tien-thuong-100261223140723176.htm": {
    "lead": [],
    "t": 1798019195,
@@ -84977,6 +84409,27 @@
     "tang"
    ],
    "url": "https://tuoitre.vn/khach-quoc-te-bat-ngo-khi-duoc-tang-hoa-qua-khi-den-ha-noi-100270101112802345.htm"
+  },
+  "tuoitre.vn/khach-quoc-te-me-bien-xanh-cat-trang-nang-vang-va-kham-pha-van-hoa-tren-dao-phu-quoc-100270101192554361.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "bien",
+    "cat",
+    "dao",
+    "hoa",
+    "khach",
+    "kham",
+    "nang",
+    "pha",
+    "phu",
+    "quoc",
+    "trang",
+    "van",
+    "vang",
+    "xanh"
+   ],
+   "url": "https://tuoitre.vn/khach-quoc-te-me-bien-xanh-cat-trang-nang-vang-va-kham-pha-van-hoa-tren-dao-phu-quoc-100270101192554361.htm"
   },
   "tuoitre.vn/khach-san-kin-tiec-giang-sinh-khach-van-manh-tay-chi-cho-trai-nghiem-100261224201454738.htm": {
    "lead": [],
@@ -85034,6 +84487,26 @@
     "vinh"
    ],
    "url": "https://tuoitre.vn/khach-tay-thich-kham-pha-doi-song-nguoi-khmer-o-vinh-long-100261227144101287.htm"
+  },
+  "tuoitre.vn/khai-tru-dang-nguyen-tong-giam-doc-cong-ty-cao-su-da-nang-va-2-cuu-can-bo-so-100270101172652624.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "2",
+    "can",
+    "cao",
+    "cong",
+    "cuu",
+    "dang",
+    "doc",
+    "giam",
+    "khai",
+    "nang",
+    "nguyen",
+    "tong",
+    "tru"
+   ],
+   "url": "https://tuoitre.vn/khai-tru-dang-nguyen-tong-giam-doc-cong-ty-cao-su-da-nang-va-2-cuu-can-bo-so-100270101172652624.htm"
   },
   "tuoitre.vn/khai-truong-bep-an-hoc-duong-cho-hon-1000-hoc-sinh-vung-bien-gioi-100261221165109357.htm": {
    "lead": [],
@@ -85721,6 +85194,21 @@
    ],
    "url": "https://tuoitre.vn/khong-khi-lanh-ret-dam-ret-hai-co-gia-tang-trong-mot-thang-toi-10026122116364521.htm"
   },
+  "tuoitre.vn/khong-khi-lanh-tang-cuong-mien-bac-ret-sau-hon-tu-ngay-mai-100270101173135911.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "bac",
+    "cuong",
+    "hon",
+    "lanh",
+    "mai",
+    "mien",
+    "ret",
+    "tang"
+   ],
+   "url": "https://tuoitre.vn/khong-khi-lanh-tang-cuong-mien-bac-ret-sau-hon-tu-ngay-mai-100270101173135911.htm"
+  },
   "tuoitre.vn/khong-nen-de-nguoi-dan-phai-go-nhieu-cua-de-chung-minh-minh-khong-no-thue-100261221161051466.htm": {
    "lead": [],
    "t": 1797858876,
@@ -85844,6 +85332,39 @@
     "thong"
    ],
    "url": "https://tuoitre.vn/kim-long-motor-lap-he-thong-phan-phoi-tai-myanmar-ban-giao-them-100-xe-buyt-dien-10026122918443669.htm"
+  },
+  "tuoitre.vn/kim-tu-long-la-bau-ganh-hat-trong-dinh-coi-am-ai-se-la-quan-quan-tai-tu-miet-vuon-2026-100270101154345171.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "2026",
+    "bau",
+    "coi",
+    "dinh",
+    "ganh",
+    "hat",
+    "kim",
+    "long",
+    "miet",
+    "quan",
+    "vuon"
+   ],
+   "url": "https://tuoitre.vn/kim-tu-long-la-bau-ganh-hat-trong-dinh-coi-am-ai-se-la-quan-quan-tai-tu-miet-vuon-2026-100270101154345171.htm"
+  },
+  "tuoitre.vn/ky-nghi-ngan-nhu-cau-du-lich-tet-duong-lich-van-tang-100270101190351763.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "cau",
+    "duong",
+    "lich",
+    "ngan",
+    "nghi",
+    "tang",
+    "tet",
+    "van"
+   ],
+   "url": "https://tuoitre.vn/ky-nghi-ngan-nhu-cau-du-lich-tet-duong-lich-van-tang-100270101190351763.htm"
   },
   "tuoitre.vn/ky-thu-canh-cat-bay-trang-xoa-tren-bai-bien-da-nang-100261220131520264.htm": {
    "lead": [
@@ -86223,20 +85744,6 @@
    ],
    "url": "https://tuoitre.vn/lan-dau-tien-trong-lich-su-lien-hop-quoc-khong-the-bau-tong-thu-ky-dung-han-100261222073635773.htm"
   },
-  "tuoitre.vn/lan-dau-trong-72-nam-so-nguoi-di-cu-khoi-my-cao-hon-nguoi-nhap-cu-100261218193832169.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "72",
-    "cao",
-    "dau",
-    "hon",
-    "khoi",
-    "lan",
-    "nhap"
-   ],
-   "url": "https://tuoitre.vn/lan-dau-trong-72-nam-so-nguoi-di-cu-khoi-my-cao-hon-nguoi-nhap-cu-100261218193832169.htm"
-  },
   "tuoitre.vn/lang-hoa-cuc-mien-trung-thap-thom-truoc-tet-100261223133005995.htm": {
    "lead": [],
    "t": 1798019195,
@@ -86612,6 +86119,50 @@
    ],
    "url": "https://tuoitre.vn/lich-truc-tiep-bong-da-chau-au-ngay-19-12-liverpool-gap-tottenham-barca-ra-san-10026121818314418.htm"
   },
+  "tuoitre.vn/lich-truc-tiep-bong-da-chau-au-ngay-2-1-man-united-dau-brighton-arsenal-va-barca-ra-san-100270101212153734.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "1",
+    "2",
+    "arsenal",
+    "barca",
+    "bong",
+    "brighton",
+    "chau",
+    "dau",
+    "lich",
+    "man",
+    "san",
+    "tiep",
+    "truc",
+    "united"
+   ],
+   "url": "https://tuoitre.vn/lich-truc-tiep-bong-da-chau-au-ngay-2-1-man-united-dau-brighton-arsenal-va-barca-ra-san-100270101212153734.htm"
+  },
+  "tuoitre.vn/lich-truc-tiep-vong-16-doi-cup-quoc-gia-cho-xuan-son-ra-mat-clb-cong-an-nhan-dan-100261231225643113.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "16",
+    "clb",
+    "cong",
+    "cup",
+    "dan",
+    "doi",
+    "gia",
+    "lich",
+    "mat",
+    "nhan",
+    "quoc",
+    "son",
+    "tiep",
+    "truc",
+    "vong",
+    "xuan"
+   ],
+   "url": "https://tuoitre.vn/lich-truc-tiep-vong-16-doi-cup-quoc-gia-cho-xuan-son-ra-mat-clb-cong-an-nhan-dan-100261231225643113.htm"
+  },
   "tuoitre.vn/lien-doan-luat-su-viet-nam-chu-trong-nang-cao-chat-luong-luat-su-khong-chay-theo-so-luong-10026121810444785.htm": {
    "lead": [],
    "t": 1797648187,
@@ -86628,23 +86179,6 @@
     "viet"
    ],
    "url": "https://tuoitre.vn/lien-doan-luat-su-viet-nam-chu-trong-nang-cao-chat-luong-luat-su-khong-chay-theo-so-luong-10026121810444785.htm"
-  },
-  "tuoitre.vn/lien-doanh-nhat-ban-khoi-dong-du-an-nau-bia-ngoai-vu-tru-100261218201919686.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "ban",
-    "bia",
-    "doanh",
-    "dong",
-    "khoi",
-    "lien",
-    "nau",
-    "ngoai",
-    "nhat",
-    "tru"
-   ],
-   "url": "https://tuoitre.vn/lien-doanh-nhat-ban-khoi-dong-du-an-nau-bia-ngoai-vu-tru-100261218201919686.htm"
   },
   "tuoitre.vn/lien-hop-quoc-can-nhac-bo-nhiem-tong-thu-ky-lam-thoi-100261220090033943.htm": {
    "lead": [],
@@ -87036,22 +86570,6 @@
    ],
    "url": "https://tuoitre.vn/luong-tim-kiem-da-nang-tu-anh-my-canada-tang-vot-huong-toi-moc-10-trieu-khach-quoc-te-vao-2027-100261219103528924.htm"
   },
-  "tuoitre.vn/ly-do-de-xuat-lui-khai-thac-san-bay-long-thanh-den-thang-10-nam-sau-100261218200707846.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "10",
-    "bay",
-    "khai",
-    "long",
-    "lui",
-    "san",
-    "thac",
-    "thanh",
-    "xuat"
-   ],
-   "url": "https://tuoitre.vn/ly-do-de-xuat-lui-khai-thac-san-bay-long-thanh-den-thang-10-nam-sau-100261218200707846.htm"
-  },
   "tuoitre.vn/mac-benh-la-la-ca-thu-2-the-gioi-kim-nha-bac-tin-keu-goi-tien-100261221083338959.htm": {
    "lead": [],
    "t": 1797830061,
@@ -87363,6 +86881,26 @@
     "van"
    ],
    "url": "https://tuoitre.vn/metro-ben-thanh-tham-luong-hoan-thanh-tuong-than-chinh-ga-pham-van-bach-100261227144207972.htm"
+  },
+  "tuoitre.vn/metro-so-1-tphcm-don-hon-108000-luot-khach-dip-tet-duong-lich-100270101174014289.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "000",
+    "1",
+    "108",
+    "dip",
+    "don",
+    "duong",
+    "hcm",
+    "hon",
+    "khach",
+    "lich",
+    "luot",
+    "metro",
+    "tet"
+   ],
+   "url": "https://tuoitre.vn/metro-so-1-tphcm-don-hon-108000-luot-khach-dip-tet-duong-lich-100270101174014289.htm"
   },
   "tuoitre.vn/metro-so-1-tphcm-mien-ve-ngay-1-1-2027-chay-them-chuyen-phuc-vu-nguoi-dan-don-nam-moi-10026122920324376.htm": {
    "lead": [],
@@ -87798,23 +87336,6 @@
    ],
    "url": "https://tuoitre.vn/mr-pips-shark-binh-va-170-bi-cao-khac-xin-giam-an-bo-me-mr-pips-xin-huong-an-treo-10026122523361698.htm"
   },
-  "tuoitre.vn/msd-ky-niem-30-nam-cam-ket-dong-hanh-cung-y-te-viet-nam-trong-thap-ky-toi-100261218174431508.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "30",
-    "cam",
-    "dong",
-    "hanh",
-    "ket",
-    "msd",
-    "niem",
-    "thap",
-    "toi",
-    "viet"
-   ],
-   "url": "https://tuoitre.vn/msd-ky-niem-30-nam-cam-ket-dong-hanh-cung-y-te-viet-nam-trong-thap-ky-toi-100261218174431508.htm"
-  },
   "tuoitre.vn/mua-it-kim-cuong-lam-qua-tro-thanh-hien-thuc-vi-kim-cuong-nhan-tao-trung-quoc-re-qua-100261227150817489.htm": {
    "lead": [],
    "t": 1798389028,
@@ -87905,6 +87426,17 @@
     "vao"
    ],
    "url": "https://tuoitre.vn/mua-xe-7-cho-nao-duoi-1-ti-dong-dip-tet-khong-chi-nhin-vao-gia-ban-100261226083126645.htm"
+  },
+  "tuoitre.vn/my-chan-cua-xe-trung-quoc-ai-mung-ai-lo-100270101210025733.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "chan",
+    "mung",
+    "quoc",
+    "trung"
+   ],
+   "url": "https://tuoitre.vn/my-chan-cua-xe-trung-quoc-ai-mung-ai-lo-100270101210025733.htm"
   },
   "tuoitre.vn/my-chinh-thuc-cam-xe-trung-quoc-15-nam-co-the-keo-dai-vo-thoi-han-100270101074633442.htm": {
    "lead": [],
@@ -88243,24 +87775,6 @@
    ],
    "url": "https://tuoitre.vn/nam-dinh-mui-2027-khong-co-ngay-30-tet-mung-1-tet-co-nhat-thuc-10026122713505986.htm"
   },
-  "tuoitre.vn/nam-sinh-thpt-chuyen-le-quy-don-da-nang-duoc-tang-huan-chuong-lao-dong-100261218193241849.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "chuong",
-    "chuyen",
-    "don",
-    "dong",
-    "huan",
-    "lao",
-    "nang",
-    "quy",
-    "sinh",
-    "tang",
-    "thpt"
-   ],
-   "url": "https://tuoitre.vn/nam-sinh-thpt-chuyen-le-quy-don-da-nang-duoc-tang-huan-chuong-lao-dong-100261218193241849.htm"
-  },
   "tuoitre.vn/nang-gia-tri-ca-phe-viet-bang-chinh-van-hoa-ca-phe-10026122418050356.htm": {
    "lead": [],
    "t": 1798130277,
@@ -88563,22 +88077,23 @@
    ],
    "url": "https://tuoitre.vn/nga-to-ukraine-phong-hon-200-drone-va-ten-lua-nham-vao-cau-crimea-10026122016422716.htm"
   },
-  "tuoitre.vn/nga-to-ukraine-tan-cong-cau-crimea-ngay-truoc-cac-dot-ngung-ban-dip-le-100261218193622236.htm": {
+  "tuoitre.vn/nga-ukraine-to-nhau-vi-pham-lenh-ngung-ban-nam-moi-hang-nghin-lan-100270101205857982.htm": {
    "lead": [],
-   "t": 1797623966,
+   "t": 1798847149,
    "title": [
     "ban",
-    "cau",
-    "cong",
-    "crimea",
-    "dip",
-    "dot",
+    "hang",
+    "lan",
+    "lenh",
+    "moi",
     "nga",
+    "nghin",
     "ngung",
-    "tan",
+    "nhau",
+    "pham",
     "ukraine"
    ],
-   "url": "https://tuoitre.vn/nga-to-ukraine-tan-cong-cau-crimea-ngay-truoc-cac-dot-ngung-ban-dip-le-100261218193622236.htm"
+   "url": "https://tuoitre.vn/nga-ukraine-to-nhau-vi-pham-lenh-ngung-ban-nam-moi-hang-nghin-lan-100270101205857982.htm"
   },
   "tuoitre.vn/nga-ukraine-trao-doi-them-350-tu-binh-moi-ben-truoc-dip-nam-moi-1002612302201262.htm": {
    "lead": [],
@@ -88698,27 +88213,27 @@
    ],
    "url": "https://tuoitre.vn/ngam-nhung-khoanh-khac-phao-hoa-ruc-ro-chao-nam-2027-tren-khap-viet-nam-100261231203825146.htm"
   },
-  "tuoitre.vn/ngan-hang-nha-nuoc-de-xuat-nang-han-muc-cho-vay-tieu-dung-len-400-trieu-dong-nguoi-10026121818511017.htm": {
+  "tuoitre.vn/ngan-hang-phai-dap-ung-nhu-cau-thanh-toan-dip-tet-ngan-chan-giao-dich-lua-dao-100270101181403869.htm": {
    "lead": [],
-   "t": 1797623966,
+   "t": 1798847149,
    "title": [
-    "400",
-    "dong",
-    "dung",
-    "han",
+    "cau",
+    "chan",
+    "dao",
+    "dap",
+    "dich",
+    "dip",
+    "giao",
     "hang",
-    "len",
-    "muc",
-    "nang",
+    "lua",
     "ngan",
-    "nha",
-    "nuoc",
-    "tieu",
-    "trieu",
-    "vay",
-    "xuat"
+    "phai",
+    "tet",
+    "thanh",
+    "toan",
+    "ung"
    ],
-   "url": "https://tuoitre.vn/ngan-hang-nha-nuoc-de-xuat-nang-han-muc-cho-vay-tieu-dung-len-400-trieu-dong-nguoi-10026121818511017.htm"
+   "url": "https://tuoitre.vn/ngan-hang-phai-dap-ung-nhu-cau-thanh-toan-dip-tet-ngan-chan-giao-dich-lua-dao-100270101181403869.htm"
   },
   "tuoitre.vn/ngan-hang-rao-ban-khoan-no-gan-439-ti-cua-ba-huan-long-an-tai-san-the-chap-co-trai-ga-co-phan-100261228210528218.htm": {
    "lead": [],
@@ -90124,25 +89639,6 @@
    ],
    "url": "https://tuoitre.vn/nhan-rong-tren-toan-quoc-mo-hinh-nguoi-dan-goi-xe-cap-cuu-tren-app-100261224185744544.htm"
   },
-  "tuoitre.vn/nhan-vien-thieu-ky-nang-bao-mat-la-lo-hong-lon-nhat-cua-doanh-nghiep-viet-100261218162358424.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "bao",
-    "doanh",
-    "hong",
-    "lon",
-    "mat",
-    "nang",
-    "nghiep",
-    "nhan",
-    "nhat",
-    "thieu",
-    "vien",
-    "viet"
-   ],
-   "url": "https://tuoitre.vn/nhan-vien-thieu-ky-nang-bao-mat-la-lo-hong-lon-nhat-cua-doanh-nghiep-viet-100261218162358424.htm"
-  },
   "tuoitre.vn/nhap-canh-20-giay-o-tan-son-nhat-nhanh-den-bat-ngo-100270101130213559.htm": {
    "lead": [],
    "t": 1798797121,
@@ -91064,6 +90560,27 @@
     "vien"
    ],
    "url": "https://tuoitre.vn/nu-dien-vien-san-khau-trong-cuoc-dua-kho-doan-cua-mai-vang-10026122713455398.htm"
+  },
+  "tuoitre.vn/nu-hacker-23-tuoi-bi-truy-na-vi-nghi-tan-cong-he-thong-tu-lanh-hang-tram-sieu-thi-chau-au-100270101212854561.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "23",
+    "chau",
+    "cong",
+    "hacker",
+    "hang",
+    "lanh",
+    "nghi",
+    "sieu",
+    "tan",
+    "thi",
+    "thong",
+    "tram",
+    "truy",
+    "tuoi"
+   ],
+   "url": "https://tuoitre.vn/nu-hacker-23-tuoi-bi-truy-na-vi-nghi-tan-cong-he-thong-tu-lanh-hang-tram-sieu-thi-chau-au-100270101212854561.htm"
   },
   "tuoitre.vn/nu-nghi-si-gay-tranh-cai-khi-noi-tu-chuc-som-de-tiet-kiem-tien-thue-cho-dan-100261222092006527.htm": {
    "lead": [],
@@ -92143,28 +91660,6 @@
    ],
    "url": "https://tuoitre.vn/phu-nhan-ngo-phuong-ly-tham-du-cac-hoat-dong-ngoai-giao-van-hoa-tai-thai-lan-100261222210640362.htm"
   },
-  "tuoitre.vn/phu-nhan-ngo-phuong-ly-tham-du-chuoi-hoat-dong-ngoai-giao-van-hoa-tai-singapore-va-thai-lan-100261218185755643.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "chuoi",
-    "dong",
-    "giao",
-    "hoa",
-    "hoat",
-    "lan",
-    "ngo",
-    "ngoai",
-    "nhan",
-    "phu",
-    "phuong",
-    "singapore",
-    "thai",
-    "tham",
-    "van"
-   ],
-   "url": "https://tuoitre.vn/phu-nhan-ngo-phuong-ly-tham-du-chuoi-hoat-dong-ngoai-giao-van-hoa-tai-singapore-va-thai-lan-100261218185755643.htm"
-  },
   "tuoitre.vn/phu-nhan-ngo-phuong-ly-va-cuoc-hen-cua-my-thuat-viet-nam-tai-singapore-100261221182426678.htm": {
    "lead": [],
    "t": 1797889446,
@@ -92527,21 +92022,6 @@
    ],
    "url": "https://tuoitre.vn/plx247-petrolimex-tiep-suc-cho-nhung-hanh-trinh-duong-dai-100261229151209605.htm"
   },
-  "tuoitre.vn/porsche-cayenne-cu-duoc-thanh-ly-voi-gia-chi-tu-400-trieu-dong-100261218145740891.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "400",
-    "cayenne",
-    "chi",
-    "dong",
-    "gia",
-    "porsche",
-    "thanh",
-    "trieu"
-   ],
-   "url": "https://tuoitre.vn/porsche-cayenne-cu-duoc-thanh-ly-voi-gia-chi-tu-400-trieu-dong-100261218145740891.htm"
-  },
   "tuoitre.vn/prudential-viet-nam-mang-khong-gian-doc-sach-qua-giang-sinh-den-hai-benh-vien-nhi-100261224172425559.htm": {
    "lead": [],
    "t": 1798130277,
@@ -92867,21 +92347,6 @@
    ],
    "url": "https://tuoitre.vn/quyt-hong-can-tho-mat-mua-van-hut-khach-nho-mo-hinh-1-vuon-2-nguon-thu-100261226152347373.htm"
   },
-  "tuoitre.vn/quyt-hong-o-nui-cam-tat-bat-vao-vu-tet-100261218161606782.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "bat",
-    "cam",
-    "hong",
-    "nui",
-    "quyt",
-    "tat",
-    "tet",
-    "vao"
-   ],
-   "url": "https://tuoitre.vn/quyt-hong-o-nui-cam-tat-bat-vao-vu-tet-100261218161606782.htm"
-  },
   "tuoitre.vn/ra-mat-bo-tem-ky-niem-50-nam-thanh-pho-mang-ten-bac-100261226184940427.htm": {
    "lead": [],
    "t": 1798296553,
@@ -93128,6 +92593,22 @@
     "yeu"
    ],
    "url": "https://tuoitre.vn/roi-mat-khoi-man-hinh-thuong-thuc-mot-bua-ngon-chinh-la-yeu-ban-than-100261229202327071.htm"
+  },
+  "tuoitre.vn/ron-rang-festival-ben-song-nhat-le-trong-ngay-dau-nam-moi-2027-100270101190011228.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "2027",
+    "ben",
+    "dau",
+    "festival",
+    "moi",
+    "nhat",
+    "rang",
+    "ron",
+    "song"
+   ],
+   "url": "https://tuoitre.vn/ron-rang-festival-ben-song-nhat-le-trong-ngay-dau-nam-moi-2027-100270101190011228.htm"
   },
   "tuoitre.vn/ronaldo-con-trai-toi-me-mbappe-hon-ca-cha-100261229061203013.htm": {
    "lead": [],
@@ -94219,6 +93700,24 @@
    ],
    "url": "https://tuoitre.vn/spacex-nhan-bang-sang-che-dung-tia-laser-giam-nghen-mang-4g-100261227134810753.htm"
   },
+  "tuoitre.vn/spider-man-avengers-secret-wars-va-top-5-phim-duoc-mong-cho-nhat-nam-2027-100270101163711356.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "2027",
+    "5",
+    "avengers",
+    "man",
+    "mong",
+    "nhat",
+    "phim",
+    "secret",
+    "spider",
+    "top",
+    "wars"
+   ],
+   "url": "https://tuoitre.vn/spider-man-avengers-secret-wars-va-top-5-phim-duoc-mong-cho-nhat-nam-2027-100270101163711356.htm"
+  },
   "tuoitre.vn/stand-by-me-doraemon-canh-bac-3d-tung-mot-thoi-gay-tranh-cai-cua-doraemon-100261227131153894.htm": {
    "lead": [],
    "t": 1798389028,
@@ -94308,26 +93807,6 @@
     "viet"
    ],
    "url": "https://tuoitre.vn/su-giup-do-cua-viet-nam-tao-tien-de-de-campuchia-co-hoa-binh-on-dinh-va-phat-trien-ngay-nay-100261221222518489.htm"
-  },
-  "tuoitre.vn/sua-chuong-trinh-ngu-van-theo-huong-giam-tai-so-luong-do-kho-o-tung-bac-hoc-ra-sao-100261218191057064.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "bac",
-    "chuong",
-    "giam",
-    "hoc",
-    "huong",
-    "kho",
-    "luong",
-    "ngu",
-    "sao",
-    "sua",
-    "trinh",
-    "tung",
-    "van"
-   ],
-   "url": "https://tuoitre.vn/sua-chuong-trinh-ngu-van-theo-huong-giam-tai-so-luong-do-kho-o-tung-bac-hoc-ra-sao-100261218191057064.htm"
   },
   "tuoitre.vn/suc-khoe-cac-nan-nhan-trong-vu-chay-nha-o-hem-ly-thuong-kiet-tphcm-hien-ra-sao-100261225121355352.htm": {
    "lead": [],
@@ -94500,6 +93979,26 @@
     "trieu"
    ],
    "url": "https://tuoitre.vn/tai-khoan-bong-nhan-832-trieu-dong-nguoi-dan-ong-o-da-nang-lien-bao-cong-an-100261224115508108.htm"
+  },
+  "tuoitre.vn/tai-nan-giao-thong-ngay-dau-nam-giam-gan-46-xu-ly-hon-15300-truong-hop-vi-pham-100270101182054794.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "15",
+    "300",
+    "46",
+    "dau",
+    "gan",
+    "giam",
+    "giao",
+    "hon",
+    "hop",
+    "nan",
+    "pham",
+    "thong",
+    "truong"
+   ],
+   "url": "https://tuoitre.vn/tai-nan-giao-thong-ngay-dau-nam-giam-gan-46-xu-ly-hon-15300-truong-hop-vi-pham-100270101182054794.htm"
   },
   "tuoitre.vn/tai-xe-xe-buyt-bat-ngo-dot-quy-lai-phu-chay-thang-xe-vao-benh-vien-kip-thoi-dua-di-cap-cuu-100261228075038416.htm": {
    "lead": [],
@@ -94736,6 +94235,21 @@
     "trua"
    ],
    "url": "https://tuoitre.vn/tang-tien-ho-tro-an-trua-cho-mot-so-nhom-tre-mam-non-len-360000-dong-thang-100261218223139739.htm"
+  },
+  "tuoitre.vn/tau-bao-ve-bo-bien-an-do-den-tphcm-xong-dat-dau-nam-2027-100270101164343331.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "2027",
+    "bao",
+    "bien",
+    "dat",
+    "dau",
+    "hcm",
+    "tau",
+    "xong"
+   ],
+   "url": "https://tuoitre.vn/tau-bao-ve-bo-bien-an-do-den-tphcm-xong-dat-dau-nam-2027-100270101164343331.htm"
   },
   "tuoitre.vn/tau-hang-mac-can-41-ngay-chua-duoc-giai-cuu-quang-ngai-yeu-cau-khan-truong-xu-ly-100261221145551176.htm": {
    "lead": [],
@@ -95395,26 +94909,6 @@
    ],
    "url": "https://tuoitre.vn/thay-tro-que-tran-nguyen-van-khoi-tai-ngo-sau-9-nam-100261219122715292.htm"
   },
-  "tuoitre.vn/the-cong-viettel-bi-hoang-anh-gia-lai-cam-hoa-17-tran-lien-tiep-khong-thang-100261218215306717.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "17",
-    "anh",
-    "cam",
-    "cong",
-    "gia",
-    "hoa",
-    "hoang",
-    "lai",
-    "lien",
-    "the",
-    "tiep",
-    "tran",
-    "viettel"
-   ],
-   "url": "https://tuoitre.vn/the-cong-viettel-bi-hoang-anh-gia-lai-cam-hoa-17-tran-lien-tiep-khong-thang-100261218215306717.htm"
-  },
   "tuoitre.vn/the-gioi-chia-tay-nam-2026-day-bien-dong-mong-nam-2027-on-hoa-binh-yen-10026123109534384.htm": {
    "lead": [],
    "t": 1798698783,
@@ -95488,29 +94982,6 @@
     "tho"
    ],
    "url": "https://tuoitre.vn/them-2000-suat-kham-suc-khoe-mien-phi-den-phu-tho-100261219213531491.htm"
-  },
-  "tuoitre.vn/them-giai-phap-bao-ve-sinh-vien-ky-tuc-xa-dai-hoc-quoc-gia-tphcm-truoc-lua-dao-truc-tuyen-100261218172811054.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "bao",
-    "dai",
-    "dao",
-    "gia",
-    "giai",
-    "hcm",
-    "hoc",
-    "lua",
-    "phap",
-    "quoc",
-    "sinh",
-    "them",
-    "truc",
-    "tuc",
-    "tuyen",
-    "vien"
-   ],
-   "url": "https://tuoitre.vn/them-giai-phap-bao-ve-sinh-vien-ky-tuc-xa-dai-hoc-quoc-gia-tphcm-truoc-lua-dao-truc-tuyen-100261218172811054.htm"
   },
   "tuoitre.vn/them-lanh-dao-xin-tu-nhiem-pnj-tinh-thu-gon-hoi-dong-quan-tri-con-5-nguoi-100261230193646287.htm": {
    "lead": [],
@@ -95754,6 +95225,25 @@
     "van"
    ],
    "url": "https://tuoitre.vn/thoi-tiet-hom-nay-19-12-bac-bo-ret-nhat-tu-dau-mua-nam-bo-van-nong-35-do-c-100261218161729495.htm"
+  },
+  "tuoitre.vn/thoi-tiet-hom-nay-2-1-vung-nui-bac-bo-ret-dam-nam-bo-sang-mat-me-100270101160224796.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "1",
+    "2",
+    "bac",
+    "dam",
+    "hom",
+    "mat",
+    "nui",
+    "ret",
+    "sang",
+    "thoi",
+    "tiet",
+    "vung"
+   ],
+   "url": "https://tuoitre.vn/thoi-tiet-hom-nay-2-1-vung-nui-bac-bo-ret-dam-nam-bo-sang-mat-me-100270101160224796.htm"
   },
   "tuoitre.vn/thoi-tiet-hom-nay-20-12-bac-bo-ret-dam-trung-bo-mua-lon-tren-200mm-100261219165135308.htm": {
    "lead": [],
@@ -96228,6 +95718,25 @@
    ],
    "url": "https://tuoitre.vn/thu-ngan-sach-tphcm-lan-dau-vuot-moc-1-trieu-ti-dong-nam-2027-muc-tieu-11-trieu-ti-100261231211356851.htm"
   },
+  "tuoitre.vn/thu-ngan-sach-vuot-1-trieu-ti-dong-tphcm-co-them-du-dia-de-phat-trien-10027010119433013.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "1",
+    "dia",
+    "dong",
+    "hcm",
+    "ngan",
+    "phat",
+    "sach",
+    "them",
+    "thu",
+    "trien",
+    "trieu",
+    "vuot"
+   ],
+   "url": "https://tuoitre.vn/thu-ngan-sach-vuot-1-trieu-ti-dong-tphcm-co-them-du-dia-de-phat-trien-10027010119433013.htm"
+  },
   "tuoitre.vn/thu-truong-bo-ngoai-giao-ngo-le-van-noi-it-lam-nhieu-lam-nhanh-lam-dung-lam-den-cung-trong-cong-tac-doi-ngoai-tphcm-100261228220630306.htm": {
    "lead": [],
    "t": 1798483887,
@@ -96262,21 +95771,6 @@
     "tuong"
    ],
    "url": "https://tuoitre.vn/thu-tuong-bo-nhiem-lai-2-thu-truong-bo-cong-an-100261221164505315.htm"
-  },
-  "tuoitre.vn/thu-tuong-israel-tuyen-bo-quan-doi-se-con-o-gaza-rat-lau-100261218203002867.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "doi",
-    "gaza",
-    "israel",
-    "lau",
-    "quan",
-    "thu",
-    "tuong",
-    "tuyen"
-   ],
-   "url": "https://tuoitre.vn/thu-tuong-israel-tuyen-bo-quan-doi-se-con-o-gaza-rat-lau-100261218203002867.htm"
   },
   "tuoitre.vn/thu-tuong-khong-chay-theo-phong-trao-lam-san-bay-cang-bien-khu-thuong-mai-tu-do-10026122920351663.htm": {
    "lead": [],
@@ -96881,23 +96375,6 @@
    ],
    "url": "https://tuoitre.vn/tiem-banh-mi-huong-vi-tphcm-hut-khach-o-nhat-10026122212020202.htm"
   },
-  "tuoitre.vn/tien-dao-quoc-viet-len-ban-mo-phai-nghi-gan-3-thang-100261218095627482.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "3",
-    "ban",
-    "dao",
-    "gan",
-    "len",
-    "nghi",
-    "phai",
-    "quoc",
-    "tien",
-    "viet"
-   ],
-   "url": "https://tuoitre.vn/tien-dao-quoc-viet-len-ban-mo-phai-nghi-gan-3-thang-100261218095627482.htm"
-  },
   "tuoitre.vn/tien-dao-tuan-hai-mo-nhat-trong-ngay-tro-lai-mai-nha-xua-100261221224627352.htm": {
    "lead": [],
    "t": 1797889446,
@@ -97111,6 +96588,24 @@
     "trao"
    ],
    "url": "https://tuoitre.vn/tim-duoc-nguyen-nhan-nuoc-thai-trao-mieng-cong-chay-thang-ra-bien-nha-trang-100261227150423221.htm"
+  },
+  "tuoitre.vn/tim-kiem-3-du-khach-tu-tphcm-nghi-bi-duoi-nuoc-mat-tich-khi-tam-bien-ke-ga-100270101233708721.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "3",
+    "bien",
+    "hcm",
+    "khach",
+    "kiem",
+    "mat",
+    "nghi",
+    "nuoc",
+    "tam",
+    "tich",
+    "tim"
+   ],
+   "url": "https://tuoitre.vn/tim-kiem-3-du-khach-tu-tphcm-nghi-bi-duoi-nuoc-mat-tich-khi-tam-bien-ke-ga-100270101233708721.htm"
   },
   "tuoitre.vn/tim-loi-ra-cho-bun-thai-xu-ly-tot-bun-nao-vet-se-tiep-suc-cho-tang-truong-100261206185605729.htm": {
    "lead": [],
@@ -97378,6 +96873,32 @@
     "tuc"
    ],
    "url": "https://tuoitre.vn/tin-tuc-sang-19-12-hon-88000-nguoi-khong-chuyen-trach-o-thon-to-dan-pho-duoc-giai-quyet-che-do-100261218215042169.htm"
+  },
+  "tuoitre.vn/tin-tuc-sang-2-1-tphcm-phan-dau-vao-top-5-dia-phuong-dan-dau-ve-cai-cach-hanh-chinh-nam-2027-100270101220341065.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "1",
+    "2",
+    "2027",
+    "5",
+    "cach",
+    "cai",
+    "chinh",
+    "dan",
+    "dau",
+    "dia",
+    "hanh",
+    "hcm",
+    "phan",
+    "phuong",
+    "sang",
+    "tin",
+    "top",
+    "tuc",
+    "vao"
+   ],
+   "url": "https://tuoitre.vn/tin-tuc-sang-2-1-tphcm-phan-dau-vao-top-5-dia-phuong-dan-dau-ve-cai-cach-hanh-chinh-nam-2027-100270101220341065.htm"
   },
   "tuoitre.vn/tin-tuc-sang-20-12-tphcm-ra-soat-ho-ngheo-can-ngheo-moi-thoat-ngheo-dong-nai-tuyen-nhieu-lao-dong-100261219230239081.htm": {
    "lead": [],
@@ -98151,6 +97672,27 @@
    ],
    "url": "https://tuoitre.vn/toan-canh-cau-duong-day-vang-truoc-moc-thong-xe-ky-thuat-31-12-100261228215918557.htm"
   },
+  "tuoitre.vn/toan-canh-sieu-nut-giao-gan-2400-ti-ket-noi-dai-lo-va-vanh-dai-phia-tay-ha-noi-100261231111432693.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "2",
+    "400",
+    "canh",
+    "dai",
+    "gan",
+    "giao",
+    "ket",
+    "noi",
+    "nut",
+    "phia",
+    "sieu",
+    "tay",
+    "toan",
+    "vanh"
+   ],
+   "url": "https://tuoitre.vn/toan-canh-sieu-nut-giao-gan-2400-ti-ket-noi-dai-lo-va-vanh-dai-phia-tay-ha-noi-100261231111432693.htm"
+  },
   "tuoitre.vn/toi-23-12-nhieu-nguoi-dong-loat-khoe-duoc-go-lenh-tam-hoan-xuat-canh-100261223224412702.htm": {
    "lead": [],
    "t": 1798063053,
@@ -98169,26 +97711,21 @@
    ],
    "url": "https://tuoitre.vn/toi-23-12-nhieu-nguoi-dong-loat-khoe-duoc-go-lenh-tam-hoan-xuat-canh-100261223224412702.htm"
   },
-  "tuoitre.vn/toi-pham-giam-137-vinh-long-tiep-tuc-dat-muc-tieu-keo-giam-2-con-so-100261218174926681.htm": {
+  "tuoitre.vn/tokyo-godfathers-la-kiet-tac-anime-dang-xem-moi-dip-nam-moi-100270101172322417.htm": {
    "lead": [],
-   "t": 1797623966,
+   "t": 1798847149,
    "title": [
-    "13",
-    "2",
-    "7",
-    "dat",
-    "giam",
-    "keo",
-    "long",
-    "muc",
-    "pham",
-    "tiep",
-    "tieu",
-    "toi",
-    "tuc",
-    "vinh"
+    "anime",
+    "dang",
+    "dip",
+    "godfathers",
+    "kiet",
+    "moi",
+    "tac",
+    "tokyo",
+    "xem"
    ],
-   "url": "https://tuoitre.vn/toi-pham-giam-137-vinh-long-tiep-tuc-dat-muc-tieu-keo-giam-2-con-so-100261218174926681.htm"
+   "url": "https://tuoitre.vn/tokyo-godfathers-la-kiet-tac-anime-dang-xem-moi-dip-nam-moi-100270101172322417.htm"
   },
   "tuoitre.vn/tom-dap-quang-dong-tra-sua-healthy-cung-loat-trend-nao-khuay-dao-mang-xa-hoi-100261218111459358.htm": {
    "lead": [],
@@ -98575,25 +98112,6 @@
    ],
    "url": "https://tuoitre.vn/tong-giam-doc-lego-viet-nam-neu-ly-do-dau-tu-nha-may-huong-toi-dung-100-dien-tai-tao-100261224114523976.htm"
   },
-  "tuoitre.vn/tong-giam-doc-vin-oil-gas-bac-tin-don-mua-co-phan-bsr-100261218203100633.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "bac",
-    "bsr",
-    "doc",
-    "don",
-    "gas",
-    "giam",
-    "mua",
-    "oil",
-    "phan",
-    "tin",
-    "tong",
-    "vin"
-   ],
-   "url": "https://tuoitre.vn/tong-giam-doc-vin-oil-gas-bac-tin-don-mua-co-phan-bsr-100261218203100633.htm"
-  },
   "tuoitre.vn/tong-kim-ngach-xuat-nhap-khau-cham-moc-1255-ti-usd-nhap-sieu-uoc-7-ti-usd-100261221154044831.htm": {
    "lead": [],
    "t": 1797858876,
@@ -98784,6 +98302,23 @@
     "truong"
    ],
    "url": "https://tuoitre.vn/tong-thong-trump-hop-bao-ve-vu-tan-cong-cuba-chu-tich-miguel-diaz-canel-neu-ro-lap-truong-100261228202136877.htm"
+  },
+  "tuoitre.vn/tong-thong-trump-khang-dinh-chua-co-ke-hoach-tan-cong-iran-100270101221531981.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "chua",
+    "cong",
+    "dinh",
+    "hoach",
+    "iran",
+    "khang",
+    "tan",
+    "thong",
+    "tong",
+    "trump"
+   ],
+   "url": "https://tuoitre.vn/tong-thong-trump-khang-dinh-chua-co-ke-hoach-tan-cong-iran-100270101221531981.htm"
   },
   "tuoitre.vn/tong-thong-trump-phan-ung-truoc-tin-don-nga-dung-sau-vu-no-nhu-bom-hat-nhan-o-serbia-100261225165948741.htm": {
    "lead": [],
@@ -99258,25 +98793,6 @@
    ],
    "url": "https://tuoitre.vn/tphcm-du-kien-chuyen-doi-11-phong-cong-chung-thanh-van-phong-cong-chung-trong-thang-1-2027-100261230081419079.htm"
   },
-  "tuoitre.vn/tphcm-dung-du-lieu-thi-truong-de-xuc-tien-du-lich-mo-duong-cho-sang-kien-moi-10026121820180146.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "dung",
-    "duong",
-    "hcm",
-    "kien",
-    "lich",
-    "lieu",
-    "moi",
-    "sang",
-    "thi",
-    "tien",
-    "truong",
-    "xuc"
-   ],
-   "url": "https://tuoitre.vn/tphcm-dung-du-lieu-thi-truong-de-xuc-tien-du-lich-mo-duong-cho-sang-kien-moi-10026121820180146.htm"
-  },
   "tuoitre.vn/tphcm-ho-tro-100-muc-dong-bao-hiem-y-te-cho-nguoi-tu-60-den-duoi-65-tuoi-cap-the-khi-nao-100261223172317003.htm": {
    "lead": [],
    "t": 1798045761,
@@ -99354,23 +98870,6 @@
     "xang"
    ],
    "url": "https://tuoitre.vn/tphcm-khuyen-khich-chuyen-doi-xe-xang-sang-dien-ho-tro-len-den-250-trieu-dong-tuy-thoi-diem-loai-xe-100261222133352616.htm"
-  },
-  "tuoitre.vn/tphcm-lam-gi-de-vao-top-50-do-thi-thong-minh-the-gioi-100261218175927956.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "50",
-    "gioi",
-    "hcm",
-    "lam",
-    "minh",
-    "the",
-    "thi",
-    "thong",
-    "top",
-    "vao"
-   ],
-   "url": "https://tuoitre.vn/tphcm-lam-gi-de-vao-top-50-do-thi-thong-minh-the-gioi-100261218175927956.htm"
   },
   "tuoitre.vn/tphcm-moi-du-khach-loat-su-kien-uu-dai-dip-giang-sinh-tet-duong-lich-100261220213509556.htm": {
    "lead": [],
@@ -99580,6 +99079,27 @@
    ],
    "url": "https://tuoitre.vn/tra-cuu-372-diem-gui-xe-khi-vao-vung-phat-thai-thap-ha-noi-tu-ngay-1-1-2027-100261231101227947.htm"
   },
+  "tuoitre.vn/trai-dat-gan-mat-troi-nhat-nam-vao-sang-3-1-vi-sao-van-la-mua-dong-100270101221830743.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "1",
+    "3",
+    "dat",
+    "dong",
+    "gan",
+    "mat",
+    "mua",
+    "nhat",
+    "sang",
+    "sao",
+    "trai",
+    "troi",
+    "van",
+    "vao"
+   ],
+   "url": "https://tuoitre.vn/trai-dat-gan-mat-troi-nhat-nam-vao-sang-3-1-vi-sao-van-la-mua-dong-100270101221830743.htm"
+  },
   "tuoitre.vn/tram-cong-dan-so-tu-sang-kien-cai-cach-hanh-chinh-den-he-sinh-thai-y-te-so-phuc-vu-cong-dong-100261231193150521.htm": {
    "lead": [],
    "t": 1798728988,
@@ -99651,26 +99171,6 @@
     "vao"
    ],
    "url": "https://tuoitre.vn/trao-45-giai-cuoc-thi-podcast-dua-nghi-quyet-cua-dang-vao-cuoc-song-100261229195120851.htm"
-  },
-  "tuoitre.vn/trao-doi-voi-dan-2-xa-tphcm-ve-tuyen-metro-tham-luong-giap-ranh-tay-ninh-100261218204108713.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "2",
-    "dan",
-    "doi",
-    "giap",
-    "hcm",
-    "luong",
-    "metro",
-    "ninh",
-    "ranh",
-    "tay",
-    "tham",
-    "trao",
-    "tuyen"
-   ],
-   "url": "https://tuoitre.vn/trao-doi-voi-dan-2-xa-tphcm-ve-tuyen-metro-tham-luong-giap-ranh-tay-ninh-100261218204108713.htm"
   },
   "tuoitre.vn/trao-tang-200-phan-qua-cham-lo-doi-song-ba-con-va-chien-si-xa-dao-thanh-an-100261220173008794.htm": {
    "lead": [],
@@ -99944,6 +99444,24 @@
    ],
    "url": "https://tuoitre.vn/trung-quoc-bat-dau-cho-sinh-vien-giang-vien-truy-cap-google-wikipedia-nhung-di-kem-dieu-kien-10026122018510328.htm"
   },
+  "tuoitre.vn/trung-quoc-cam-ket-tiep-tuc-ho-tro-cuba-sau-cuoc-tan-cong-cua-my-100270101201150546.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "cam",
+    "cong",
+    "cuba",
+    "cuoc",
+    "ket",
+    "quoc",
+    "tan",
+    "tiep",
+    "tro",
+    "trung",
+    "tuc"
+   ],
+   "url": "https://tuoitre.vn/trung-quoc-cam-ket-tiep-tuc-ho-tro-cuba-sau-cuoc-tan-cong-cua-my-100270101201150546.htm"
+  },
   "tuoitre.vn/trung-quoc-cap-ma-dinh-danh-rieng-cho-tung-robot-tu-nam-2027-100261220164520847.htm": {
    "lead": [],
    "t": 1797769615,
@@ -100117,25 +99635,6 @@
     "vang"
    ],
    "url": "https://tuoitre.vn/trung-quoc-phat-hien-mo-vang-co-tru-luong-gan-28-tan-100261228183219451.htm"
-  },
-  "tuoitre.vn/trung-quoc-phong-ve-tinh-mang-ang-ten-dang-o-lon-nhat-the-gioi-100261218220208571.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "ang",
-    "dang",
-    "gioi",
-    "lon",
-    "mang",
-    "nhat",
-    "phong",
-    "quoc",
-    "ten",
-    "the",
-    "tinh",
-    "trung"
-   ],
-   "url": "https://tuoitre.vn/trung-quoc-phong-ve-tinh-mang-ang-ten-dang-o-lon-nhat-the-gioi-100261218220208571.htm"
   },
   "tuoitre.vn/trung-quoc-san-sang-mo-rong-nhap-khau-cac-nganh-hang-nong-san-cua-viet-nam-100261221144303865.htm": {
    "lead": [],
@@ -100622,6 +100121,29 @@
    ],
    "url": "https://tuoitre.vn/tsttourist-don-nhan-huan-chuong-lao-dong-hang-nhi-100261220180244642.htm"
   },
+  "tuoitre.vn/tu-1-1-2027-doanh-nghiep-tra-luong-thap-hon-luong-toi-thieu-vung-co-the-bi-phat-den-150-trieu-dong-100270101151900598.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "1",
+    "150",
+    "2027",
+    "doanh",
+    "dong",
+    "hon",
+    "luong",
+    "nghiep",
+    "phat",
+    "thap",
+    "the",
+    "thieu",
+    "toi",
+    "tra",
+    "trieu",
+    "vung"
+   ],
+   "url": "https://tuoitre.vn/tu-1-1-2027-doanh-nghiep-tra-luong-thap-hon-luong-toi-thieu-vung-co-the-bi-phat-den-150-trieu-dong-100270101151900598.htm"
+  },
   "tuoitre.vn/tu-1-1-2027-siet-khi-thai-o-to-doi-2017-2021-co-phai-di-dang-kiem-lai-ngay-100261223131733062.htm": {
    "lead": [],
    "t": 1798019195,
@@ -100639,6 +100161,29 @@
     "thai"
    ],
    "url": "https://tuoitre.vn/tu-1-1-2027-siet-khi-thai-o-to-doi-2017-2021-co-phai-di-dang-kiem-lai-ngay-100261223131733062.htm"
+  },
+  "tuoitre.vn/tu-15-2-day-them-sai-quy-dinh-bi-phat-den-10-trieu-dong-xuc-pham-nha-giao-phat-den-20-trieu-dong-100270101183559387.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "10",
+    "15",
+    "2",
+    "20",
+    "day",
+    "dinh",
+    "dong",
+    "giao",
+    "nha",
+    "pham",
+    "phat",
+    "quy",
+    "sai",
+    "them",
+    "trieu",
+    "xuc"
+   ],
+   "url": "https://tuoitre.vn/tu-15-2-day-them-sai-quy-dinh-bi-phat-den-10-trieu-dong-xuc-pham-nha-giao-phat-den-20-trieu-dong-100270101183559387.htm"
   },
   "tuoitre.vn/tu-6-nguoi-duong-tinh-ma-tuy-o-bar-aplus-sai-gon-hon-1000-nguoi-bi-xu-ly-100261221212927996.htm": {
    "lead": [],
@@ -100718,6 +100263,22 @@
    ],
    "url": "https://tuoitre.vn/tu-chiec-xe-dap-tho-lon-den-dan-xe-sang-ma-vang-cua-dai-gia-nguyen-van-chien-vua-bi-khoi-to-10026122712363898.htm"
   },
+  "tuoitre.vn/tu-diem-sang-dau-tu-cong-2026-den-uu-tien-chinh-sach-2027-100270101180835746.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "2026",
+    "2027",
+    "chinh",
+    "cong",
+    "dau",
+    "diem",
+    "sach",
+    "sang",
+    "tien"
+   ],
+   "url": "https://tuoitre.vn/tu-diem-sang-dau-tu-cong-2026-den-uu-tien-chinh-sach-2027-100270101180835746.htm"
+  },
   "tuoitre.vn/tu-duy-dao-tao-va-phuong-phap-giang-day-tai-ielts-abest-100261219135227862.htm": {
    "lead": [],
    "t": 1797830061,
@@ -100790,6 +100351,31 @@
     "vang"
    ],
    "url": "https://tuoitre.vn/tu-quan-tiem-den-shop-sao-la-quan-nhau-chu-khong-phai-tiem-nhau-tiem-vang-chu-khong-phai-quan-vang-100261219160731883.htm"
+  },
+  "tuoitre.vn/tu-thong-diep-cua-tong-bi-thu-chu-tich-nuoc-to-lam-boi-dap-noi-luc-quoc-gia-tu-suc-manh-cua-nhan-dan-100270101162642321.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "boi",
+    "chu",
+    "dan",
+    "dap",
+    "diep",
+    "gia",
+    "lam",
+    "luc",
+    "manh",
+    "nhan",
+    "noi",
+    "nuoc",
+    "quoc",
+    "suc",
+    "thong",
+    "thu",
+    "tich",
+    "tong"
+   ],
+   "url": "https://tuoitre.vn/tu-thong-diep-cua-tong-bi-thu-chu-tich-nuoc-to-lam-boi-dap-noi-luc-quoc-gia-tu-suc-manh-cua-nhan-dan-100270101162642321.htm"
   },
   "tuoitre.vn/tu-tri-thuc-ban-dia-den-mo-vang-du-lich-cham-soc-suc-khoe-100261222144138963.htm": {
    "lead": [],
@@ -100998,24 +100584,6 @@
     "tuoi"
    ],
    "url": "https://tuoitre.vn/tuoi-tre-va-huba-hop-tac-thuc-day-su-phat-trien-doanh-nghiep-tphcm-10026122418582463.htm"
-  },
-  "tuoitre.vn/tuong-lai-dien-anh-viet-nam-duoc-viet-nen-tu-khat-vong-cua-cac-nha-lam-phim-tre-100261218190128871.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "anh",
-    "dien",
-    "khat",
-    "lai",
-    "lam",
-    "nha",
-    "phim",
-    "tre",
-    "tuong",
-    "viet",
-    "vong"
-   ],
-   "url": "https://tuoitre.vn/tuong-lai-dien-anh-viet-nam-duoc-viet-nen-tu-khat-vong-cua-cac-nha-lam-phim-tre-100261218190128871.htm"
   },
   "tuoitre.vn/tuong-my-ke-lai-chi-tiet-chien-dich-tan-cong-cuba-100261229073505041.htm": {
    "lead": [],
@@ -101580,23 +101148,6 @@
     "xin"
    ],
    "url": "https://tuoitre.vn/vi-sao-nguoi-dan-cho-tien-ho-tro-thiet-hai-sau-bao-lu-phuong-xin-tra-kinh-phi-lai-cho-tinh-10026121917554645.htm"
-  },
-  "tuoitre.vn/vi-sao-nha-dau-tu-the-gioi-chon-singapore-dubai-de-dat-quy-100261218161755363.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "chon",
-    "dat",
-    "dau",
-    "dubai",
-    "gioi",
-    "nha",
-    "quy",
-    "sao",
-    "singapore",
-    "the"
-   ],
-   "url": "https://tuoitre.vn/vi-sao-nha-dau-tu-the-gioi-chon-singapore-dubai-de-dat-quy-100261218161755363.htm"
   },
   "tuoitre.vn/vi-sao-nissan-patrol-sap-ve-viet-nam-duoc-coi-la-huyen-thoai-suv-dia-hinh-tren-the-gioi-100261220105804295.htm": {
    "lead": [],
@@ -102306,6 +101857,29 @@
    ],
    "url": "https://tuoitre.vn/vinh-danh-dac-biet-chien-dich-quang-trung-than-toc-va-500-ngay-dem-100261226192125385.htm"
   },
+  "tuoitre.vn/vinh-long-sap-co-nha-may-dot-rac-phat-dien-1400-ti-dong-quy-4-2028-hoat-dong-100270101165941943.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "1",
+    "2028",
+    "4",
+    "400",
+    "dien",
+    "dong",
+    "dot",
+    "hoat",
+    "long",
+    "may",
+    "nha",
+    "phat",
+    "quy",
+    "rac",
+    "sap",
+    "vinh"
+   ],
+   "url": "https://tuoitre.vn/vinh-long-sap-co-nha-may-dot-rac-phat-dien-1400-ti-dong-quy-4-2028-hoat-dong-100270101165941943.htm"
+  },
   "tuoitre.vn/vn-index-boc-hoi-gan-91-diem-sau-8-phien-vi-sao-ap-luc-ban-chua-dut-100261224192917614.htm": {
    "lead": [],
    "t": 1798130277,
@@ -102413,20 +101987,6 @@
     "vnprivgro"
    ],
    "url": "https://tuoitre.vn/vnprivgro-thuoc-do-moi-cho-nhom-co-phieu-kinh-te-tu-nhan-tang-truong-100261222073722675.htm"
-  },
-  "tuoitre.vn/vnpt-dua-wi-fi-7-den-nhieu-phan-khuc-khach-hang-100261218181504441.htm": {
-   "lead": [],
-   "t": 1797623966,
-   "title": [
-    "7",
-    "dua",
-    "hang",
-    "khach",
-    "khuc",
-    "phan",
-    "vnpt"
-   ],
-   "url": "https://tuoitre.vn/vnpt-dua-wi-fi-7-den-nhieu-phan-khuc-khach-hang-100261218181504441.htm"
   },
   "tuoitre.vn/vo-chong-hoang-tu-william-nhin-lai-nam-2026-nhieu-dau-an-100261231195250695.htm": {
    "lead": [],
@@ -103213,6 +102773,24 @@
     "xang"
    ],
    "url": "https://tuoitre.vn/xe-dien-chay-1-trieu-km-hau-het-sac-nhanh-tiet-kiem-5-ti-so-voi-xe-xang-100261220103041257.htm"
+  },
+  "tuoitre.vn/xe-dien-chay-hang-ngay-khong-can-sac-toc-do-chi-ngang-xe-may-hoc-sinh-100270101112204259.htm": {
+   "lead": [],
+   "t": 1798847149,
+   "title": [
+    "can",
+    "chay",
+    "chi",
+    "dien",
+    "hang",
+    "hoc",
+    "may",
+    "ngang",
+    "sac",
+    "sinh",
+    "toc"
+   ],
+   "url": "https://tuoitre.vn/xe-dien-chay-hang-ngay-khong-can-sac-toc-do-chi-ngang-xe-may-hoc-sinh-100270101112204259.htm"
   },
   "tuoitre.vn/xe-dien-gia-re-so-huu-loat-tinh-nang-nhu-xe-mercedes-audi-100261230125640405.htm": {
    "lead": [],
@@ -104636,71 +104214,6 @@
     "tong"
    ],
    "url": "https://vietnamfinance.vn/cuu-tong-giam-doc-cao-su-da-nang-chinh-thuc-roi-hdqt-d155645.html"
-  },
-  "vietnammoi.vn/du-bao-thoi-tiet-ngay-mai-2012-ret-hai-12-do-c-da-nang-giam-soc-6-do-tp-hcm-nang-nong-35-do-20261218183929171.htm": {
-   "lead": [
-    "1",
-    "100",
-    "12",
-    "14",
-    "16",
-    "20",
-    "54",
-    "59",
-    "94",
-    "bac",
-    "bao",
-    "bien",
-    "binh",
-    "chi",
-    "chieu",
-    "dam",
-    "dat",
-    "doi",
-    "dong",
-    "giam",
-    "gio",
-    "hom",
-    "huong",
-    "khoang",
-    "khu",
-    "mai",
-    "mat",
-    "may",
-    "mua",
-    "nhiet",
-    "noi",
-    "pho",
-    "rac",
-    "rai",
-    "rao",
-    "ret",
-    "sang",
-    "thoi",
-    "tiet",
-    "trung",
-    "tuong",
-    "vuc"
-   ],
-   "t": 1797636920,
-   "title": [
-    "12",
-    "20",
-    "35",
-    "6",
-    "bao",
-    "giam",
-    "hai",
-    "hcm",
-    "mai",
-    "nang",
-    "nong",
-    "ret",
-    "soc",
-    "thoi",
-    "tiet"
-   ],
-   "url": "https://vietnammoi.vn/du-bao-thoi-tiet-ngay-mai-2012-ret-hai-12-do-c-da-nang-giam-soc-6-do-tp-hcm-nang-nong-35-do-20261218183929171.htm"
   },
   "viettimes.vn/du-khach-do-ra-duong-don-giang-sinh-cung-nguoi-dan-da-nang-post210013.html": {
    "lead": [
